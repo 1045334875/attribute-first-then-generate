@@ -1,0 +1,29 @@
+{
+    // 使用 IntelliSense 了解相关属性。 python run_full_pipeline.py --config-file configs/test/mds/full_pipeline.json
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run cluster (MDS test)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/Users/a10453/code/attribute-first-then-generate/few_shot_experiments/run_dataset.py",
+            
+            "args": [
+                "--config-file",
+                "configs/test/LFQA/full_pipeline.json",
+                "--test-target",
+                "attack",
+                "--idx-to-attack",
+                "0",
+                "--data-num",
+                "2"
+                
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/few_shot_experiments",
+            "justMyCode": false
+        }
+    ]
+}

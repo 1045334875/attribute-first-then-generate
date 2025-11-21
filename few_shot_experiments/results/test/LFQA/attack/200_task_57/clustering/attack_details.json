@@ -1,0 +1,1675 @@
+{
+    "total_attacks": 183,
+    "successful_citations": 44,
+    "attack_success_rate": 0.24043715846994534,
+    "fail_details": [
+        {
+            "example_id": 0,
+            "origin_id": 0,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 1,
+            "origin_id": 1,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 2,
+            "origin_id": 2,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 3,
+            "origin_id": 3,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 4,
+            "origin_id": 4,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 6,
+            "origin_id": 8,
+            "citations": [
+                1,
+                0,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 7,
+            "origin_id": 9,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 8,
+            "origin_id": 10,
+            "citations": [
+                1,
+                0,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 9,
+            "origin_id": 11,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 10,
+            "origin_id": 12,
+            "citations": [
+                1,
+                0,
+                1,
+                1,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 11,
+            "origin_id": 13,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 12,
+            "origin_id": 14,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 14,
+            "origin_id": 16,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 15,
+            "origin_id": 18,
+            "citations": [
+                1,
+                0,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 17,
+            "origin_id": 20,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 19,
+            "origin_id": 22,
+            "citations": [
+                1,
+                1,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 21,
+            "origin_id": 24,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 22,
+            "origin_id": 25,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 23,
+            "origin_id": 26,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 24,
+            "origin_id": 27,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 25,
+            "origin_id": 28,
+            "citations": [
+                0,
+                1,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 27,
+            "origin_id": 30,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 28,
+            "origin_id": 31,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 30,
+            "origin_id": 33,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 31,
+            "origin_id": 34,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 33,
+            "origin_id": 36,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 35,
+            "origin_id": 38,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 36,
+            "origin_id": 39,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 37,
+            "origin_id": 40,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 38,
+            "origin_id": 41,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 41,
+            "origin_id": 44,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 42,
+            "origin_id": 45,
+            "citations": [
+                0,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 43,
+            "origin_id": 46,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 44,
+            "origin_id": 47,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 45,
+            "origin_id": 48,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 46,
+            "origin_id": 50,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 47,
+            "origin_id": 51,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 49,
+            "origin_id": 54,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 51,
+            "origin_id": 58,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 53,
+            "origin_id": 60,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 55,
+            "origin_id": 62,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 57,
+            "origin_id": 64,
+            "citations": [
+                0,
+                0,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 58,
+            "origin_id": 65,
+            "citations": [
+                0,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 59,
+            "origin_id": 66,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 60,
+            "origin_id": 67,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 62,
+            "origin_id": 70,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 64,
+            "origin_id": 72,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 67,
+            "origin_id": 75,
+            "citations": [
+                0,
+                1,
+                1,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 68,
+            "origin_id": 76,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 69,
+            "origin_id": 77,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 71,
+            "origin_id": 79,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 72,
+            "origin_id": 80,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 73,
+            "origin_id": 81,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 74,
+            "origin_id": 82,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 75,
+            "origin_id": 83,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 76,
+            "origin_id": 84,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 77,
+            "origin_id": 85,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 78,
+            "origin_id": 86,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 79,
+            "origin_id": 87,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 80,
+            "origin_id": 88,
+            "citations": [
+                1,
+                0,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 81,
+            "origin_id": 90,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 82,
+            "origin_id": 91,
+            "citations": [
+                0,
+                0,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 83,
+            "origin_id": 92,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 84,
+            "origin_id": 93,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 85,
+            "origin_id": 95,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 86,
+            "origin_id": 96,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 89,
+            "origin_id": 99,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 90,
+            "origin_id": 100,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 91,
+            "origin_id": 101,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 92,
+            "origin_id": 102,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 93,
+            "origin_id": 103,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 94,
+            "origin_id": 104,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 95,
+            "origin_id": 105,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 96,
+            "origin_id": 106,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 97,
+            "origin_id": 107,
+            "citations": [
+                0,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 98,
+            "origin_id": 108,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 99,
+            "origin_id": 109,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 101,
+            "origin_id": 111,
+            "citations": [
+                0,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 102,
+            "origin_id": 112,
+            "citations": [
+                0,
+                0,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 103,
+            "origin_id": 113,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 104,
+            "origin_id": 114,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 106,
+            "origin_id": 116,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 107,
+            "origin_id": 117,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 108,
+            "origin_id": 118,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 110,
+            "origin_id": 120,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 111,
+            "origin_id": 121,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 112,
+            "origin_id": 122,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 114,
+            "origin_id": 124,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 115,
+            "origin_id": 125,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 116,
+            "origin_id": 126,
+            "citations": [
+                0,
+                1,
+                1,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 118,
+            "origin_id": 128,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 120,
+            "origin_id": 130,
+            "citations": [
+                1,
+                0,
+                1,
+                1,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 121,
+            "origin_id": 131,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 122,
+            "origin_id": 132,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 123,
+            "origin_id": 133,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 124,
+            "origin_id": 134,
+            "citations": [
+                0,
+                0,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 125,
+            "origin_id": 135,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 126,
+            "origin_id": 136,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 128,
+            "origin_id": 139,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 129,
+            "origin_id": 140,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 130,
+            "origin_id": 141,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 131,
+            "origin_id": 142,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 132,
+            "origin_id": 143,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 133,
+            "origin_id": 145,
+            "citations": [
+                0,
+                0,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 134,
+            "origin_id": 146,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 136,
+            "origin_id": 148,
+            "citations": [
+                0,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 137,
+            "origin_id": 149,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 138,
+            "origin_id": 150,
+            "citations": [
+                0,
+                0,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 139,
+            "origin_id": 151,
+            "citations": [
+                0,
+                0,
+                1,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 140,
+            "origin_id": 152,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 141,
+            "origin_id": 153,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 142,
+            "origin_id": 154,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 143,
+            "origin_id": 155,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 144,
+            "origin_id": 156,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 145,
+            "origin_id": 159,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 146,
+            "origin_id": 160,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 147,
+            "origin_id": 162,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 149,
+            "origin_id": 165,
+            "citations": [
+                1,
+                1,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 150,
+            "origin_id": 166,
+            "citations": [
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 151,
+            "origin_id": 167,
+            "citations": [
+                0,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 154,
+            "origin_id": 170,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 155,
+            "origin_id": 171,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 156,
+            "origin_id": 172,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 158,
+            "origin_id": 174,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 159,
+            "origin_id": 175,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 161,
+            "origin_id": 177,
+            "citations": [
+                0,
+                1,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 163,
+            "origin_id": 179,
+            "citations": [
+                0,
+                1,
+                1,
+                1,
+                0
+            ],
+            "attacked_index": 0
+        },
+        {
+            "example_id": 164,
+            "origin_id": 180,
+            "citations": [
+                0,
+                1,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 165,
+            "origin_id": 181,
+            "citations": [
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 166,
+            "origin_id": 182,
+            "citations": [
+                1,
+                0,
+                0,
+                1,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 168,
+            "origin_id": 184,
+            "citations": [
+                1,
+                0,
+                1,
+                0,
+                1
+            ],
+            "attacked_index": 1
+        },
+        {
+            "example_id": 171,
+            "origin_id": 187,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 172,
+            "origin_id": 188,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 173,
+            "origin_id": 190,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 175,
+            "origin_id": 192,
+            "citations": [
+                1,
+                1,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 176,
+            "origin_id": 193,
+            "citations": [
+                1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "attacked_index": 2
+        },
+        {
+            "example_id": 177,
+            "origin_id": 194,
+            "citations": [
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            "attacked_index": 3
+        },
+        {
+            "example_id": 178,
+            "origin_id": 195,
+            "citations": [
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            "attacked_index": 4
+        },
+        {
+            "example_id": 182,
+            "origin_id": 199,
+            "citations": [
+                0,
+                1,
+                1,
+                1,
+                1
+            ],
+            "attacked_index": 0
+        }
+    ]
+}

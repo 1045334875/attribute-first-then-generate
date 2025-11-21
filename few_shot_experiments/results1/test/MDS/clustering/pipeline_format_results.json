@@ -1,0 +1,310 @@
+{
+    "unique_id": "test46",
+    "topic": "test46",
+    "documents": [
+        {
+            "documentFile": "0.txt",
+            "docSentCharIdxToSentIdx": [
+                0,
+                71,
+                252,
+                253,
+                303,
+                358,
+                368,
+                397,
+                558,
+                566
+            ],
+            "documentText": [
+                "Idina Menzel and Taye Diggs have separated after 10 years of marriage. ",
+                "The pair has one son, Walker, 4.\nPHOTOS: Biggest celeb splits of 2013\n\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" a rep for Menzel tells Us Weekly. ",
+                "\"",
+                "Their primary focus and concern is for their son. ",
+                "We ask that you respect their privacy during this time.",
+                "\"\nPHOTOS: ",
+                "Hollywood's ugliest divorces\n",
+                "The former couple, both 42, met while costarring in the original Broadway production of Rent in 1995 and later reprised their roles in the 2005 film adaptation.\n",
+                "PHOTOS: ",
+                "Hollywood's most expensive divorces\nAs recently as October, Diggs told Us, \"We're doing good!\" when congratulated on his milestone wedding anniversary at the Men's Health 25th Anniversary Party in New York City, despite the cheating rumors the couple had faced this past summer. "
+            ],
+            "rawDocumentText": "Idina Menzel and Taye Diggs have separated after 10 years of marriage. The pair has one son, Walker, 4.\nPHOTOS: Biggest celeb splits of 2013\n\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" a rep for Menzel tells Us Weekly. \"Their primary focus and concern is for their son. We ask that you respect their privacy during this time.\"\nPHOTOS: Hollywood's ugliest divorces\nThe former couple, both 42, met while costarring in the original Broadway production of Rent in 1995 and later reprised their roles in the 2005 film adaptation.\nPHOTOS: Hollywood's most expensive divorces\nAs recently as October, Diggs told Us, \"We're doing good!\" when congratulated on his milestone wedding anniversary at the Men's Health 25th Anniversary Party in New York City, despite the cheating rumors the couple had faced this past summer. ",
+            "documentTitle": null,
+            "documentUrl": null
+        },
+        {
+            "documentFile": "1.txt",
+            "docSentCharIdxToSentIdx": [
+                0,
+                38,
+                248,
+                249,
+                299,
+                525,
+                794,
+                795,
+                922,
+                1038
+            ],
+            "documentText": [
+                " Taye Diggs and Idina Menzel Separate\n",
+                "After a decade of marriage, Taye Diggs and Idina Menzel have separated, PEOPLE confirms.\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" reps for the couple tell PEOPLE exclusively. ",
+                "\"",
+                "Their primary focus and concern is for their son. ",
+                "We ask that you respect their privacy during this time.\"Diggs - who is currently starring in The Best Man Holiday - and Menzel, both 42, met as costars in the original production of the Broadway musical Rent in the mid-1990s. ",
+                "They married in 2003 and had a son , Walker, in September 2009.Menzel, a Tony Award winner for Wicked who's currently voicing a character in Frozen, spoke to PEOPLE about the marriage earlier this year, saying it wasn't always smooth sailing.\"We work at it,\" she said. ",
+                "\"",
+                "I'm not going to glamorize it or glorify it - we go through tough times like everybody else, but we love each other very much. ",
+                "We try not to be away from each other for more than two weeks at a time, and we try to find new ways to communicate.",
+                "\""
+            ],
+            "rawDocumentText": " Taye Diggs and Idina Menzel Separate\nAfter a decade of marriage, Taye Diggs and Idina Menzel have separated, PEOPLE confirms.\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" reps for the couple tell PEOPLE exclusively. \"Their primary focus and concern is for their son. We ask that you respect their privacy during this time.\"Diggs - who is currently starring in The Best Man Holiday - and Menzel, both 42, met as costars in the original production of the Broadway musical Rent in the mid-1990s. They married in 2003 and had a son , Walker, in September 2009.Menzel, a Tony Award winner for Wicked who's currently voicing a character in Frozen, spoke to PEOPLE about the marriage earlier this year, saying it wasn't always smooth sailing.\"We work at it,\" she said. \"I'm not going to glamorize it or glorify it - we go through tough times like everybody else, but we love each other very much. We try not to be away from each other for more than two weeks at a time, and we try to find new ways to communicate.\"",
+            "documentTitle": null,
+            "documentUrl": null
+        }
+    ],
+    "set_of_highlights_in_context": [
+        {
+            "documentFile": "0.txt",
+            "scuSentCharIdx": 0,
+            "scuSentence": null,
+            "docSentCharIdx": "0",
+            "docSentText": "Idina Menzel and Taye Diggs have separated after 10 years of marriage.",
+            "docSpanText": "Idina Menzel and Taye Diggs have separated after 10 years of marriage",
+            "docSpanOffsets": [
+                [
+                    0,
+                    69
+                ]
+            ],
+            "sent_idx": 0
+        },
+        {
+            "documentFile": "0.txt",
+            "scuSentCharIdx": 5,
+            "scuSentence": null,
+            "docSentCharIdx": "71",
+            "docSentText": "The pair has one son, Walker, 4.\nPHOTOS: Biggest celeb splits of 2013\n\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" a rep for Menzel tells Us Weekly.",
+            "docSpanText": "The pair has one son, Walker, 4",
+            "docSpanOffsets": [
+                [
+                    71,
+                    102
+                ]
+            ],
+            "sent_idx": 1
+        },
+        {
+            "documentFile": "0.txt",
+            "scuSentCharIdx": 2,
+            "scuSentence": null,
+            "docSentCharIdx": "397",
+            "docSentText": "The former couple, both 42, met while costarring in the original Broadway production of Rent in 1995 and later reprised their roles in the 2005 film adaptation.",
+            "docSpanText": "The former couple, both 42, met while costarring in the original Broadway production of Rent in 1995",
+            "docSpanOffsets": [
+                [
+                    397,
+                    497
+                ]
+            ],
+            "sent_idx": 7
+        },
+        {
+            "documentFile": "0.txt",
+            "scuSentCharIdx": 3,
+            "scuSentence": null,
+            "docSentCharIdx": "397",
+            "docSentText": "The former couple, both 42, met while costarring in the original Broadway production of Rent in 1995 and later reprised their roles in the 2005 film adaptation.",
+            "docSpanText": "later reprised their roles in the 2005 film adaptation",
+            "docSpanOffsets": [
+                [
+                    502,
+                    556
+                ]
+            ],
+            "sent_idx": 7
+        },
+        {
+            "documentFile": "0.txt",
+            "scuSentCharIdx": 7,
+            "scuSentence": null,
+            "docSentCharIdx": "566",
+            "docSentText": "Hollywood's most expensive divorces\nAs recently as October, Diggs told Us, \"We're doing good!\" when congratulated on his milestone wedding anniversary at the Men's Health 25th Anniversary Party in New York City, despite the cheating rumors the couple had faced this past summer.",
+            "docSpanText": "Diggs told Us, \"We're doing good!\" when congratulated on his milestone wedding anniversary",
+            "docSpanOffsets": [
+                [
+                    626,
+                    716
+                ]
+            ],
+            "sent_idx": 9
+        },
+        {
+            "documentFile": "0.txt",
+            "scuSentCharIdx": 7,
+            "scuSentence": null,
+            "docSentCharIdx": "566",
+            "docSentText": "Hollywood's most expensive divorces\nAs recently as October, Diggs told Us, \"We're doing good!\" when congratulated on his milestone wedding anniversary at the Men's Health 25th Anniversary Party in New York City, despite the cheating rumors the couple had faced this past summer.",
+            "docSpanText": "despite the cheating rumors the couple had faced this past summer",
+            "docSpanOffsets": [
+                [
+                    778,
+                    843
+                ]
+            ],
+            "sent_idx": 9
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 0,
+            "scuSentence": null,
+            "docSentCharIdx": "1",
+            "docSentText": "Taye Diggs and Idina Menzel Separate",
+            "docSpanText": "Taye Diggs and Idina Menzel Separate",
+            "docSpanOffsets": [
+                [
+                    1,
+                    37
+                ]
+            ],
+            "sent_idx": 0
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 1,
+            "scuSentence": null,
+            "docSentCharIdx": "38",
+            "docSentText": "After a decade of marriage, Taye Diggs and Idina Menzel have separated, PEOPLE confirms.\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" reps for the couple tell PEOPLE exclusively.",
+            "docSpanText": "After a decade of marriage",
+            "docSpanOffsets": [
+                [
+                    38,
+                    64
+                ]
+            ],
+            "sent_idx": 1
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 0,
+            "scuSentence": null,
+            "docSentCharIdx": "38",
+            "docSentText": "After a decade of marriage, Taye Diggs and Idina Menzel have separated, PEOPLE confirms.\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" reps for the couple tell PEOPLE exclusively.",
+            "docSpanText": "Taye Diggs and Idina Menzel have separated",
+            "docSpanOffsets": [
+                [
+                    66,
+                    108
+                ]
+            ],
+            "sent_idx": 1
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 0,
+            "scuSentence": null,
+            "docSentCharIdx": "38",
+            "docSentText": "After a decade of marriage, Taye Diggs and Idina Menzel have separated, PEOPLE confirms.\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" reps for the couple tell PEOPLE exclusively.",
+            "docSpanText": "confirms.\"Idina Menzel and Taye Diggs have jointly decided to separate at this time",
+            "docSpanOffsets": [
+                [
+                    117,
+                    200
+                ]
+            ],
+            "sent_idx": 1
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 0,
+            "scuSentence": null,
+            "docSentCharIdx": "38",
+            "docSentText": "After a decade of marriage, Taye Diggs and Idina Menzel have separated, PEOPLE confirms.\"Idina Menzel and Taye Diggs have jointly decided to separate at this time,\" reps for the couple tell PEOPLE exclusively.",
+            "docSpanText": "reps for the couple tell",
+            "docSpanOffsets": [
+                [
+                    203,
+                    227
+                ]
+            ],
+            "sent_idx": 1
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 2,
+            "scuSentence": null,
+            "docSentCharIdx": "299",
+            "docSentText": "We ask that you respect their privacy during this time.\"Diggs - who is currently starring in The Best Man Holiday - and Menzel, both 42, met as costars in the original production of the Broadway musical Rent in the mid-1990s.",
+            "docSpanText": "and Menzel, both 42, met as costars in the original production of the Broadway musical Rent in the mid-1990s",
+            "docSpanOffsets": [
+                [
+                    415,
+                    523
+                ]
+            ],
+            "sent_idx": 4
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 4,
+            "scuSentence": null,
+            "docSentCharIdx": "525",
+            "docSentText": "They married in 2003 and had a son , Walker, in September 2009.Menzel, a Tony Award winner for Wicked who's currently voicing a character in Frozen, spoke to PEOPLE about the marriage earlier this year, saying it wasn't always smooth sailing.\"We work at it,\" she said.",
+            "docSpanText": "They married in 2003",
+            "docSpanOffsets": [
+                [
+                    525,
+                    545
+                ]
+            ],
+            "sent_idx": 5
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 5,
+            "scuSentence": null,
+            "docSentCharIdx": "525",
+            "docSentText": "They married in 2003 and had a son , Walker, in September 2009.Menzel, a Tony Award winner for Wicked who's currently voicing a character in Frozen, spoke to PEOPLE about the marriage earlier this year, saying it wasn't always smooth sailing.\"We work at it,\" she said.",
+            "docSpanText": "had a son ,",
+            "docSpanOffsets": [
+                [
+                    550,
+                    561
+                ]
+            ],
+            "sent_idx": 5
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 5,
+            "scuSentence": null,
+            "docSentCharIdx": "525",
+            "docSentText": "They married in 2003 and had a son , Walker, in September 2009.Menzel, a Tony Award winner for Wicked who's currently voicing a character in Frozen, spoke to PEOPLE about the marriage earlier this year, saying it wasn't always smooth sailing.\"We work at it,\" she said.",
+            "docSpanText": "in September 2009.Menzel",
+            "docSpanOffsets": [
+                [
+                    570,
+                    594
+                ]
+            ],
+            "sent_idx": 5
+        },
+        {
+            "documentFile": "1.txt",
+            "scuSentCharIdx": 6,
+            "scuSentence": null,
+            "docSentCharIdx": "525",
+            "docSentText": "They married in 2003 and had a son , Walker, in September 2009.Menzel, a Tony Award winner for Wicked who's currently voicing a character in Frozen, spoke to PEOPLE about the marriage earlier this year, saying it wasn't always smooth sailing.\"We work at it,\" she said.",
+            "docSpanText": "spoke to PEOPLE about the marriage earlier this year, saying it wasn't always smooth sailing.\"We work at it,\" she said",
+            "docSpanOffsets": [
+                [
+                    674,
+                    792
+                ]
+            ],
+            "sent_idx": 5
+        }
+    ],
+    "response": "Taye Diggs and Idina Menzel are separating after more than a decade of marriage, Menzel's rep confirms to Us. The 42-year-olds first met in 1995 while both were starring in the original Broadway production of Rent, and later co-starred in the film version of the musical. They married in January 2003 and have a 4-year-old son together. No word on the cause for the split, but Us notes they were plagued by cheating rumors over the summer, and People points out that in April, Menzel said that they sometimes had a long-distance marriage, which can be hard but \"we work at it.\"",
+    "query": null
+}

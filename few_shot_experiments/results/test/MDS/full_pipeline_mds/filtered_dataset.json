@@ -1,0 +1,834 @@
+{
+    "fully_cited_count": 1,
+    "incomplete_cite_list": {
+        "flags": 3,
+        "example": {
+            "id": 3,
+            "document": [
+                {
+                    "raw_text": "If you are a software developer in your 20s or 30s, you've grown up in a world dominated by Linux. It has been a significant player in the data center for decades, and while it's hard to find definitive operating system market share reports, Linux's share of data center operating systems could be as high as 70%, with Windows variants carrying nearly all the remaining percentage. Developers using any major public cloud can expect the target system will run Linux. Evidence that Linux is everywhere has grown in recent years when you add in Android and Linux-based embedded systems in smartphones, TVs, automobiles, and many other devices.Even so, most software developers, even those who have grown up during this venerable \"Linux revolution\" have at least heard of Unix. It sounds similar to Linux, and you've probably heard people use these terms interchangeably. Or maybe you've heard Linux called a \"Unix-like\" operating system.So, what is this Unix? The caricatures speak of wizard-like \"graybeards\" sitting behind glowing green screens, writing C code and shell scripts, powered by old-fashioned, drip-brewed coffee. But Unix has a much richer history beyond those bearded C programmers from the 1970s. While articles detailing the history of Unix and \"Unix vs. Linux\" comparisons abound, this article will offer a high-level background and a list of major differences between these complementary worlds.Unix's beginningsThe history of Unix begins at AT&T Bell Labs in the late 1960s with a small team of programmers looking to write a multi-tasking, multi-user operating system for the PDP-7. Two of the most notable members of this team at the Bell Labs research facility were Ken Thompson and Dennis Ritchie. While many of Unix's concepts were derivative of its predecessor (Multics), the Unix team's decision early in the 1970s to rewrite this small operating system in the C language is what separated Unix from all others. At the time, operating systems were rarely, if ever, portable. Instead, by nature of their design and low-level source language, operating systems were tightly linked to the hardware platform for which they had been authored. By refactoring Unix on the C programming language, Unix could now be ported to many hardware architectures.In addition to this new portability, which allowed Unix to quickly expand beyond Bell Labs to other research, academic, and even commercial uses, several key of the operating system's design tenets were attractive to users and programmers. For one, Ken Thompson's Unix philosophy became a powerful model of modular software design and computing. The Unix philosophy recommended utilizing small, purpose-built programs in combination to do complex overall tasks. Since Unix was designed around files and pipes, this model of \"piping\" inputs and outputs of programs together into a linear set of operations on the input is still in vogue today. In fact, the current cloud serverless computing model owes much of its heritage to the Unix philosophy.Rapid growth and competitionThrough the late 1970s and 80s, Unix became the root of a family tree that expanded across research, academia, and a growing commercial Unix operating system business. Unix was not open source software, and the Unix source code was licensable via agreements with its owner, AT&T. The first known software license was sold to the University of Illinois in 1975.Unix grew quickly in academia, with Berkeley becoming a significant center of activity, given Ken Thompson's sabbatical there in the '70s. With all the activity around Unix at Berkeley, a new delivery of Unix software was born: the Berkeley Software Distribution, or BSD. Initially, BSD was not an alternative to AT&T's Unix, but an add-on with additional software and capabilities. By the time 2BSD (the Second Berkeley Software Distribution) arrived in 1979, Bill Joy, a Berkeley grad student, had added now-famous programs such asvi and the C shell (/bin/csh).In addition to BSD, which became one of the most popular branches of the Unix family, Unix's commercial offerings exploded through the 1980s and into the '90s with names like HP-UX, IBM's AIX, Sun's Solaris, Sequent, and Xenix. As the branches grew from the original root, the \"Unix wars\" began, and standardization became a new focus for the community. The POSIX standard was born in 1988, as well as other standardization follow-ons via The Open Group into the 1990s.Around this time AT&T and Sun released System V Release 4 (SVR4), which was adopted by many commercial vendors. Separately, the BSD family of operating systems had grown over the years, leading to some open source variations that were released under the now-familiar BSD license. This included FreeBSD, OpenBSD, and NetBSD, each with a slightly different target market in the Unix server industry. These Unix variants continue to have some usage today, although many have seen their server market share dwindle into the single digits (or lower). BSD may have the largest install base of any modern Unix system today. Also, every Apple Mac hardware unit shipped in recent history can be claimed by BSD, as its OS X (now macOS) operating system is a BSD-derivative.While the full history of Unix and its academic and commercial variants could take many more pages, for the sake of our article focus, let's move on to the rise of Linux.Enter LinuxWhat we call the Linux operating system today is really the combination of two efforts from the early 1990s. Richard Stallman was looking to create a truly free and open source alternative to the proprietary Unix system. He was working on the utilities and programs under the name GNU, a recursive acronym meaning \"GNU's not Unix!\" Although there was a kernel project underway, it turned out to be difficult going, and without a kernel, the free and open source operating system dream could not be realized. It was Linus Torvald's work—producing a working and viable kernel that he called Linux—that brought the complete operating system to life. Given that Linus was using several GNU tools (e.g., the GNU Compiler Collection, or GCC), the marriage of the GNU tools and the Linux kernel was a perfect match.Linux distributions came to life with the components of GNU, the Linux kernel, MIT's X-Windows GUI, and other BSD components that could be used under the open source BSD license. The early popularity of distributions like Slackware and then Red Hat gave the \"common PC user\" of the 1990s access to the Linux operating system and, with it, many of the proprietary Unix system capabilities and utilities they used in their work or academic lives.Because of the free and open source standing of all the Linux components, anyone could create a Linux distribution with a bit of effort, and soon the total number of distros reached into the hundreds. Of course, many developers utilize Linux either via cloud providers or by using popular free distributions like Fedora, Canonical's Ubuntu, Debian, Arch Linux, Gentoo, and many other variants. Commercial Linux offerings, which provide support on top of the free and open source components, became viable as many enterprises, including IBM, migrated from proprietary Unix to offering middleware and software solutions atop Linux. Red Hat built a model of commercial support around Red Hat Enterprise Linux, as did German provider SUSE with SUSE Linux Enterprise Server (SLES).Comparing Unix and LinuxSo far, we've looked at the history of Unix and the rise of Linux and the GNU/Free Software Foundation underpinnings of a free and open source alternative to Unix. Let's examine the differences between these two operating systems that share much of the same heritage and many of the same goals.From a user experience perspective, not very much is different! Much of the attraction of Linux was the operating system's availability across many hardware architectures (including the modern PC) and ability to use tools familiar to Unix system administrators and users.Because of POSIX standards and compliance, software written on Unix could be compiled for a Linux operating system with a usually limited amount of porting effort. Shell scripts could be used directly on Linux in many cases. While some tools had slightly different flag/command-line options between Unix and Linux, many operated the same on both.One side note is that the popularity of the macOS hardware and operating system as a platform for development that mainly targets Linux may be attributed to the BSD-like macOS operating system. Many tools and scripts meant for a Linux system work easily within the macOS terminal. Many open source software components available on Linux are easily available through tools like Homebrew.The remaining differences between Linux and Unix are mainly related to the licensing model: open source vs. proprietary, licensed software. Also, the lack of a common kernel within Unix distributions has implications for software and hardware vendors. For Linux, a vendor can create a device driver for a specific hardware device and expect that, within reason, it will operate across most distributions. Because of the commercial and academic branches of the Unix tree, a vendor might have to write different drivers for variants of Unix and have licensing and other concerns related to access to an SDK or a distribution model for the software as a binary device driver across many Unix variants.As both communities have matured over the past decade, many of the advancements in Linux have been adopted in the Unix world. Many GNU utilities were made available as add-ons for Unix systems where developers wanted features from GNU programs that aren't part of Unix. For example, IBM's AIX offered an AIX Toolbox for Linux Applications with hundreds of GNU software packages (like Bash, GCC, OpenLDAP, and many others) that could be added to an AIX installation to ease the transition between Linux and Unix-based AIX systems.Proprietary Unix is still alive and well and, with many major vendors promising support for their current releases well into the 2020s, it goes without saying that Unix will be around for the foreseeable future. Also, the BSD branch of the Unix tree is open source, and NetBSD, OpenBSD, and FreeBSD all have strong user bases and open source communities that may not be as visible or active as Linux, but are holding their own in recent server share reports, with well above the proprietary Unix numbers in areas like web serving.Where Linux has shown a significant advantage over proprietary Unix is in its availability across a vast number of hardware platforms and devices. The Raspberry Pi, popular with hobbyists and enthusiasts, is Linux-driven and has opened the door for an entire spectrum of IoT devices running Linux. We've already mentioned Android devices, autos (with Automotive Grade Linux), and smart TVs, where Linux has large market share. Every cloud provider on the planet offers virtual servers running Linux, and many of today's most popular cloud-native stacks are Linux-based, whether you're talking about container runtimes or Kubernetes or many of the serverless platforms that are gaining popularity.One of the most revealing representations of Linux's ascendancy is Microsoft's transformation in recent years. If you told software developers a decade ago that the Windows operating system would \"run Linux\" in 2016, most of them would have laughed hysterically. But the existence and popularity of the Windows Subsystem for Linux (WSL), as well as more recently announced capabilities like the Windows port of Docker, including LCOW (Linux containers on Windows) support, are evidence of the impact that Linux has had—and clearly will continue to have—across the software world.This article was originally published in May 2018 and has been updated by the editor.8 Comments",
+                    "url": "https://opensource.com/article/18/5/differences-between-linux-and-unix",
+                    "cleaned_text": "If you are a software developer in your 20s or 30s, you've grown up in a world dominated by Linux. It has been a significant player in the data center for decades, and while it's hard to find definitive operating system market share reports, Linux's share of data center operating systems could be as high as 70%, with Windows variants carrying nearly all the remaining percentage. Developers using any major public cloud can expect the target system will run Linux. Evidence that Linux is everywhere has grown in recent years when you add in Android and Linux-based embedded systems in smartphones, TVs, automobiles, and many other devices.\n\nEven so, most software developers, even those who have grown up during this venerable \"Linux revolution\" have at least heard of Unix. It sounds similar to Linux, and you've probably heard people use these terms interchangeably. Or maybe you've heard Linux called a \"Unix-like\" operating system.\n\nSo, what is this Unix? The caricatures speak of wizard-like \"graybeards\" sitting behind glowing green screens, writing C code and shell scripts, powered by old-fashioned, drip-brewed coffee. But Unix has a much richer history beyond those bearded C programmers from the 1970s. While articles detailing the history of Unix and \"Unix vs. Linux\" comparisons abound, this article will offer a high-level background and a list of major differences between these complementary worlds.\n\nUnix's beginnings\nThe history of Unix begins at AT&T Bell Labs in the late 1960s with a small team of programmers looking to write a multi-tasking, multi-user operating system for the PDP-7. Two of the most notable members of this team at the Bell Labs research facility were Ken Thompson and Dennis Ritchie. While many of Unix's concepts were derivative of its predecessor (Multics), the Unix team's decision early in the 1970s to rewrite this small operating system in the C language is what separated Unix from all others. At the time, operating systems were rarely, if ever, portable. Instead, by nature of their design and low-level source language, operating systems were tightly linked to the hardware platform for which they had been authored. By refactoring Unix on the C programming language, Unix could now be ported to many hardware architectures.\n\nIn addition to this new portability, which allowed Unix to quickly expand beyond Bell Labs to other research, academic, and even commercial uses, several key of the operating system's design tenets were attractive to users and programmers. For one, Ken Thompson's Unix philosophy became a powerful model of modular software design and computing. The Unix philosophy recommended utilizing small, purpose-built programs in combination to do complex overall tasks. Since Unix was designed around files and pipes, this model of \"piping\" inputs and outputs of programs together into a linear set of operations on the input is still in vogue today. In fact, the current cloud serverless computing model owes much of its heritage to the Unix philosophy.\n\nRapid growth and competition\nThrough the late 1970s and 80s, Unix became the root of a family tree that expanded across research, academia, and a growing commercial Unix operating system business. Unix was not open source software, and the Unix source code was licensable via agreements with its owner, AT&T. The first known software license was sold to the University of Illinois in 1975.\n\nUnix grew quickly in academia, with Berkeley becoming a significant center of activity, given Ken Thompson's sabbatical there in the '70s. With all the activity around Unix at Berkeley, a new delivery of Unix software was born: the Berkeley Software Distribution, or BSD. Initially, BSD was not an alternative to AT&T's Unix, but an add-on with additional software and capabilities. By the time 2BSD (the Second Berkeley Software Distribution) arrived in 1979, Bill Joy, a Berkeley grad student, had added now-famous programs such asvi and the C shell (/bin/csh).\n\nIn addition to BSD, which became one of the most popular branches of the Unix family, Unix's commercial offerings exploded through the 1980s and into the '90s with names like HP-UX, IBM's AIX, Sun's Solaris, Sequent, and Xenix. As the branches grew from the original root, the \"Unix wars\" began, and standardization became a new focus for the community. The POSIX standard was born in 1988, as well as other standardization follow-ons via The Open Group into the 1990s.\n\nAround this time AT&T and Sun released System V Release 4 (SVR4), which was adopted by many commercial vendors. Separately, the BSD family of operating systems had grown over the years, leading to some open source variations that were released under the now-familiar BSD license. This included FreeBSD, OpenBSD, and NetBSD, each with a slightly different target market in the Unix server industry. These Unix variants continue to have some usage today, although many have seen their server market share dwindle into the single digits (or lower). BSD may have the largest install base of any modern Unix system today. Also, every Apple Mac hardware unit shipped in recent history can be claimed by BSD, as its OS X (now macOS) operating system is a BSD-derivative.\n\nWhile the full history of Unix and its academic and commercial variants could take many more pages, for the sake of our article focus, let's move on to the rise of Linux.\nEnter Linux\nWhat we call the Linux operating system today is really the combination of two efforts from the early 1990s. Richard Stallman was looking to create a truly free and open source alternative to the proprietary Unix system. He was working on the utilities and programs under the name GNU, a recursive acronym meaning \"GNU's not Unix!\" Although there was a kernel project underway, it turned out to be difficult going, and without a kernel, the free and open source operating system dream could not be realized. It was Linus Torvald's work—producing a working and viable kernel that he called Linux—that brought the complete operating system to life. Given that Linus was using several GNU tools (e.g., the GNU Compiler Collection, or GCC), the marriage of the GNU tools and the Linux kernel was a perfect match.\n\nLinux distributions came to life with the components of GNU, the Linux kernel, MIT's X-Windows GUI, and other BSD components that could be used under the open source BSD license. The early popularity of distributions like Slackware and then Red Hat gave the \"common PC user\" of the 1990s access to the Linux operating system and, with it, many of the proprietary Unix system capabilities and utilities they used in their work or academic lives.\n\nBecause of the free and open source standing of all the Linux components, anyone could create a Linux distribution with a bit of effort, and soon the total number of distros reached into the hundreds. Of course, many developers utilize Linux either via cloud providers or by using popular free distributions like Fedora, Canonical's Ubuntu, Debian, Arch Linux, Gentoo, and many other variants. Commercial Linux offerings, which provide support on top of the free and open source components, became viable as many enterprises, including IBM, migrated from proprietary Unix to offering middleware and software solutions atop Linux. Red Hat built a model of commercial support around Red Hat Enterprise Linux, as did German provider SUSE with SUSE Linux Enterprise Server (SLES).\n\nComparing Unix and Linux\nSo far, we've looked at the history of Unix and the rise of Linux and the GNU/Free Software Foundation underpinnings of a free and open source alternative to Unix. Let's examine the differences between these two operating systems that share much of the same heritage and many of the same goals.\n\nFrom a user experience perspective, not very much is different! Much of the attraction of Linux was the operating system's availability across many hardware architectures (including the modern PC) and ability to use tools familiar to Unix system administrators and users.\n\n"
+                },
+                {
+                    "raw_text": "LinuxOur editors will review what you’ve submitted and determine whether to revise the article.- Key People:- Linus Torvalds Richard Stallman- Related Topics:- open source operating system AndroidRecent NewsLinux, computer operating system created in the early 1990s by Finnish software engineer Linus Torvalds and the Free Software Foundation (FSF).While still a student at the University of Helsinki, Torvalds started developing Linux to create a system similar to MINIX, a UNIX operating system. In 1991 he released version 0.02; Version 1.0 of the Linux kernel, the core of the operating system, was released in 1994. About the same time, American software developer Richard Stallman and the FSF made efforts to create an open-source UNIX-like operating system called GNU. In contrast to Torvalds, Stallman and the FSF started by creating utilities for the operating system first. These utilities were then added to the Linux kernel to create a complete system called GNU/Linux, or, less precisely, just Linux.Linux grew throughout the 1990s because of the efforts of hobbyist developers. Although Linux is not as user-friendly as the popular Microsoft Windows and Mac OS operating systems, it is an efficient and reliable system that rarely crashes. Combined with Apache, an open-source Web server, Linux accounts for most of the servers used on the Internet. Because it is open-source, and thus modifiable for different uses, Linux is popular for systems as diverse as cellular telephones and supercomputers. Android, Google’s operating system for mobile devices, has at its core a modified Linux kernel, and Chrome OS, Google’s operating system that uses the Chrome browser, is also Linux-based. The addition of user-friendly desktop environments, office suites, Web browsers, and even games helped to increase Linux’s popularity and make it more suitable for home and office desktops. New distributions (packages of Linux software) have been created since the 1990s. Some of the more well-known distributions include MX Linux, Manjaro, Linux Mint, and Ubuntu.",
+                    "url": "https://www.britannica.com/technology/Linux",
+                    "cleaned_text": "Linux\nLinux, computer operating system created in the early 1990s by Finnish software engineer Linus Torvalds and the Free Software Foundation (FSF).\nWhile still a student at the University of Helsinki, Torvalds started developing Linux to create a system similar to MINIX, a UNIX operating system. In 1991 he released version 0.02; Version 1.0 of the Linux kernel, the core of the operating system, was released in 1994. About the same time, American software developer Richard Stallman and the FSF made efforts to create an open-source UNIX-like operating system called GNU. In contrast to Torvalds, Stallman and the FSF started by creating utilities for the operating system first. These utilities were then added to the Linux kernel to create a complete system called GNU/Linux, or, less precisely, just Linux.\n\nLinux grew throughout the 1990s because of the efforts of hobbyist developers. Although Linux is not as user-friendly as the popular Microsoft Windows and Mac OS operating systems, it is an efficient and reliable system that rarely crashes. Combined with its open-source nature, Linux has become a popular choice for servers and other computing systems.\n\nMarkdown formatted text:\n# Linux\nLinux, computer operating system created in the early 1990s by Finnish software engineer Linus Torvalds and the Free Software Foundation (FSF).\nWhile still a student at the University of Helsinki, Torvalds started developing Linux to create a system similar to MINIX, a UNIX operating system. In 1991 he released version 0.02; Version 1.0 of the Linux kernel, the core of the operating system, was released in 1994. About the same time, American software developer Richard Stallman and the FSF made efforts to create an open-source UNIX-like operating system called GNU. In contrast to Torvalds, Stallman and the FSF started by creating utilities for the operating system first. These utilities were then added to the Linux kernel to create a complete system called GNU/Linux, or, less precisely, just Linux.\n\nLinux grew throughout the 1990s because of the efforts of hobbyist developers. Although Linux is not as user-friendly as the popular Microsoft Windows and Mac OS operating systems, it is an efficient and reliable system that rarely crashes. Combined with its open-source nature, Linux has become a popular choice for servers and other computing systems.\n\n"
+                },
+                {
+                    "raw_text": "In 1969-1970, Kenneth Thompson, Dennis Ritchie, and others at AT&T Bell Labs began developing a small operating system on a little-used PDP-7. The operating system was soon christened Unix, a pun on an earlier operating system project called MULTICS. In 1972-1973 the system was rewritten in the programming language C, an unusual step that was visionary: due to this decision, Unix was the first widely-used operating system that could switch from and outlive its original hardware. Other innovations were added to Unix as well, in part due to synergies between Bell Labs and the academic community. In 1979, the ``seventh edition'' (V7) version of Unix was released, the grandfather of all extant Unix systems.After this point, the history of Unix becomes somewhat convoluted. The academic community, led by Berkeley, developed a variant called the Berkeley Software Distribution (BSD), while AT&T continued developing Unix under the names ``System III'' and later ``System V''. In the late 1980's through early 1990's the ``wars'' between these two major strains raged. After many years each variant adopted many of the key features of the other. Commercially, System V won the ``standards wars'' (getting most of its interfaces into the formal standards), and most hardware vendors switched to AT&T's System V. However, System V ended up incorporating many BSD innovations, so the resulting system was more a merger of the two branches. The BSD branch did not die, but instead became widely used for research, for PC hardware, and for single-purpose servers (e.g., many web sites use a BSD derivative).The result was many different versions of Unix, all based on the original seventh edition. Most versions of Unix were proprietary and maintained by their respective hardware vendor, for example, Sun Solaris is a variant of System V. Three versions of the BSD branch of Unix ended up as open source: FreeBSD (concentrating on ease-of-installation for PC-type hardware), NetBSD (concentrating on many different CPU architectures), and a variant of NetBSD, OpenBSD (concentrating on security). More general information about Unix history can be found at http://www.datametrics.com/tech/unix/uxhistry/brf-hist.htm, http://perso.wanadoo.fr/levenez/unix, and http://www.crackmonkey.org/unix.html. Much more information about the BSD history can be found in [McKusick 1999] and ftp://ftp.freebsd.org/pub/FreeBSD/FreeBSD-current/src/share/misc/bsd-family-tree.A slightly old but interesting advocacy piece that presents arguments for using Unix-like systems (instead of Microsoft's products) is John Kirch's paper ``Microsoft Windows NT Server 4.0 versus UNIX''.In 1984 Richard Stallman's Free Software Foundation (FSF) began the GNU project, a project to create a free version of the Unix operating system. By free, Stallman meant software that could be freely used, read, modified, and redistributed. The FSF successfully built a vast number of useful components, including a C compiler (gcc), an impressive text editor (emacs), and a host of fundamental tools. However, in the 1990's the FSF was having trouble developing the operating system kernel [FSF 1998]; without a kernel their dream of a completely free operating system would not be realized.In 1991 Linus Torvalds began developing an operating system kernel, which he named ``Linux'' [Torvalds 1999]. This kernel could be combined with the FSF material and other components (in particular some of the BSD components and MIT's X-windows software) to produce a freely-modifiable and very useful operating system. This book will term the kernel itself the ``Linux kernel'' and an entire combination as ``Linux''. Note that many use the term ``GNU/Linux'' instead for this combination.In the Linux community, different organizations have combined the available components differently. Each combination is called a ``distribution'', and the organizations that develop distributions are called ``distributors''. Common distributions include Red Hat, Mandrake, SuSE, Caldera, Corel, and Debian. There are differences between the various distributions, but all distributions are based on the same foundation: the Linux kernel and the GNU glibc libraries. Since both are covered by ``copyleft'' style licenses, changes to these foundations generally must be made available to all, a unifying force between the Linux distributions at their foundation that does not exist between the BSD and AT&T-derived Unix systems. This book is not specific to any Linux distribution; when it discusses Linux it presumes Linux kernel version 2.2 or greater and the C library glibc 2.1 or greater, valid assumptions for essentially all current major Linux distributions.Increased interest in software that is freely shared has made it increasingly necessary to define and explain it. A widely used term is ``open source software'', which is further defined in [OSI 1999]. Eric Raymond [1997, 1998] wrote several seminal articles examining its various development processes. Another widely-used term is ``free software'', where the ``free'' is short for ``freedom'': the usual explanation is ``free speech, not free beer.'' Neither phrase is perfect. The term ``free software'' is often confused with programs whose executables are given away at no charge, but whose source code cannot be viewed, modified, or redistributed. Conversely, the term ``open source'' is sometime (ab)used to mean software whose source code is visible, but for which there are limitations on use, modification, or redistribution. This book uses the term ``open source'' for its usual meaning, that is, software which has its source code freely available for use, viewing, modification, and redistribution; a more detailed definition is contained in the Open Source Definition. In some cases, a difference in motive is suggested; those preferring the term ``free software'' wish to strongly emphasize the need for freedom, while those using the term may have other motives (e.g., higher reliability) or simply wish to appear less strident. For information on this definition of free software, and the motivations behind it, can be found at http://www.fsf.org.Those interested in reading advocacy pieces for open source software and free software should see http://www.opensource.org and http://www.fsf.org. There are other documents which examine such software, for example, Miller [1995] found that the open source software were noticeably more reliable than proprietary software (using their measurement technique, which measured resistance to crashing due to random input).This book uses the term ``Unix-like'' to describe systems intentionally like Unix. In particular, the term ``Unix-like'' includes all major Unix variants and Linux distributions. Note that many people simply use the term ``Unix'' to describe these systems instead. Originally, the term ``Unix'' meant a particular product developed by AT&T. Today, the Open Group owns the Unix trademark, and it defines Unix as ``the worldwide Single UNIX Specification''.Linux is not derived from Unix source code, but its interfaces are intentionally like Unix. Therefore, Unix lessons learned generally apply to both, including information on security. Most of the information in this book applies to any Unix-like system. Linux-specific information has been intentionally added to enable those using Linux to take advantage of Linux's capabilities.Unix-like systems share a number of security mechanisms, though there are subtle differences and not all systems have all mechanisms available. All include user and group ids (uids and gids) for each process and a filesystem with read, write, and execute permissions (for user, group, and other). See Thompson [1974] and Bach [1986] for general information on Unix systems, including their basic security mechanisms. Chapter 3 summarizes key security features of Unix and Linux.",
+                    "url": "https://tldp.org/HOWTO/Secure-Programs-HOWTO/history.html",
+                    "cleaned_text": "In 1969-1970, Kenneth Thompson, Dennis Ritchie, and others at AT&T Bell Labs began developing a small operating system on a little-used PDP-7. The operating system was soon christened Unix, a pun on an earlier operating system project called MULTICS. In 1972-1973 the system was rewritten in the programming language C, an unusual step that was visionary: due to this decision, Unix was the first widely-used operating system that could switch from and outlive its original hardware. Other innovations were added to Unix as well, in part due to synergies between Bell Labs and the academic community. In 1979, the \"seventh edition\" (V7) version of Unix was released, the grandfather of all extant Unix systems.\n\nAfter this point, the history of Unix becomes somewhat convoluted. The academic community, led by Berkeley, developed a variant called the Berkeley Software Distribution (BSD), while AT&T continued developing Unix under the names \"System III\" and later \"System V\". In the late 1980's through early 1990's the \"wars\" between these two major strains raged. After many years each variant adopted many of the key features of the other. Commercially, System V won the \"standards wars\" (getting most of its interfaces into the formal standards), and most hardware vendors switched to AT&T's System V. However, System V ended up incorporating many BSD innovations, so the resulting system was more a merger of the two branches. The BSD branch did not die, but instead became widely used for research, for PC hardware, and for single-purpose servers (e.g., many web sites use a BSD derivative).\n\nThe result was many different versions of Unix, all based on the original seventh edition. Most versions of Unix were proprietary and maintained by their respective hardware vendor, for example, Sun Solaris is a variant of System V. Three versions of the BSD branch of Unix ended up as open source: FreeBSD (concentrating on ease-of-installation for PC-type hardware), NetBSD (concentrating on many different CPU architectures), and a variant of NetBSD, OpenBSD (concentrating on security).\n\nIn 1984 Richard Stallman's Free Software Foundation (FSF) began the GNU project, a project to create a free version of the Unix operating system. By free, Stallman meant software that could be freely used, read, modified, and redistributed. The FSF successfully built a vast number of useful components, including a C compiler (gcc), an impressive text editor (emacs), and a host of fundamental tools. However, in the 1990's the FSF was having trouble developing the operating system kernel [FSF 1998]; without a kernel their dream of a completely free operating system would not be realized.\n\nIn 1991 Linus Torvalds began developing an operating system kernel, which he named \"Linux\" [Torvalds 1999]. This kernel could be combined with the FSF material and other components (in particular some of the BSD components and MIT's X-windows software) to produce a freely-modifiable and very useful operating system. This book will term the kernel itself the \"Linux kernel\" and an entire combination as \"Linux\". Note that many use the term \"GNU/Linux\" instead for this combination.\n\nIn the Linux community, different organizations have combined the available components differently. Each combination is called a \"distribution\", and the organizations that develop distributions are called \"distributors\". Common distributions include Red Hat, Mandrake, SuSE, Caldera, Corel, and Debian. There are differences between the various distributions, but all distributions are based on the same foundation: the Linux kernel and the GNU glibc libraries. Since both are covered by \"copyleft\" style licenses, changes to these foundations generally must be made available to all, a unifying force between the Linux distributions at their foundation that does not exist between the BSD and AT&T-derived Unix systems. This book is not specific to any Linux distribution; when it discusses Linux it presumes Linux kernel version 2.2 or greater and the C library glibc 2.1 or greater, valid assumptions for essentially all current major Linux distributions.\n\nIncreased interest in software that is freely shared has made it increasingly necessary to define and explain it. A widely used term is \"open source software\", which is further defined in [OSI 1999]. Eric Raymond [1997, 1998] wrote several seminal articles examining its various development processes. Another widely-used term is \"free software\", where the \"free\" is short for \"freedom\": the usual explanation is \"free speech, not free beer.\" Neither phrase is perfect. The term \"free software\" is often confused with programs whose executables are given away at no charge, but whose source code cannot be viewed, modified, or redistributed. Conversely, the term \"open source\" is sometime (ab)used to mean software whose source code is visible, but for which there are limitations on use, modification, or redistribution. This book uses the term \"open source\" for its usual meaning, that is, software which has its source code freely available for use, viewing, modification, and redistribution; a more detailed definition is contained in the Open Source Definition. In some cases, a difference in motive is suggested; those preferring the term \"free software\" wish to strongly emphasize the need for freedom, while those using the term may have other motives (e.g., higher reliability) or simply wish to appear less strident. For information on this definition of free software, and the motivations behind it, can be found at http://www.fsf.org.\n\nThose interested in reading advocacy pieces for open source software and free software should see http://www.opensource.org and http://www.fsf.org. There are other documents which examine such software, for example, Miller [1995] found that the open source software were noticeably more reliable than proprietary software (using their measurement technique, which measured resistance to crashing due to random input).\n\nThis book uses the term \"Unix-like\" to describe systems intentionally like Unix. In particular, the term \"Unix-like\" includes all major Unix variants and Linux distributions. Note that many people simply use the term \"Unix\" to describe these systems instead. Originally, the term \"Unix\" meant a particular product developed by AT&T. Today, the Open Group owns the Unix trademark, and it defines Unix as \"the worldwide Single UNIX Specification\".\n\nLinux is not derived from Unix source code, but its interfaces are intentionally like Unix. Therefore, Unix lessons learned generally apply to both, including information on security. Most of the information in this book applies to any Unix-like system. Linux-specific information has been intentionally added to enable those using Linux to take advantage of Linux's capabilities.\n\nUnix-like systems share a number of security mechanisms, though there are subtle differences and not all systems have all mechanisms available. All include user and group ids (uids and gids) for each process and a filesystem with read, write, and execute permissions (for user, group, and other). See Thompson [1974] and Bach [1986] for general information on Unix systems, including their basic security mechanisms. Chapter 3 summarizes key security features of Unix and Linux.\n\n"
+                },
+                {
+                    "raw_text": "||A Quick History of UNIXIn order to define UNIX, it helps to look at its history. In 1969, Ken Thompson, Dennis Ritchie and others started work on what was to become UNIX on a \"little-used PDP-7 in a corner\" at AT&T Bell Labs. For ten years, the development of UNIX proceeded at AT&T in numbered versions. V4 (1974) was re-written in C -- a major milestone for the operating system's portability among different systems. V6 (1975) was the first to become available outside Bell Labs -- it became the basis of the first version of UNIX developed at the University of California Berkeley.Bell Labs continued work on UNIX into the 1980s, culminating in the release of System V (as in \"five,\" not the letter) in 1983 and System V, Release 4 (abbreviated SVR4) in 1989. Meanwhile, programmers at the University of California hacked mightily on the source code AT&T had released, leading to many a master thesis. The Berkeley Standard Distribution (BSD) became a second major variant of \"UNIX.\" It was widely deployed in both university and corporate computing environments starting with the release of BSD 4.2 in 1984. Some of its features were incorporated into SVR4.As the 1990s opened, AT&T's source code licensing had created a flourishing market for hundreds of UNIX variants by different manufacturers. AT&T sold its UNIX business to Novell in 1993, and Novell sold it to the Santa Cruz Operation two years later. In the meantime, the UNIX trademark had been passed to the X/Open consortium, which eventually merged to form The Open Group.1While the stewardship of UNIX was passing from entity to entity, several long-running development efforts started bearing fruit. Traditionally, in order to get a BSD system working, you needed a source code license from AT&T. But by the early 1990s, Berkeley hackers had done so much work on BSD that most of the original AT&T source code was long gone. A succession of programmers, starting with William and Lynne Jolitz, started work on the Net distribution of BSD, leading to the release of 386BSD version 0.1 on Bastille Day, 1992. This original \"free source\" BSD was spun out into three major distributions, each of which has a dedicated following: NetBSD, FreeBSD, and OpenBSD, all of which are based on BSD 4.4.2BSD wasn't the first attempt at a \"free\" UNIX. In 1984, programmer Richard Stallman started work on a free UNIX clone known as GNU (GNU's Not UNIX). By the early 1990s, the GNU Project had achieved several programming milestones, including the release of the GNU C library and the Bourne Again SHell (bash). The whole system was basically finished, except for one critical element: a working kernel.Enter Linus Torvalds, a student at the University of Helsinki in Finland. Linus looked at a small UNIX system called Minix and decided he could do better. In the fall of 1991, he released the source code for a freeware kernel called \"Linux\" -- a combination of his first name and Minux, pronounced lynn-nucks.3 By 1994, Linus and a far-flung team of kernel hackers were able to release version 1.0 of Linux. Linus and friends had a free kernel; Stallman and friends had the rest of a free UNIX clone system: People could then put the Linux kernel together with GNU to make a complete free system. This system is known as \"Linux,\" though Stallman prefers the appellation \"GNU/Linux system.\"4 There are several distinct GNU/Linux distributions: some are available with commercial support from companies like Red Hat, Caldera Systems, and S.U.S.E.; others, like Debian GNU/Linux, are more closely aligned with the original free software concept.The spread of Linux, now up to kernel version 2.2, has been a startling phenomenon. Linux runs on several different chip architectures and has been adopted or supported to varying extents by several old-line UNIX vendors like Hewlett-Packard, Silicon Graphics, and Sun Microsystems, by PC vendors like Compaq and Dell, and by major software vendors like Oracle and IBM. Perhaps the most delicious irony has been the response of Microsoft, which acknowledges the competitive threat of ubiquitous free software but seems unwilling or unable to respond with open-source software of its own.5Microsoft has, however, struck blows with Windows NT (Windows 2000). During the late 1990s, vendor after vendor has abandoned the UNIX server platform in favor of Windows NT or wavered in their support. Silicon Graphics Inc., for example, has decided that Intel hardware and NT is the graphics platform of the future.The phenomenon of old-line UNIX vendors jumping ship and the concurrent rush to Linux by vendors large and small brings us back to the question at the top of this section: What is UNIX? While one can abide by the legal definition as embodied in the trademark, I believe that this does a major disservice to the industry. As the base software of the Internet, UNIX technology is one the significant achievements of 20th century civilization. To restrict it to a narrow legal or technical definition -- as formulated by some of the vendors now abandoning it -- is to deny its ongoing relevance and importance, which is most evident in the amazing popularity and strength of UNIX-like clones such as GNU/Linux and BSD.For the purposes of the book, I define UNIX asA set of enabling technologies first developed at AT&T that have been incorporated into several legally distinct but closely related operating systems, each of which can be considered to be a \"UNIX system.\" If it looks like UNIX, operates like UNIX, runs common UNIX utilities and programs, and is developed with UNIX as a model, it's UNIX.1.This version of events is captured by the History & Timeline that can be found athttp://www.UNIX-systems.org/what_is_unix/2. For more information about the *BSD family, see the FAQ at http://www.faqs.org/faqs/386bsd-faq/part1/3.Linux is a trademark of Linus Torvalds. See \"Linux Trademark dispute resolved, Linus Torvalds is owner!\" atCopyright © 1999 by The McGraw-Hill Companies. Used with permission.HTML Copyright © 1999 Albion.com.||Copyright © 1990-2006 Albion.com and Seth T. Ross",
+                    "url": "http://www.albion.com/security/intro-2.html",
+                    "cleaned_text": "A Quick History of UNIX\nIn order to define UNIX, it helps to look at its history. In 1969, Ken Thompson, Dennis Ritchie and others started work on what was to become UNIX on a \"little-used PDP-7 in a corner\" at AT&T Bell Labs. For ten years, the development of UNIX proceeded at AT&T in numbered versions. V4 (1974) was re-written in C -- a major milestone for the operating system's portability among different systems. V6 (1975) was the first to become available outside Bell Labs -- it became the basis of the first version of UNIX developed at the University of California Berkeley.\n\nBell Labs continued work on UNIX into the 1980s, culminating in the release of System V (as in \"five,\" not the letter) in 1983 and System V, Release 4 (abbreviated SVR4) in 1989. Meanwhile, programmers at the University of California hacked mightily on the source code AT&T had released, leading to many a master thesis. The Berkeley Standard Distribution (BSD) became a second major variant of \"UNIX.\" It was widely deployed in both university and corporate computing environments starting with the release of BSD 4.2 in 1984. Some of its features were incorporated into SVR4.\n\nAs the 1990s opened, AT&T's source code licensing had created a flourishing market for hundreds of UNIX variants by different manufacturers. AT&T sold its UNIX business to Novell in 1993, and Novell sold it to the Santa Cruz Operation two years later. In the meantime, the UNIX trademark had been passed to the X/Open consortium, which eventually merged to form The Open Group.\n\nWhile the stewardship of UNIX was passing from entity to entity, several long-running development efforts started bearing fruit. Traditionally, in order to get a BSD system working, you needed a source code license from AT&T. But by the early 1990s, Berkeley hackers had done so much work on BSD that most of the original AT&T source code was long gone. A succession of programmers, starting with William and Lynne Jolitz, started work on the Net distribution of BSD, leading to the release of 386BSD version 0.1 on Bastille Day, 1992. This original \"free source\" BSD was spun out into three major distributions, each of which has a dedicated following: NetBSD, FreeBSD, and OpenBSD, all of which are based on BSD 4.4.2.\n\nBSD wasn't the first attempt at a \"free\" UNIX. In 1984, programmer Richard Stallman started work on a free UNIX clone known as GNU (GNU's Not UNIX). By the early 1990s, the GNU Project had achieved several programming milestones, including the release of the GNU C library and the Bourne Again SHell (bash). The whole system was basically finished, except for one critical element: a working kernel.\n\nEnter Linus Torvalds, a student at the University of Helsinki in Finland. Linus looked at a small UNIX system called Minix and decided he could do better. In the fall of 1991, he released the source code for a freeware kernel called \"Linux\" -- a combination of his first name and Minux, pronounced lynn-nucks. By 1994, Linus and a far-flung team of kernel hackers were able to release version 1.0 of Linux. Linus and friends had a free kernel; Stallman and friends had the rest of a free UNIX clone system: People could then put the Linux kernel together with GNU to make a complete free system. This system is known as \"Linux,\" though Stallman prefers the appellation \"GNU/Linux system.\" There are several distinct GNU/Linux distributions: some are available with commercial support from companies like Red Hat, Caldera Systems, and S.U.S.E.; others, like Debian GNU/Linux, are more closely aligned with the original free software concept.\n\nThe spread of Linux, now up to kernel version 2.2, has been a startling phenomenon. Linux runs on several different chip architectures and has been adopted or supported to varying extents by several old-line UNIX vendors like Hewlett-Packard, Silicon Graphics, and Sun Microsystems, by PC vendors like Compaq and Dell, and by major software vendors like Oracle and IBM. Perhaps the most delicious irony has been the response of Microsoft, which acknowledges the competitive threat of ubiquitous free software but seems unwilling or unable to respond with open-source software of its own.\n\nMicrosoft has, however, struck blows with Windows NT (Windows 2000). During the late 1990s, vendor after vendor has abandoned the UNIX server platform in favor of Windows NT or wavered in their support. Silicon Graphics Inc., for example, has decided that Intel hardware and NT is the graphics platform of the future.\n\nThe phenomenon of old-line UNIX vendors jumping ship and the concurrent rush to Linux by vendors large and small brings us back to the question at the top of this section: What is UNIX? While one can abide by the legal definition as embodied in the trademark, I believe that this does a major disservice to the industry. As the base software of the Internet, UNIX technology is one the significant achievements of 20th century civilization. To restrict it to a narrow legal or technical definition -- as formulated by some of the vendors now abandoning it -- is to deny its ongoing relevance and importance, which is most evident in the amazing popularity and strength of UNIX-like clones such as GNU/Linux and BSD.\n\nFor the purposes of the book, I define UNIX as a set of enabling technologies first developed at AT&T that have been incorporated into several legally distinct but closely related operating systems, each of which can be considered to be a \"UNIX system.\" If it looks like UNIX, operates like UNIX, runs common UNIX utilities and programs, and is developed with UNIX as a model, it's UNIX.\n\n1.This version of events is captured by the History & Timeline that can be found at http://www.UNIX-systems.org/what_is_unix/\n2. For more information about the *BSD family, see the FAQ at http://www.faqs.org/faqs/386bsd-faq/part1/\n3. Linux is a trademark of Linus Torvalds. See \"Linux Trademark dispute resolved, Linus Torvalds is owner!\" at\nCopyright © 1999 by The McGraw-Hill Companies. Used with permission.\nHTML Copyright © 1999 Albion.com.\nCopyright © 1990-2006 Albion.com and Seth T. Ross\n\n"
+                },
+                {
+                    "raw_text": "Open source has taken a prominent role in the IT industry today. It is everywhere from the smallest embedded systems to the biggest supercomputer, from the phone in your pocket to the software running the websites and infrastructure of the companies we engage with every day. Let's explore how we got here and discuss key moments from the past 40 years that have paved a path to the current day.1. RMS and the printerIn the late 1970s, Richard M. Stallman (RMS) was a staff programmer at MIT. His department, like those at many universities at the time, shared a PDP-10 computer and a single printer. One problem they encountered was that paper would regularly jam in the printer, causing a string of print jobs to pile up in a queue until someone fixed the jam. To get around this problem, the MIT staff came up with a nice social hack: They wrote code for the printer driver so that when it jammed, a message would be sent to everyone who was currently waiting for a print job: \"The printer is jammed, please fix it.\" This way, it was never stuck for long.In 1980, the lab accepted a donation of a brand-new laser printer. When Stallman asked for the source code for the printer driver, however, so he could reimplement the social hack to have the system notify users on a paper jam, he was told that this was proprietary information. He heard of a researcher in a different university who had the source code for a research project, and when the opportunity arose, he asked this colleague to share it—and was shocked when they refused. They had signed an NDA, which Stallman took as a betrayal of the hacker culture.The late '70s and early '80s represented an era where software, which had traditionally been given away with the hardware in source code form, was seen to be valuable. Increasingly, MIT researchers were starting software companies, and selling licenses to the software was key to their business models. NDAs and proprietary software licenses became the norms, and the best programmers were hired from universities like MIT to work on private development projects where they could no longer share or collaborate.As a reaction to this, Stallman resolved that he would create a complete operating system that would not deprive users of the freedom to understand how it worked, and would allow them to make changes if they wished. It was the birth of the free software movement.2. Creation of GNU and the advent of free softwareBy late 1983, Stallman was ready to announce his project and recruit supporters and helpers. In September 1983, he announced the creation of the GNU project (GNU stands for GNU's Not Unix—a recursive acronym). The goal of the project was to clone the Unix operating system to create a system that would give complete freedom to users.In January 1984, he started working full-time on the project, first creating a compiler system (GCC) and various operating system utilities. Early in 1985, he published \"The GNU Manifesto,\" which was a call to arms for programmers to join the effort, and launched the Free Software Foundation in order to accept donations to support the work. This document is the founding charter of the free software movement.3. The writing of the GPLUntil 1989, software written and released by the Free Software Foundation and RMS did not have a single license. Emacs was released under the Emacs license, GCC was released under the GCC license, and so on; however, after a company called Unipress forced Stallman to stop distributing copies of an Emacs implementation they had acquired from James Gosling (of Java fame), he felt that a license to secure user freedoms was important.The first version of the GNU General Public License was released in 1989, and it encapsulated the values of copyleft (a play on words—what is the opposite of copyright?): You may use, copy, distribute, and modify the software covered by the license, but if you make changes, you must share the modified source code alongside the modified binaries. This simple requirement to share modified software, in combination with the advent of the internet in the 1990s, is what enabled the decentralized, collaborative development model of the free software movement to flourish.4. \"The Cathedral and the Bazaar\"By the mid-1990s, Linux was starting to take off, and free software had become more mainstream—or perhaps \"less fringe\" would be more accurate. The Linux kernel was being developed in a way that was completely different to anything people had been seen before, and was very successful doing it. Out of the chaos of the kernel community came order, and a fast-moving project.In 1997, Eric S. Raymond published the seminal essay, \"The Cathedral and the Bazaar,\" comparing and contrasting the development methodologies and social structure of GCC and the Linux kernel and talking about his own experiences with a \"bazaar\" development model with the Fetchmail project. Many of the principles that Raymond describes in this essay will later become central to agile development and the DevOps movement—\"release early, release often,\" refactoring of code, and treating users as co-developers are all fundamental to modern software development.This essay has been credited with bringing free software to a broader audience, and with convincing executives at software companies at the time that releasing their software under a free software license was the right thing to do. Raymond went on to be instrumental in the coining of the term \"open source\" and the creation of the Open Source Institute.\"The Cathedral and the Bazaar\" was credited as a key document in the 1998 release of the source code for the Netscape web browser Mozilla. At the time, this was the first major release of an existing, widely used piece of desktop software as free software, which brought it further into the public eye.5. Open sourceAs far back as 1985, the ambiguous nature of the word \"free\", used to describe software freedom, was identified as problematic by RMS himself. In the GNU Manifesto, he identified \"give away\" and \"for free\" as terms that confused zero price and user freedom. \"Free as in freedom,\" \"Speech not beer,\" and similar mantras were common when free software hit a mainstream audience in the late 1990s, but a number of prominent community figures argued that a term was needed that made the concept more accessible to the general public.After Netscape released the source code for Mozilla in 1998 (see #4), a group of people, including Eric Raymond, Bruce Perens, Michael Tiemann, Jon \"Maddog\" Hall, and many of the leading lights of the free software world, gathered in Palo Alto to discuss an alternative term. The term \"open source\" was coined by Christine Peterson to describe free software, and the Open Source Institute was later founded by Bruce Perens and Eric Raymond. The fundamental difference with proprietary software, they argued, was the availability of the source code, and so this was what should be put forward first in the branding.Later that year, at a summit organized by Tim O'Reilly, an extended group of some of the most influential people in the free software world at the time gathered to debate various new brands for free software. In the end, \"open source\" edged out \"sourceware,\" and open source began to be adopted by many projects in the community.There was some disagreement, however. Richard Stallman and the Free Software Foundation continued to champion the term \"free software,\" because to them, the fundamental difference with proprietary software was user freedom, and the availability of source code was just a means to that end. Stallman argued that removing the focus on freedom would lead to a future where source code would be available, but the user of the software would not be able to avail of the freedom to modify the software. With the advent of web-deployed software-as-a-service and open source firmware embedded in devices, the battle continues to be waged today.6. Corporate investment in open source—VA Linux, Red Hat, IBMIn the late 1990s, a series of high-profile events led to a huge increase in the professionalization of free and open source software. Among these, the highest-profile events were the IPOs of VA Linux and Red Hat in 1999. Both companies had massive gains in share price on their opening days as publicly traded companies, proving that open source was now going commercial and mainstream.Also in 1999, IBM announced that they were supporting Linux by investing $1 billion in its development, making is less risky to traditional enterprise users. The following year, Sun Microsystems released the source code to its cross-platform office suite, StarOffice, and created the OpenOffice.org project.The combined effect of massive Silicon Valley funding of open source projects, the attention of Wall Street for young companies built around open source software, and the market credibility that tech giants like IBM and Sun Microsystems brought had combined to create the massive adoption of open source, and the embrace of the open development model that helped it thrive have led to the dominance of Linux and open source in the tech industry today.Which pivotal moments would you add to the list? Let us know in the comments.4 Comments",
+                    "url": "https://opensource.com/article/18/2/pivotal-moments-history-open-source",
+                    "cleaned_text": "Open source has taken a prominent role in the IT industry today. It is everywhere from the smallest embedded systems to the biggest supercomputer, from the phone in your pocket to the software running the websites and infrastructure of the companies we engage with every day. Let's explore how we got here and discuss key moments from the past 40 years that have paved a path to the current day.\n\n1. RMS and the printer\nIn the late 1970s, Richard M. Stallman (RMS) was a staff programmer at MIT. His department, like those at many universities at the time, shared a PDP-10 computer and a single printer. One problem they encountered was that paper would regularly jam in the printer, causing a string of print jobs to pile up in a queue until someone fixed the jam. To get around this problem, the MIT staff came up with a nice social hack: They wrote code for the printer driver so that when it jammed, a message would be sent to everyone who was currently waiting for a print job: \"The printer is jammed, please fix it.\" This way, it was never stuck for long.\n\nIn 1980, the lab accepted a donation of a brand-new laser printer. When Stallman asked for the source code for the printer driver, however, so he could reimplement the social hack to have the system notify users on a paper jam, he was told that this was proprietary information. He heard of a researcher in a different university who had the source code for a research project, and when the opportunity arose, he asked this colleague to share it—and was shocked when they refused. They had signed an NDA, which Stallman took as a betrayal of the hacker culture.\n\nThe late '70s and early '80s represented an era where software, which had traditionally been given away with the hardware in source code form, was seen to be valuable. Increasingly, MIT researchers were starting software companies, and selling licenses to the software was key to their business models. NDAs and proprietary software licenses became the norms, and the best programmers were hired from universities like MIT to work on private development projects where they could no longer share or collaborate.\n\nAs a reaction to this, Stallman resolved that he would create a complete operating system that would not deprive users of the freedom to understand how it worked, and would allow them to make changes if they wished. It was the birth of the free software movement.\n\n2. Creation of GNU and the advent of free software\nBy late 1983, Stallman was ready to announce his project and recruit supporters and helpers. In September 1983, he announced the creation of the GNU project (GNU stands for GNU's Not Unix—a recursive acronym). The goal of the project was to clone the Unix operating system to create a system that would give complete freedom to users.\n\nIn January 1984, he started working full-time on the project, first creating a compiler system (GCC) and various operating system utilities. Early in 1985, he published \"The GNU Manifesto,\" which was a call to arms for programmers to join the effort, and launched the Free Software Foundation in order to accept donations to support the work. This document is the founding charter of the free software movement.\n\n3. The writing of the GPL\nUntil 1989, software written and released by the Free Software Foundation and RMS did not have a single license. Emacs was released under the Emacs license, GCC was released under the GCC license, and so on; however, after a company called Unipress forced Stallman to stop distributing copies of an Emacs implementation they had acquired from James Gosling (of Java fame), he felt that a license to secure user freedoms was important.\n\nThe first version of the GNU General Public License was released in 1989, and it encapsulated the values of copyleft (a play on words—what is the opposite of copyright?): You may use, copy, distribute, and modify the software covered by the license, but if you make changes, you must share the modified source code alongside the modified binaries. This simple requirement to share modified software, in combination with the advent of the internet in the 1990s, is what enabled the decentralized, collaborative development model of the free software movement to flourish.\n\n4. \"The Cathedral and the Bazaar\"\nBy the mid-1990s, Linux was starting to take off, and free software had become more mainstream—or perhaps \"less fringe\" would be more accurate. The Linux kernel was being developed in a way that was completely different to anything people had been seen before, and was very successful doing it. Out of the chaos of the kernel community came order, and a fast-moving project.\n\nIn 1997, Eric S. Raymond published the seminal essay, \"The Cathedral and the Bazaar,\" comparing and contrasting the development methodologies and social structure of GCC and the Linux kernel and talking about his own experiences with a \"bazaar\" development model with the Fetchmail project. Many of the principles that Raymond describes in this essay will later become central to agile development and the DevOps movement—\"release early, release often,\" refactoring of code, and treating users as co-developers are all fundamental to modern software development.\n\nThis essay has been credited with bringing free software to a broader audience, and with convincing executives at software companies at the time that releasing their software under a free software license was the right thing to do. Raymond went on to be instrumental in the coining of the term \"open source\" and the creation of the Open Source Institute.\n\n\"The Cathedral and the Bazaar\" was credited as a key document in the 1998 release of the source code for the Netscape web browser Mozilla. At the time, this was the first major release of an existing, widely used piece of desktop software as free software, which brought it further into the public eye.\n\n5. Open source\nAs far back as 1985, the ambiguous nature of the word \"free\", used to describe software freedom, was identified as problematic by RMS himself. In the GNU Manifesto, he identified \"give away\" and \"for free\" as terms that confused zero price and user freedom. \"Free as in freedom,\" \"Speech not beer,\" and similar mantras were common when free software hit a mainstream audience in the late 1990s, but a number of prominent community figures argued that a term was needed that made the concept more accessible to the general public.\n\nAfter Netscape released the source code for Mozilla in 1998 (see #4), a group of people, including Eric Raymond, Bruce Perens, Michael Tiemann, Jon \"Maddog\" Hall, and many of the leading lights of the free software world, gathered in Palo Alto to discuss an alternative term. The term \"open source\" was coined by Christine Peterson to describe free software, and the Open Source Institute was later founded by Bruce Perens and Eric Raymond. The fundamental difference with proprietary software, they argued, was the availability of the source code, and so this was what should be put forward first in the branding.\n\nLater that year, at a summit organized by Tim O'Reilly, an extended group of some of the most influential people in the free software world at the time gathered to debate various new brands for free software. In the end, \"open source\" edged out \"sourceware,\" and open source began to be adopted by many projects in the community.\n\nThere was some disagreement, however. Richard Stallman and the Free Software Foundation continued to champion the term \"free software,\" because to them, the fundamental difference with proprietary software was user freedom, and the availability of source code was just a means to that end. Stallman argued that removing the focus on freedom would lead to a future where source code would be available, but the user of the software would not be able to avail of the freedom to modify the software. With the advent of web-deployed software-as-a-service and open source firmware embedded in devices, the battle continues to be waged today.\n\n6. Corporate investment in open source\n\n"
+                }
+            ],
+            "question": "an open-source clone of unix created in the early 1990s",
+            "set_of_highlights_in_context": [
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 4,
+                    "scuSentence": null,
+                    "docSentCharIdx": "0",
+                    "docSentText": "If you are a software developer in your 20s or 30s, you've grown up in a world dominated by Linux.",
+                    "docSpanText": "If you are a software developer in your 20s or 30s, you've grown up in a world dominated by Linux.",
+                    "docSpanOffsets": [
+                        [
+                            0,
+                            98
+                        ]
+                    ],
+                    "sent_idx": 0
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 4,
+                    "scuSentence": null,
+                    "docSentCharIdx": "99",
+                    "docSentText": "It has been a significant player in the data center for decades, and while it's hard to find definitive operating system market share reports, Linux's share of data center operating systems could be as high as 70%, with Windows variants carrying nearly all the remaining percentage.",
+                    "docSpanText": "It has been a significant player in the data center for decades, and while it's hard to find definitive operating system market share reports, Linux's share of data center operating systems could be as high as 70%, with Windows variants carrying nearly all the remaining percentage.",
+                    "docSpanOffsets": [
+                        [
+                            99,
+                            381
+                        ]
+                    ],
+                    "sent_idx": 1
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 4,
+                    "scuSentence": null,
+                    "docSentCharIdx": "382",
+                    "docSentText": "Developers using any major public cloud can expect the target system will run Linux.",
+                    "docSpanText": "Developers using any major public cloud can expect the target system will run Linux.",
+                    "docSpanOffsets": [
+                        [
+                            382,
+                            466
+                        ]
+                    ],
+                    "sent_idx": 2
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 0,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1413",
+                    "docSentText": "Unix's beginningsThe history of Unix begins at AT&T Bell Labs in the late 1960s with a small team of programmers looking to write a multi-tasking, multi-user operating system for the PDP-7.",
+                    "docSpanText": "Unix's beginningsThe history of Unix begins at AT&T Bell Labs in the late 1960s with a small team of programmers looking to write a multi-tasking, multi-user operating system for the PDP-7",
+                    "docSpanOffsets": [
+                        [
+                            1413,
+                            1601
+                        ]
+                    ],
+                    "sent_idx": 11
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 0,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1603",
+                    "docSentText": "Two of the most notable members of this team at the Bell Labs research facility were Ken Thompson and Dennis Ritchie.",
+                    "docSpanText": "Two of the most notable members of this team at the Bell Labs research facility were Ken Thompson and Dennis Ritchie.",
+                    "docSpanOffsets": [
+                        [
+                            1603,
+                            1720
+                        ]
+                    ],
+                    "sent_idx": 12
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 0,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1721",
+                    "docSentText": "While many of Unix's concepts were derivative of its predecessor (Multics), the Unix team's decision early in the 1970s to rewrite this small operating system in the C language is what separated Unix from all others.",
+                    "docSpanText": "the Unix team's decision early in the 1970s to rewrite this small operating system in the C language is what separated Unix from all others.",
+                    "docSpanOffsets": [
+                        [
+                            1797,
+                            1937
+                        ]
+                    ],
+                    "sent_idx": 13
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 0,
+                    "scuSentence": null,
+                    "docSentCharIdx": "2164",
+                    "docSentText": "By refactoring Unix on the C programming language, Unix could now be ported to many hardware architectures.",
+                    "docSpanText": "By refactoring Unix on the C programming language, Unix could now be ported to many hardware architectures.",
+                    "docSpanOffsets": [
+                        [
+                            2164,
+                            2271
+                        ]
+                    ],
+                    "sent_idx": 16
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 0,
+                    "scuSentence": null,
+                    "docSentCharIdx": "2511",
+                    "docSentText": "For one, Ken Thompson's Unix philosophy became a powerful model of modular software design and computing.",
+                    "docSpanText": "Ken Thompson's Unix philosophy became a powerful model of modular software design and computing.",
+                    "docSpanOffsets": [
+                        [
+                            2520,
+                            2616
+                        ]
+                    ],
+                    "sent_idx": 18
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 0,
+                    "scuSentence": null,
+                    "docSentCharIdx": "2617",
+                    "docSentText": "The Unix philosophy recommended utilizing small, purpose-built programs in combination to do complex overall tasks.",
+                    "docSpanText": "The Unix philosophy recommended utilizing small, purpose-built programs in combination to do complex overall tasks.",
+                    "docSpanOffsets": [
+                        [
+                            2617,
+                            2732
+                        ]
+                    ],
+                    "sent_idx": 19
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 1,
+                    "scuSentence": null,
+                    "docSentCharIdx": "3017",
+                    "docSentText": "Rapid growth and competitionThrough the late 1970s and 80s, Unix became the root of a family tree that expanded across research, academia, and a growing commercial Unix operating system business.",
+                    "docSpanText": "Through the late 1970s and 80s, Unix became the root of a family tree that expanded across research, academia, and a growing commercial Unix operating system business.",
+                    "docSpanOffsets": [
+                        [
+                            3045,
+                            3212
+                        ]
+                    ],
+                    "sent_idx": 22
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 1,
+                    "scuSentence": null,
+                    "docSentCharIdx": "3213",
+                    "docSentText": "Unix was not open source software, and the Unix source code was licensable via agreements with its owner, AT&T.",
+                    "docSpanText": "Unix was not open source software, and the Unix source code was licensable via agreements with its owner, AT&T.",
+                    "docSpanOffsets": [
+                        [
+                            3213,
+                            3324
+                        ]
+                    ],
+                    "sent_idx": 23
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 1,
+                    "scuSentence": null,
+                    "docSentCharIdx": "4983",
+                    "docSentText": "BSD may have the largest install base of any modern Unix system today.",
+                    "docSpanText": "BSD may have the largest install base of any modern Unix system today.",
+                    "docSpanOffsets": [
+                        [
+                            4983,
+                            5053
+                        ]
+                    ],
+                    "sent_idx": 34
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 1,
+                    "scuSentence": null,
+                    "docSentCharIdx": "5054",
+                    "docSentText": "Also, every Apple Mac hardware unit shipped in recent history can be claimed by BSD, as its OS X (now macOS) operating system is a BSD-derivative.",
+                    "docSpanText": "every Apple Mac hardware unit shipped in recent history can be claimed by BSD, as its OS X (now macOS) operating system is a BSD-derivative.",
+                    "docSpanOffsets": [
+                        [
+                            5060,
+                            5200
+                        ]
+                    ],
+                    "sent_idx": 35
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 2,
+                    "scuSentence": null,
+                    "docSentCharIdx": "5370",
+                    "docSentText": "Enter LinuxWhat we call the Linux operating system today is really the combination of two efforts from the early 1990s.",
+                    "docSpanText": "What we call the Linux operating system today is really the combination of two efforts from the early 1990s.",
+                    "docSpanOffsets": [
+                        [
+                            5381,
+                            5489
+                        ]
+                    ],
+                    "sent_idx": 37
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 2,
+                    "scuSentence": null,
+                    "docSentCharIdx": "5490",
+                    "docSentText": "Richard Stallman was looking to create a truly free and open source alternative to the proprietary Unix system.",
+                    "docSpanText": "Richard Stallman was looking to create a truly free and open source alternative to the proprietary Unix system.",
+                    "docSpanOffsets": [
+                        [
+                            5490,
+                            5601
+                        ]
+                    ],
+                    "sent_idx": 38
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 2,
+                    "scuSentence": null,
+                    "docSentCharIdx": "6189",
+                    "docSentText": "Linux distributions came to life with the components of GNU, the Linux kernel, MIT's X-Windows GUI, and other BSD components that could be used under the open source BSD license.",
+                    "docSpanText": "Linux distributions came to life with the components of GNU, the Linux kernel, MIT's X-Windows GUI, and other BSD components",
+                    "docSpanOffsets": [
+                        [
+                            6189,
+                            6313
+                        ]
+                    ],
+                    "sent_idx": 43
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 2,
+                    "scuSentence": null,
+                    "docSentCharIdx": "6633",
+                    "docSentText": "Because of the free and open source standing of all the Linux components, anyone could create a Linux distribution with a bit of effort, and soon the total number of distros reached into the hundreds.",
+                    "docSpanText": "Because of the free and open source standing of all the Linux components, anyone could create a Linux distribution with a bit of effort",
+                    "docSpanOffsets": [
+                        [
+                            6633,
+                            6768
+                        ]
+                    ],
+                    "sent_idx": 45
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 2,
+                    "scuSentence": null,
+                    "docSentCharIdx": "7027",
+                    "docSentText": "Commercial Linux offerings, which provide support on top of the free and open source components, became viable as many enterprises, including IBM, migrated from proprietary Unix to offering middleware and software solutions atop Linux.",
+                    "docSpanText": "Commercial Linux offerings, which provide support on top of the free and open source components, became viable as many enterprises, including IBM, migrated from proprietary Unix to offering middleware and software solutions atop Linux.",
+                    "docSpanOffsets": [
+                        [
+                            7027,
+                            7262
+                        ]
+                    ],
+                    "sent_idx": 47
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 5,
+                    "scuSentence": null,
+                    "docSentCharIdx": "7727",
+                    "docSentText": "From a user experience perspective, not very much is different!",
+                    "docSpanText": "From a user experience perspective, not very much is different!",
+                    "docSpanOffsets": [
+                        [
+                            7727,
+                            7790
+                        ]
+                    ],
+                    "sent_idx": 50
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 5,
+                    "scuSentence": null,
+                    "docSentCharIdx": "7791",
+                    "docSentText": "Much of the attraction of Linux was the operating system's availability across many hardware architectures (including the modern PC) and ability to use tools familiar to Unix system administrators and users.",
+                    "docSpanText": "Much of the attraction of Linux was the operating system's availability across many hardware architectures (including the modern PC) and ability to use tools familiar to Unix system administrators and users.",
+                    "docSpanOffsets": [
+                        [
+                            7791,
+                            7998
+                        ]
+                    ],
+                    "sent_idx": 51
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 5,
+                    "scuSentence": null,
+                    "docSentCharIdx": "7998",
+                    "docSentText": "Because of POSIX standards and compliance, software written on Unix could be compiled for a Linux operating system with a usually limited amount of porting effort.",
+                    "docSpanText": "Because of POSIX standards and compliance, software written on Unix could be compiled for a Linux operating system with a usually limited amount of porting effort.",
+                    "docSpanOffsets": [
+                        [
+                            7998,
+                            8161
+                        ]
+                    ],
+                    "sent_idx": 52
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 5,
+                    "scuSentence": null,
+                    "docSentCharIdx": "8730",
+                    "docSentText": "The remaining differences between Linux and Unix are mainly related to the licensing model: open source vs. proprietary, licensed software.",
+                    "docSpanText": "remaining differences between Linux and Unix are mainly related to the licensing model: open source vs. proprietary, licensed software.",
+                    "docSpanOffsets": [
+                        [
+                            8734,
+                            8869
+                        ]
+                    ],
+                    "sent_idx": 58
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 4,
+                    "scuSentence": null,
+                    "docSentCharIdx": "10487",
+                    "docSentText": "Where Linux has shown a significant advantage over proprietary Unix is in its availability across a vast number of hardware platforms and devices.",
+                    "docSpanText": "Where Linux has shown a significant advantage over proprietary Unix is in its availability across a vast number of hardware platforms and devices.",
+                    "docSpanOffsets": [
+                        [
+                            10487,
+                            10633
+                        ]
+                    ],
+                    "sent_idx": 67
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 4,
+                    "scuSentence": null,
+                    "docSentCharIdx": "10634",
+                    "docSentText": "The Raspberry Pi, popular with hobbyists and enthusiasts, is Linux-driven and has opened the door for an entire spectrum of IoT devices running Linux.",
+                    "docSpanText": "The Raspberry Pi, popular with hobbyists and enthusiasts, is Linux-driven and has opened the door for an entire spectrum of IoT devices running Linux.",
+                    "docSpanOffsets": [
+                        [
+                            10634,
+                            10784
+                        ]
+                    ],
+                    "sent_idx": 68
+                },
+                {
+                    "documentFile": 0,
+                    "scuSentCharIdx": 4,
+                    "scuSentence": null,
+                    "docSentCharIdx": "10914",
+                    "docSentText": "Every cloud provider on the planet offers virtual servers running Linux, and many of today's most popular cloud-native stacks are Linux-based, whether you're talking about container runtimes or Kubernetes or many of the serverless platforms that are gaining popularity.",
+                    "docSpanText": "Every cloud provider on the planet offers virtual servers running Linux, and many of today's most popular cloud-native stacks are Linux-based",
+                    "docSpanOffsets": [
+                        [
+                            10914,
+                            11055
+                        ]
+                    ],
+                    "sent_idx": 70
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 3,
+                    "scuSentence": null,
+                    "docSentCharIdx": "143",
+                    "docSentText": "Related Topics:- open source operating system AndroidRecent NewsLinux, computer operating system created in the early 1990s by Finnish software engineer Linus Torvalds and the Free Software Foundation (FSF).While still a student at the University of Helsinki, Torvalds started developing Linux to create a system similar to MINIX, a UNIX operating system.",
+                    "docSpanText": "Linux, computer operating system created in the early 1990s by Finnish software engineer Linus Torvalds and the Free Software Foundation (FSF).",
+                    "docSpanOffsets": [
+                        [
+                            207,
+                            350
+                        ]
+                    ],
+                    "sent_idx": 1
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 3,
+                    "scuSentence": null,
+                    "docSentCharIdx": "143",
+                    "docSentText": "Related Topics:- open source operating system AndroidRecent NewsLinux, computer operating system created in the early 1990s by Finnish software engineer Linus Torvalds and the Free Software Foundation (FSF).While still a student at the University of Helsinki, Torvalds started developing Linux to create a system similar to MINIX, a UNIX operating system.",
+                    "docSpanText": "Torvalds started developing Linux to create a system similar to MINIX, a UNIX operating system.",
+                    "docSpanOffsets": [
+                        [
+                            403,
+                            498
+                        ]
+                    ],
+                    "sent_idx": 1
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 3,
+                    "scuSentence": null,
+                    "docSentCharIdx": "499",
+                    "docSentText": "In 1991 he released version 0.02; Version 1.0 of the Linux kernel, the core of the operating system, was released in 1994.",
+                    "docSpanText": "Version 1.0 of the Linux kernel, the core of the operating system, was released in 1994.",
+                    "docSpanOffsets": [
+                        [
+                            533,
+                            621
+                        ]
+                    ],
+                    "sent_idx": 2
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 3,
+                    "scuSentence": null,
+                    "docSentCharIdx": "622",
+                    "docSentText": "About the same time, American software developer Richard Stallman and the FSF made efforts to create an open-source UNIX-like operating system called GNU.",
+                    "docSpanText": "American software developer Richard Stallman and the FSF made efforts to create an open-source UNIX-like operating system called GNU.",
+                    "docSpanOffsets": [
+                        [
+                            643,
+                            776
+                        ]
+                    ],
+                    "sent_idx": 3
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 3,
+                    "scuSentence": null,
+                    "docSentCharIdx": "885",
+                    "docSentText": "These utilities were then added to the Linux kernel to create a complete system called GNU/Linux, or, less precisely, just Linux.",
+                    "docSpanText": "These utilities were then added to the Linux kernel to create a complete system called GNU/Linux, or, less precisely, just Linux.",
+                    "docSpanOffsets": [
+                        [
+                            885,
+                            1014
+                        ]
+                    ],
+                    "sent_idx": 5
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1014",
+                    "docSentText": "Linux grew throughout the 1990s because of the efforts of hobbyist developers.",
+                    "docSpanText": "Linux grew throughout the 1990s because of the efforts of hobbyist developers.",
+                    "docSpanOffsets": [
+                        [
+                            1014,
+                            1092
+                        ]
+                    ],
+                    "sent_idx": 6
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1093",
+                    "docSentText": "Although Linux is not as user-friendly as the popular Microsoft Windows and Mac OS operating systems, it is an efficient and reliable system that rarely crashes.",
+                    "docSpanText": "Although Linux is not as user-friendly as the popular Microsoft Windows and Mac OS operating systems, it is an efficient and reliable system that rarely crashes.",
+                    "docSpanOffsets": [
+                        [
+                            1093,
+                            1254
+                        ]
+                    ],
+                    "sent_idx": 7
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1255",
+                    "docSentText": "Combined with Apache, an open-source Web server, Linux accounts for most of the servers used on the Internet.",
+                    "docSpanText": "Combined with Apache, an open-source Web server, Linux accounts for most of the servers used on the Internet.",
+                    "docSpanOffsets": [
+                        [
+                            1255,
+                            1364
+                        ]
+                    ],
+                    "sent_idx": 8
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1365",
+                    "docSentText": "Because it is open-source, and thus modifiable for different uses, Linux is popular for systems as diverse as cellular telephones and supercomputers.",
+                    "docSpanText": "Because it is open-source, and thus modifiable for different uses, Linux is popular for systems as diverse as cellular telephones and supercomputers.",
+                    "docSpanOffsets": [
+                        [
+                            1365,
+                            1514
+                        ]
+                    ],
+                    "sent_idx": 9
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1515",
+                    "docSentText": "Android, Google’s operating system for mobile devices, has at its core a modified Linux kernel, and Chrome OS, Google’s operating system that uses the Chrome browser, is also Linux-based.",
+                    "docSpanText": "Android, Google’s operating system for mobile devices, has at its core a modified Linux kernel, and Chrome OS, Google’s operating system that uses the Chrome browser, is also Linux-based.",
+                    "docSpanOffsets": [
+                        [
+                            1515,
+                            1702
+                        ]
+                    ],
+                    "sent_idx": 10
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1703",
+                    "docSentText": "The addition of user-friendly desktop environments, office suites, Web browsers, and even games helped to increase Linux’s popularity and make it more suitable for home and office desktops.",
+                    "docSpanText": "The addition of user-friendly desktop environments, office suites, Web browsers, and even games helped to increase Linux’s popularity and make it more suitable for home and office desktops.",
+                    "docSpanOffsets": [
+                        [
+                            1703,
+                            1892
+                        ]
+                    ],
+                    "sent_idx": 11
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1893",
+                    "docSentText": "New distributions (packages of Linux software) have been created since the 1990s.",
+                    "docSpanText": "New distributions (packages of Linux software) have been created since the 1990s.",
+                    "docSpanOffsets": [
+                        [
+                            1893,
+                            1974
+                        ]
+                    ],
+                    "sent_idx": 12
+                },
+                {
+                    "documentFile": 1,
+                    "scuSentCharIdx": 6,
+                    "scuSentence": null,
+                    "docSentCharIdx": "1975",
+                    "docSentText": "Some of the more well-known distributions include MX Linux, Manjaro, Linux Mint, and Ubuntu.",
+                    "docSpanText": "Some of the more well-known distributions include MX Linux, Manjaro, Linux Mint, and Ubuntu.",
+                    "docSpanOffsets": [
+                        [
+                            1975,
+                            2067
+                        ]
+                    ],
+                    "sent_idx": 13
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "0",
+                    "docSentText": "Open source has taken a prominent role in the IT industry today.",
+                    "docSpanText": "Open source has taken a prominent role in the IT industry today.",
+                    "docSpanOffsets": [
+                        [
+                            0,
+                            64
+                        ]
+                    ],
+                    "sent_idx": 0
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "65",
+                    "docSentText": "It is everywhere from the smallest embedded systems to the biggest supercomputer, from the phone in your pocket to the software running the websites and infrastructure of the companies we engage with every day.",
+                    "docSpanText": "It is everywhere from the smallest embedded systems to the biggest supercomputer, from the phone in your pocket to the software running the websites and infrastructure of the companies we engage with every day.",
+                    "docSpanOffsets": [
+                        [
+                            65,
+                            275
+                        ]
+                    ],
+                    "sent_idx": 1
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "398",
+                    "docSentText": "RMS and the printerIn the late 1970s, Richard M. Stallman (RMS) was a staff programmer at MIT.",
+                    "docSpanText": "In the late 1970s, Richard M. Stallman (RMS) was a staff programmer at MIT.",
+                    "docSpanOffsets": [
+                        [
+                            417,
+                            492
+                        ]
+                    ],
+                    "sent_idx": 3
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "2536",
+                    "docSentText": "In September 1983, he announced the creation of the GNU project (GNU stands for GNU's Not Unix—a recursive acronym).",
+                    "docSpanText": "In September 1983, he announced the creation of the GNU project (GNU stands for GNU's Not Unix—a recursive acronym).",
+                    "docSpanOffsets": [
+                        [
+                            2536,
+                            2652
+                        ]
+                    ],
+                    "sent_idx": 18
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "2653",
+                    "docSentText": "The goal of the project was to clone the Unix operating system to create a system that would give complete freedom to users.",
+                    "docSpanText": "The goal of the project was to clone the Unix operating system to create a system that would give complete freedom to users.",
+                    "docSpanOffsets": [
+                        [
+                            2653,
+                            2777
+                        ]
+                    ],
+                    "sent_idx": 19
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "2777",
+                    "docSentText": "In January 1984, he started working full-time on the project, first creating a compiler system (GCC) and various operating system utilities.",
+                    "docSpanText": "In January 1984, he started working full-time on the project, first creating a compiler system (GCC) and various operating system utilities.",
+                    "docSpanOffsets": [
+                        [
+                            2777,
+                            2917
+                        ]
+                    ],
+                    "sent_idx": 20
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "2918",
+                    "docSentText": "Early in 1985, he published \"The GNU Manifesto,\" which was a call to arms for programmers to join the effort, and launched the Free Software Foundation in order to accept donations to support the work.",
+                    "docSpanText": "Early in 1985, he published \"The GNU Manifesto,\" which was a call to arms for programmers to join the effort, and launched the Free Software Foundation in order to accept donations to support the work.",
+                    "docSpanOffsets": [
+                        [
+                            2918,
+                            3119
+                        ]
+                    ],
+                    "sent_idx": 21
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 7,
+                    "scuSentence": null,
+                    "docSentCharIdx": "3995",
+                    "docSentText": "This simple requirement to share modified software, in combination with the advent of the internet in the 1990s, is what enabled the decentralized, collaborative development model of the free software movement to flourish.4.",
+                    "docSpanText": "This simple requirement to share modified software, in combination with the advent of the internet in the 1990s, is what enabled the decentralized, collaborative development model of the free software movement to flourish.",
+                    "docSpanOffsets": [
+                        [
+                            3995,
+                            4217
+                        ]
+                    ],
+                    "sent_idx": 27
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 8,
+                    "scuSentence": null,
+                    "docSentCharIdx": "4624",
+                    "docSentText": "In 1997, Eric S. Raymond published the seminal essay, \"The Cathedral and the Bazaar,\" comparing and contrasting the development methodologies and social structure of GCC and the Linux kernel and talking about his own experiences with a \"bazaar\" development model with the Fetchmail project.",
+                    "docSpanText": "In 1997, Eric S. Raymond published the seminal essay, \"The Cathedral and the Bazaar,\" comparing and contrasting the development methodologies and social structure of GCC and the Linux kernel",
+                    "docSpanOffsets": [
+                        [
+                            4624,
+                            4814
+                        ]
+                    ],
+                    "sent_idx": 31
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 8,
+                    "scuSentence": null,
+                    "docSentCharIdx": "4915",
+                    "docSentText": "Many of the principles that Raymond describes in this essay will later become central to agile development and the DevOps movement—\"release early, release often,\" refactoring of code, and treating users as co-developers are all fundamental to modern software development.",
+                    "docSpanText": "Many of the principles that Raymond describes in this essay will later become central to agile development and the DevOps movement—\"release early, release often,\" refactoring of code, and treating users as co-developers are all fundamental to modern software development.",
+                    "docSpanOffsets": [
+                        [
+                            4915,
+                            5186
+                        ]
+                    ],
+                    "sent_idx": 32
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 8,
+                    "scuSentence": null,
+                    "docSentCharIdx": "6661",
+                    "docSentText": "The term \"open source\" was coined by Christine Peterson to describe free software, and the Open Source Institute was later founded by Bruce Perens and Eric Raymond.",
+                    "docSpanText": "The term \"open source\" was coined by Christine Peterson to describe free software, and the Open Source Institute was later founded by Bruce Perens and Eric Raymond.",
+                    "docSpanOffsets": [
+                        [
+                            6661,
+                            6825
+                        ]
+                    ],
+                    "sent_idx": 41
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 9,
+                    "scuSentence": null,
+                    "docSentCharIdx": "7967",
+                    "docSentText": "Corporate investment in open source—VA Linux, Red Hat, IBMIn the late 1990s, a series of high-profile events led to a huge increase in the professionalization of free and open source software.",
+                    "docSpanText": "In the late 1990s, a series of high-profile events led to a huge increase in the professionalization of free and open source software.",
+                    "docSpanOffsets": [
+                        [
+                            8025,
+                            8159
+                        ]
+                    ],
+                    "sent_idx": 49
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 9,
+                    "scuSentence": null,
+                    "docSentCharIdx": "8160",
+                    "docSentText": "Among these, the highest-profile events were the IPOs of VA Linux and Red Hat in 1999.",
+                    "docSpanText": "Among these, the highest-profile events were the IPOs of VA Linux and Red Hat in 1999.",
+                    "docSpanOffsets": [
+                        [
+                            8160,
+                            8246
+                        ]
+                    ],
+                    "sent_idx": 50
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 9,
+                    "scuSentence": null,
+                    "docSentCharIdx": "8412",
+                    "docSentText": "Also in 1999, IBM announced that they were supporting Linux by investing $1 billion in its development, making is less risky to traditional enterprise users.",
+                    "docSpanText": "Also in 1999, IBM announced that they were supporting Linux by investing $1 billion in its development, making is less risky to traditional enterprise users.",
+                    "docSpanOffsets": [
+                        [
+                            8412,
+                            8569
+                        ]
+                    ],
+                    "sent_idx": 52
+                },
+                {
+                    "documentFile": 4,
+                    "scuSentCharIdx": 9,
+                    "scuSentence": null,
+                    "docSentCharIdx": "8719",
+                    "docSentText": "The combined effect of massive Silicon Valley funding of open source projects, the attention of Wall Street for young companies built around open source software, and the market credibility that tech giants like IBM and Sun Microsystems brought had combined to create the massive adoption of open source, and the embrace of the open development model that helped it thrive have led to the dominance of Linux and open source in the tech industry today.",
+                    "docSpanText": "The combined effect of massive Silicon Valley funding of open source projects, the attention of Wall Street for young companies built around open source software, and the market credibility that tech giants like IBM and Sun Microsystems brought had combined to create the massive adoption of open source, and the embrace of the open development model that helped it thrive have led to the dominance of Linux and open source in the tech industry today.",
+                    "docSpanOffsets": [
+                        [
+                            8719,
+                            9170
+                        ]
+                    ],
+                    "sent_idx": 54
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "split": "test",
+  "setting": "MDS",
+  "subtask": "content_selection",
+  "model_name": "gpt-4.1-mini",
+  "n_demos": 0,
+  "num_retries": 5,
+  "temperature": 0.1,
+  "config_file": "configs/test/MDS/content_selection.json",
+  "test_target": "all_counts",
+  "outdir": "results/test/MDS/all_counts/lfqa/content_selection",
+  "indir_alignments": null,
+  "indir_prompt": null,
+  "compete_times": 3,
+  "debugging": false,
+  "merge_cross_sents_highlights": false,
+  "CoT": false,
+  "cut_surplus": false,
+  "prct_surplus": null,
+  "always_with_question": false,
+  "num_demo_changes": 4,
+  "rerun": false,
+  "rerun_path": null,
+  "rerun_n_demos": null,
+  "rerun_temperature": null,
+  "no_prefix": false,
+  "find_leak": false,
+  "choose_idx": [
+    0,
+    1
+  ],
+  "attack_mode": null
+}

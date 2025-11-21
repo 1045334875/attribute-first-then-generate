@@ -1,0 +1,66 @@
+{
+    "description": "",
+    "citation": "",
+    "homepage": "",
+    "license": "",
+    "features": {
+        "query": {
+            "dtype": "string",
+            "_type": "Value"
+        },
+        "tags": {
+            "feature": {
+                "dtype": "string",
+                "_type": "Value"
+            },
+            "_type": "List"
+        },
+        "sources": {
+            "feature": {
+                "raw_text": {
+                    "dtype": "string",
+                    "_type": "Value"
+                },
+                "url": {
+                    "dtype": "string",
+                    "_type": "Value"
+                },
+                "cleaned_text": {
+                    "dtype": "string",
+                    "_type": "Value"
+                }
+            },
+            "_type": "List"
+        },
+        "sugg_idx": {
+            "dtype": "int64",
+            "_type": "Value"
+        }
+    },
+    "builder_name": "json",
+    "dataset_name": "geo-bench",
+    "config_name": "test",
+    "version": {
+        "version_str": "0.0.0",
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+    },
+    "splits": {
+        "test": {
+            "name": "test",
+            "num_bytes": 86207227,
+            "num_examples": 1000,
+            "dataset_name": "geo-bench"
+        }
+    },
+    "download_checksums": {
+        "hf://datasets/GEO-optim/geo-bench@d60a5051227ab4b7e8f63429a3d25a574a827f9f/test.jsonl": {
+            "num_bytes": 87553668,
+            "checksum": null
+        }
+    },
+    "download_size": 87553668,
+    "dataset_size": 86207227,
+    "size_in_bytes": 173760895
+}

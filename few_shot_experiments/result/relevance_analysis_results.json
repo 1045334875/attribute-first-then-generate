@@ -1,0 +1,4211 @@
+[
+    {
+        "example_id": 0,
+        "query_doc_relevance": [
+            4.702963829040527,
+            3.1075754165649414,
+            3.25461745262146,
+            -3.969968795776367,
+            -4.270832061767578
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.13537598203231,
+        "example_p_value": 0.828161885369677,
+        "rouge_correlation": 0.5007312258484098,
+        "rouge_p_value": 0.3901961237320946,
+        "cross_encoder_correlation": 0.04188435747015454,
+        "cross_encoder_p_value": 0.9466867763217197
+    },
+    {
+        "example_id": 1,
+        "query_doc_relevance": [
+            7.674999237060547,
+            7.674999237060547,
+            8.124174118041992,
+            -10.283428192138672,
+            5.061000347137451
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.6075922075057316,
+        "example_p_value": 0.27705132500582336,
+        "rouge_correlation": 0.6325465816493971,
+        "rouge_p_value": 0.25212570324457323,
+        "cross_encoder_correlation": 0.49208803603379003,
+        "cross_encoder_p_value": 0.39974925497225794
+    },
+    {
+        "example_id": 2,
+        "query_doc_relevance": [
+            0.1807679831981659,
+            2.286738157272339,
+            -1.0911095142364502,
+            3.5296683311462402,
+            5.454382419586182
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.16314820366460592,
+        "example_p_value": 0.793198492251814,
+        "rouge_correlation": -0.05570410933115555,
+        "rouge_p_value": 0.9291120215469095,
+        "cross_encoder_correlation": 0.29857924222036103,
+        "cross_encoder_p_value": 0.6255637108265005
+    },
+    {
+        "example_id": 3,
+        "query_doc_relevance": [
+            -2.809582233428955,
+            5.769442558288574,
+            1.9049220085144043,
+            4.7863664627075195,
+            -2.5062949657440186
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.34965969211829684,
+        "example_p_value": 0.5640453972205905,
+        "rouge_correlation": 0.9883176605031124,
+        "rouge_p_value": 0.0015130946334818043,
+        "cross_encoder_correlation": 0.6075971330700418,
+        "cross_encoder_p_value": 0.2770463439450568
+    },
+    {
+        "example_id": 4,
+        "query_doc_relevance": [
+            -11.425481796264648,
+            -9.90628433227539,
+            -7.732405662536621,
+            -11.396132469177246,
+            -2.6206438541412354
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.6180795159717384,
+        "example_p_value": 0.26649988573189637,
+        "rouge_correlation": 0.6635449371649905,
+        "rouge_p_value": 0.2220701443888842,
+        "cross_encoder_correlation": 0.6942499322369733,
+        "cross_encoder_p_value": 0.193369318479821
+    },
+    {
+        "example_id": 5,
+        "query_doc_relevance": [
+            2.744770050048828,
+            3.784818172454834,
+            -3.709115505218506,
+            3.1823766231536865,
+            6.022401809692383
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 8,
+        "query_doc_relevance": [
+            3.615152359008789,
+            -5.772082328796387,
+            -1.8974123001098633,
+            -5.902822494506836,
+            7.274510383605957
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": -0.10135215438253775,
+        "example_p_value": 0.8711757023633088,
+        "rouge_correlation": 0.3825290463972631,
+        "rouge_p_value": 0.5251025345397304,
+        "cross_encoder_correlation": -0.20137570340999672,
+        "cross_encoder_p_value": 0.7453441141521715
+    },
+    {
+        "example_id": 9,
+        "query_doc_relevance": [
+            5.7321553230285645,
+            4.379857063293457,
+            4.379857063293457,
+            7.692985534667969,
+            7.319108009338379
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.50050828431736,
+        "example_p_value": 0.3904418502944804,
+        "rouge_correlation": 0.5909710294287891,
+        "rouge_p_value": 0.29399243464644975,
+        "cross_encoder_correlation": 0.5410286420788424,
+        "cross_encoder_p_value": 0.3464034353606966
+    },
+    {
+        "example_id": 10,
+        "query_doc_relevance": [
+            3.0274832248687744,
+            4.184157848358154,
+            0.24062204360961914,
+            3.0363941192626953,
+            -0.8906298875808716
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.6446379207087664,
+        "example_p_value": 0.24027862784516393,
+        "rouge_correlation": 0.33766432105028577,
+        "rouge_p_value": 0.5783880422127703,
+        "cross_encoder_correlation": 0.11638482214398899,
+        "cross_encoder_p_value": 0.8521494649624015
+    },
+    {
+        "example_id": 11,
+        "query_doc_relevance": [
+            6.910737991333008,
+            4.900908946990967,
+            6.632232666015625,
+            4.356575965881348,
+            5.4983978271484375
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": -0.07474358325524921,
+        "example_p_value": 0.9049221980531328,
+        "rouge_correlation": 0.9748079335634279,
+        "rouge_p_value": 0.004781691995222364,
+        "cross_encoder_correlation": -0.0888998692516412,
+        "cross_encoder_p_value": 0.8869584429064566
+    },
+    {
+        "example_id": 12,
+        "query_doc_relevance": [
+            7.123828411102295,
+            -10.521720886230469,
+            2.9782118797302246,
+            7.931005477905273,
+            4.1877031326293945
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": 0.9563223613277684,
+        "example_p_value": 0.010885706316505012,
+        "rouge_correlation": 0.14232074168115824,
+        "rouge_p_value": 0.819405211045929,
+        "cross_encoder_correlation": 0.9620908945571516,
+        "cross_encoder_p_value": 0.008809760200453093
+    },
+    {
+        "example_id": 13,
+        "query_doc_relevance": [
+            4.760988712310791,
+            6.695446968078613,
+            6.752413272857666,
+            8.138480186462402,
+            9.21969985961914
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.5347850733261977,
+        "example_p_value": 0.35310492574464863,
+        "rouge_correlation": -0.7037086453456995,
+        "rouge_p_value": 0.18475683874754645,
+        "cross_encoder_correlation": -0.34054126261641315,
+        "cross_encoder_p_value": 0.5749420452941475
+    },
+    {
+        "example_id": 14,
+        "query_doc_relevance": [
+            3.3282158374786377,
+            1.147531270980835,
+            1.5878580808639526,
+            1.5626411437988281,
+            2.7209787368774414
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.15186826011322413,
+        "example_p_value": 0.8073812113391591,
+        "rouge_correlation": -0.32302383528414536,
+        "rouge_p_value": 0.5959822033572764,
+        "cross_encoder_correlation": 0.7128241871830547,
+        "cross_encoder_p_value": 0.1765635630673555
+    },
+    {
+        "example_id": 15,
+        "query_doc_relevance": [
+            8.645116806030273,
+            1.2042937278747559,
+            7.0916523933410645,
+            4.000955581665039,
+            5.984383583068848
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": -0.47521581734950946,
+        "example_p_value": 0.41855154854832394,
+        "rouge_correlation": 0.31988053770281033,
+        "rouge_p_value": 0.5997719602303159,
+        "cross_encoder_correlation": -0.11608404580480813,
+        "cross_encoder_p_value": 0.8525298295107737
+    },
+    {
+        "example_id": 16,
+        "query_doc_relevance": [
+            0.7214499115943909,
+            -0.47421014308929443,
+            3.4910287857055664,
+            1.3620322942733765,
+            1.9776078462600708
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.32643510482530724,
+        "example_p_value": 0.5918742227074114,
+        "rouge_correlation": -0.07271594850498983,
+        "rouge_p_value": 0.9074968357252716,
+        "cross_encoder_correlation": 0.6021639755014476,
+        "cross_encoder_p_value": 0.28255501259335847
+    },
+    {
+        "example_id": 18,
+        "query_doc_relevance": [
+            8.363121032714844,
+            -11.445478439331055,
+            7.888641357421875,
+            6.365317344665527,
+            -11.445478439331055
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.5083487442198089,
+        "example_p_value": 0.38182222099834195,
+        "rouge_correlation": 0.4083469079399845,
+        "rouge_p_value": 0.49491072540438197,
+        "cross_encoder_correlation": 0.4514164879222482,
+        "cross_encoder_p_value": 0.4454041622911044
+    },
+    {
+        "example_id": 19,
+        "query_doc_relevance": [
+            4.342885971069336,
+            5.6436872482299805,
+            6.240517616271973,
+            7.474339962005615,
+            -8.865110397338867
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.5667051390915121,
+        "example_p_value": 0.31918518541725255,
+        "rouge_correlation": 0.801030306679591,
+        "rouge_p_value": 0.10330184446980029,
+        "cross_encoder_correlation": 0.4001684287968251,
+        "cross_encoder_p_value": 0.5044350364928822
+    },
+    {
+        "example_id": 20,
+        "query_doc_relevance": [
+            4.740012168884277,
+            6.06443452835083,
+            1.6440883874893188,
+            7.059762477874756,
+            4.45022439956665
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.5350847330707801,
+        "example_p_value": 0.35278256631793564,
+        "rouge_correlation": -0.5738344617890505,
+        "rouge_p_value": 0.3117285750860106,
+        "cross_encoder_correlation": 0.4176859384878575,
+        "cross_encoder_p_value": 0.48408152974947294
+    },
+    {
+        "example_id": 21,
+        "query_doc_relevance": [
+            5.586747169494629,
+            3.90737247467041,
+            3.801647663116455,
+            -10.539674758911133,
+            5.306526184082031
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.26438126211525004,
+        "example_p_value": 0.6673429881332317,
+        "rouge_correlation": -0.4044717756979357,
+        "rouge_p_value": 0.49941884736213665,
+        "cross_encoder_correlation": 0.17889650755715383,
+        "cross_encoder_p_value": 0.7734427593733759
+    },
+    {
+        "example_id": 22,
+        "query_doc_relevance": [
+            5.341130256652832,
+            5.319072723388672,
+            4.815242290496826,
+            4.811091423034668,
+            4.2655253410339355
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": -0.6876106842254965,
+        "example_p_value": 0.19948038701157456,
+        "rouge_correlation": 0.04157554754365314,
+        "rouge_p_value": 0.9470796228337156,
+        "cross_encoder_correlation": 0.24303125599359407,
+        "cross_encoder_p_value": 0.6936366756020242
+    },
+    {
+        "example_id": 23,
+        "query_doc_relevance": [
+            -4.210733890533447,
+            1.678778886795044,
+            1.049731969833374,
+            1.049731969833374,
+            1.0497318506240845
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.11929703832596272,
+        "example_p_value": 0.8484673526857509,
+        "rouge_correlation": 0.6062050064770798,
+        "rouge_p_value": 0.27845509502268134,
+        "cross_encoder_correlation": -0.6379792805736926,
+        "cross_encoder_p_value": 0.24678365257935247
+    },
+    {
+        "example_id": 24,
+        "query_doc_relevance": [
+            4.2439093589782715,
+            5.366024017333984,
+            6.3873701095581055,
+            4.656842231750488,
+            -3.095310688018799
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": -0.7122486904067376,
+        "example_p_value": 0.1770776828324137,
+        "rouge_correlation": 0.7265823474450999,
+        "rouge_p_value": 0.16440194066712258,
+        "cross_encoder_correlation": -0.9766428638201277,
+        "cross_encoder_p_value": 0.004270077867349666
+    },
+    {
+        "example_id": 25,
+        "query_doc_relevance": [
+            9.544574737548828,
+            7.929482460021973,
+            6.876996040344238,
+            0.7191687822341919,
+            6.473557949066162
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.968674772761914,
+        "example_p_value": 0.006624055575762717,
+        "rouge_correlation": 0.551241361772159,
+        "rouge_p_value": 0.33551075525401725,
+        "cross_encoder_correlation": 0.934814816219063,
+        "cross_encoder_p_value": 0.01978174440443079
+    },
+    {
+        "example_id": 26,
+        "query_doc_relevance": [
+            -0.7092007398605347,
+            2.3673200607299805,
+            -6.488024711608887,
+            -0.7092007398605347,
+            -4.294381141662598
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": -0.21840703764480418,
+        "example_p_value": 0.7241424652314047,
+        "rouge_correlation": -0.08835222990517388,
+        "rouge_p_value": 0.8876529751671584,
+        "cross_encoder_correlation": 0.024730040960760702,
+        "cross_encoder_p_value": 0.9685159436707331
+    },
+    {
+        "example_id": 27,
+        "query_doc_relevance": [
+            -2.3752055168151855,
+            6.936429023742676,
+            3.0065557956695557,
+            6.102710723876953,
+            5.477771759033203
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": -0.10327419310241193,
+        "example_p_value": 0.8687413294475662,
+        "rouge_correlation": 0.242664217791259,
+        "rouge_p_value": 0.6940900134308788,
+        "cross_encoder_correlation": 0.12219821364546302,
+        "cross_encoder_p_value": 0.8448004901897563
+    },
+    {
+        "example_id": 28,
+        "query_doc_relevance": [
+            6.387864112854004,
+            3.652251720428467,
+            4.3400492668151855,
+            6.145979881286621,
+            7.069089889526367
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": -0.2728067568048066,
+        "example_p_value": 0.6570095553129839,
+        "rouge_correlation": -0.39397179239181934,
+        "rouge_p_value": 0.5116761884461299,
+        "cross_encoder_correlation": -0.45411997893027584,
+        "cross_encoder_p_value": 0.44233500846189067
+    },
+    {
+        "example_id": 29,
+        "query_doc_relevance": [
+            5.541316032409668,
+            6.212520599365234,
+            6.121979236602783,
+            5.546235084533691,
+            5.31113862991333
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": -0.008535358772031584,
+        "example_p_value": 0.9891325756388907,
+        "rouge_correlation": -0.7607222278671114,
+        "rouge_p_value": 0.13534759310185193,
+        "cross_encoder_correlation": 0.6134860016498566,
+        "cross_encoder_p_value": 0.2711081153636346
+    },
+    {
+        "example_id": 30,
+        "query_doc_relevance": [
+            4.188492774963379,
+            3.6252238750457764,
+            3.8481221199035645,
+            6.1657304763793945,
+            4.561131000518799
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.37790007208066523,
+        "example_p_value": 0.5305536872304853,
+        "rouge_correlation": -0.6822597196541543,
+        "rouge_p_value": 0.20444438845060378,
+        "cross_encoder_correlation": 0.24737285552257682,
+        "cross_encoder_p_value": 0.6882775397942911
+    },
+    {
+        "example_id": 31,
+        "query_doc_relevance": [
+            -2.368230104446411,
+            4.165930271148682,
+            6.833051681518555,
+            -1.0133161544799805,
+            5.907279014587402
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.5704864443947668,
+        "example_p_value": 0.31522469461720015,
+        "rouge_correlation": 0.650860059744005,
+        "rouge_p_value": 0.23424304242415,
+        "cross_encoder_correlation": 0.8056313913558333,
+        "cross_encoder_p_value": 0.09981306814598445
+    },
+    {
+        "example_id": 32,
+        "query_doc_relevance": [
+            7.223985195159912,
+            9.320279121398926,
+            6.2354583740234375,
+            3.30946683883667,
+            9.365081787109375
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.7400837957309915,
+        "example_p_value": 0.15271500574773164,
+        "rouge_correlation": -0.3228569063865093,
+        "rouge_p_value": 0.5961833557661197,
+        "cross_encoder_correlation": 0.28227340301296167,
+        "cross_encoder_p_value": 0.6454298233165566
+    },
+    {
+        "example_id": 33,
+        "query_doc_relevance": [
+            1.9642066955566406,
+            -2.46636962890625,
+            9.387127876281738,
+            -0.44789958000183105,
+            -4.079503536224365
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 34,
+        "query_doc_relevance": [
+            5.34205436706543,
+            4.593077659606934,
+            -11.448119163513184,
+            3.2875723838806152,
+            4.248851776123047
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.4768190653339456,
+        "example_p_value": 0.4167563400157081,
+        "rouge_correlation": -0.13864504269383154,
+        "rouge_p_value": 0.8240388421238519,
+        "cross_encoder_correlation": 0.3252246165363236,
+        "cross_encoder_p_value": 0.5933313561707572
+    },
+    {
+        "example_id": 35,
+        "query_doc_relevance": [
+            7.072922706604004,
+            6.697925567626953,
+            6.697925567626953,
+            5.212323188781738,
+            8.491085052490234
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.03235641231125891,
+        "example_p_value": 0.958809725976569,
+        "rouge_correlation": 0.20909636854639685,
+        "rouge_p_value": 0.735723145550735,
+        "cross_encoder_correlation": -0.5933396163293165,
+        "cross_encoder_p_value": 0.29156224975334066
+    },
+    {
+        "example_id": 36,
+        "query_doc_relevance": [
+            2.0306808948516846,
+            3.2353453636169434,
+            2.634072780609131,
+            2.0306808948516846,
+            -2.0043466091156006
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": -0.1912922227498156,
+        "example_p_value": 0.7579328645205704,
+        "rouge_correlation": -0.406146161719877,
+        "rouge_p_value": 0.4974699128818056,
+        "cross_encoder_correlation": 0.4625167439654869,
+        "cross_encoder_p_value": 0.43283293674670054
+    },
+    {
+        "example_id": 37,
+        "query_doc_relevance": [
+            3.7766618728637695,
+            3.2301363945007324,
+            6.213861465454102,
+            3.1600637435913086,
+            3.103109359741211
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.3827469674732195,
+        "example_p_value": 0.5248461844096995,
+        "rouge_correlation": -0.004343957441822255,
+        "rouge_p_value": 0.9944691189991186,
+        "cross_encoder_correlation": 0.31130547997222846,
+        "cross_encoder_p_value": 0.6101320502009858
+    },
+    {
+        "example_id": 38,
+        "query_doc_relevance": [
+            4.5631866455078125,
+            4.115228652954102,
+            4.157824993133545,
+            -0.04636777937412262,
+            4.115228652954102
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": -0.8235291724300815,
+        "example_p_value": 0.08659633459472674,
+        "rouge_correlation": -0.6191051692963283,
+        "rouge_p_value": 0.26547382254682556,
+        "cross_encoder_correlation": 0.6284026581755044,
+        "cross_encoder_p_value": 0.25622113927665785
+    },
+    {
+        "example_id": 39,
+        "query_doc_relevance": [
+            1.8639743328094482,
+            3.962124824523926,
+            4.7433953285217285,
+            6.882633209228516,
+            3.171428680419922
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": -0.4720763157819253,
+        "example_p_value": 0.42207206240000805,
+        "rouge_correlation": 0.26455069808925746,
+        "rouge_p_value": 0.6671349367064277,
+        "cross_encoder_correlation": 0.7831616610935805,
+        "cross_encoder_p_value": 0.1171876855659624
+    },
+    {
+        "example_id": 40,
+        "query_doc_relevance": [
+            -10.715974807739258,
+            9.49261474609375,
+            6.761403560638428,
+            6.553911209106445,
+            7.144813537597656
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.392660148228406,
+        "example_p_value": 0.5132116261294496,
+        "rouge_correlation": -0.12823040708057903,
+        "rouge_p_value": 0.8371805220220684,
+        "cross_encoder_correlation": 0.6251296945419942,
+        "cross_encoder_p_value": 0.25946830038409224
+    },
+    {
+        "example_id": 41,
+        "query_doc_relevance": [
+            4.688408851623535,
+            4.730186462402344,
+            3.5800061225891113,
+            2.8502440452575684,
+            4.741271018981934
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": -0.004738190895914679,
+        "example_p_value": 0.9939671705542701,
+        "rouge_correlation": -0.02519171522485303,
+        "rouge_p_value": 0.9679283048945464,
+        "cross_encoder_correlation": 0.3961247706244965,
+        "cross_encoder_p_value": 0.5091579049663923
+    },
+    {
+        "example_id": 42,
+        "query_doc_relevance": [
+            -4.323354244232178,
+            2.1934893131256104,
+            -0.38410845398902893,
+            4.996659278869629,
+            2.9911012649536133
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.8642857455067132,
+        "example_p_value": 0.058779714676915826,
+        "rouge_correlation": 0.8880096972840583,
+        "rouge_p_value": 0.04422533510102784,
+        "cross_encoder_correlation": 0.7370595707665674,
+        "cross_encoder_p_value": 0.15531095396917988
+    },
+    {
+        "example_id": 43,
+        "query_doc_relevance": [
+            8.223594665527344,
+            7.629742622375488,
+            8.88767147064209,
+            5.918343544006348,
+            7.371443748474121
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.08501658893065879,
+        "example_p_value": 0.8918840564444169,
+        "rouge_correlation": -0.02005275941797774,
+        "rouge_p_value": 0.974469744954469,
+        "cross_encoder_correlation": 0.5366883018173095,
+        "cross_encoder_p_value": 0.3510587568298114
+    },
+    {
+        "example_id": 44,
+        "query_doc_relevance": [
+            -6.111035346984863,
+            2.5871167182922363,
+            -5.402767181396484,
+            -10.401771545410156,
+            1.7941162586212158
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.651501487891071,
+        "example_p_value": 0.23362323663469353,
+        "rouge_correlation": -0.9780943407801496,
+        "rouge_p_value": 0.0038791463101710446,
+        "cross_encoder_correlation": 0.7813905671950023,
+        "cross_encoder_p_value": 0.11859241234082794
+    },
+    {
+        "example_id": 45,
+        "query_doc_relevance": [
+            -0.5228132009506226,
+            9.600137710571289,
+            6.738767147064209,
+            5.488251209259033,
+            5.184970855712891
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.5225292692802839,
+        "example_p_value": 0.36635048172341583,
+        "rouge_correlation": 0.5411581816392276,
+        "rouge_p_value": 0.3462647313033739,
+        "cross_encoder_correlation": 0.5554629664331373,
+        "cross_encoder_p_value": 0.3310335748961889
+    },
+    {
+        "example_id": 46,
+        "query_doc_relevance": [
+            0.8695972561836243,
+            4.205130577087402,
+            0.812333345413208,
+            0.9638229608535767,
+            -10.855748176574707
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.1251360735349469,
+        "example_p_value": 0.841088605930214,
+        "rouge_correlation": -0.17171861156410234,
+        "rouge_p_value": 0.7824403878986075,
+        "cross_encoder_correlation": 0.6640423638676777,
+        "cross_encoder_p_value": 0.22159645693036154
+    },
+    {
+        "example_id": 47,
+        "query_doc_relevance": [
+            3.8261399269104004,
+            4.955910682678223,
+            4.256213665008545,
+            4.407464981079102,
+            5.218823432922363
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.2552093143868214,
+        "example_p_value": 0.678620047103836,
+        "rouge_correlation": 0.41343160391910766,
+        "rouge_p_value": 0.489008451398461,
+        "cross_encoder_correlation": -0.017090325136363937,
+        "cross_encoder_p_value": 0.9782409815281478
+    },
+    {
+        "example_id": 48,
+        "query_doc_relevance": [
+            3.7770256996154785,
+            3.7770256996154785,
+            5.639971733093262,
+            3.7770256996154785,
+            7.087330341339111
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": -0.14686791690555157,
+        "example_p_value": 0.8136764161240337,
+        "rouge_correlation": -0.06264402364911667,
+        "rouge_p_value": 0.9202913498326162,
+        "cross_encoder_correlation": -0.06252752102189779,
+        "cross_encoder_p_value": 0.9204393947855236
+    },
+    {
+        "example_id": 50,
+        "query_doc_relevance": [
+            6.02731990814209,
+            1.2900805473327637,
+            0.3923320770263672,
+            6.02731990814209,
+            3.145866870880127
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.5449456306464195,
+        "example_p_value": 0.3422154299971268,
+        "rouge_correlation": 0.21363370634420284,
+        "rouge_p_value": 0.7300765542560261,
+        "cross_encoder_correlation": -0.5665281267352776,
+        "cross_encoder_p_value": 0.319370893662668
+    },
+    {
+        "example_id": 51,
+        "query_doc_relevance": [
+            9.236104965209961,
+            -2.5294437408447266,
+            1.0527739524841309,
+            10.529281616210938,
+            9.026721000671387
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.9040719701692105,
+        "example_p_value": 0.03514813203895325,
+        "rouge_correlation": 0.9599742270887115,
+        "rouge_p_value": 0.009554736065889493,
+        "cross_encoder_correlation": 0.9711099794770166,
+        "cross_encoder_p_value": 0.0058690069452238
+    },
+    {
+        "example_id": 52,
+        "query_doc_relevance": [
+            -6.9897027015686035,
+            5.271426200866699,
+            -11.186274528503418,
+            6.888963222503662,
+            -0.5643972158432007
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.4075394408973296,
+        "example_p_value": 0.4958493872528158,
+        "rouge_correlation": 0.5648538633297588,
+        "rouge_p_value": 0.3211287615713679,
+        "cross_encoder_correlation": 0.5267904167240691,
+        "cross_encoder_p_value": 0.3617317281843658
+    },
+    {
+        "example_id": 54,
+        "query_doc_relevance": [
+            4.513254165649414,
+            9.209124565124512,
+            5.267949104309082,
+            4.513254165649414,
+            4.98378849029541
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.43428169550454615,
+        "example_p_value": 0.46496455731008285,
+        "rouge_correlation": 0.2068861516183163,
+        "rouge_p_value": 0.7384757373143985,
+        "cross_encoder_correlation": 0.2622957782602545,
+        "cross_encoder_p_value": 0.6699045845645031
+    },
+    {
+        "example_id": 56,
+        "query_doc_relevance": [
+            8.254718780517578,
+            5.4374284744262695,
+            8.894956588745117,
+            3.522137403488159,
+            -11.258127212524414
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.23727711884556038,
+        "example_p_value": 0.7007486507781995,
+        "rouge_correlation": -0.3561475460886596,
+        "rouge_p_value": 0.5563163118247922,
+        "cross_encoder_correlation": 0.1672949729848608,
+        "cross_encoder_p_value": 0.7879912290193174
+    },
+    {
+        "example_id": 58,
+        "query_doc_relevance": [
+            -11.291589736938477,
+            2.590884208679199,
+            -9.94328498840332,
+            -0.8725612759590149,
+            2.245140790939331
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.7943789584701697,
+        "example_p_value": 0.10840884481452388,
+        "rouge_correlation": 0.601232618114673,
+        "rouge_p_value": 0.2835021715753974,
+        "cross_encoder_correlation": 0.9768919028322729,
+        "cross_encoder_p_value": 0.004202125620983573
+    },
+    {
+        "example_id": 59,
+        "query_doc_relevance": [
+            -5.879322052001953,
+            5.8102641105651855,
+            -3.349679470062256,
+            6.205749988555908,
+            4.921640396118164
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.10854511185491014,
+        "example_p_value": 0.862067940252765,
+        "rouge_correlation": -0.6165600851241179,
+        "rouge_p_value": 0.2680218585509237,
+        "cross_encoder_correlation": -0.7140921154831918,
+        "cross_encoder_p_value": 0.17543237328527017
+    },
+    {
+        "example_id": 60,
+        "query_doc_relevance": [
+            8.879558563232422,
+            7.859983444213867,
+            6.809925079345703,
+            4.136953830718994,
+            6.720151901245117
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.5239611213208177,
+        "example_p_value": 0.3647968766214233,
+        "rouge_correlation": 0.8186781846443505,
+        "rouge_p_value": 0.09012170154440974,
+        "cross_encoder_correlation": 0.8673797446118239,
+        "cross_encoder_p_value": 0.05680871224340458
+    },
+    {
+        "example_id": 61,
+        "query_doc_relevance": [
+            4.918245315551758,
+            5.726204872131348,
+            4.840485095977783,
+            4.861260414123535,
+            3.160407543182373
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.6091908423421872,
+        "example_p_value": 0.27543592082055773,
+        "rouge_correlation": 0.12816714712193925,
+        "rouge_p_value": 0.8372604024847015,
+        "cross_encoder_correlation": -0.09535365396238737,
+        "cross_encoder_p_value": 0.878776188895263
+    },
+    {
+        "example_id": 62,
+        "query_doc_relevance": [
+            -9.296547889709473,
+            2.306354522705078,
+            2.7010374069213867,
+            -0.4708760976791382,
+            -1.828142762184143
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.05312115094660455,
+        "example_p_value": 0.9323958732571586,
+        "rouge_correlation": -0.5747205500067185,
+        "rouge_p_value": 0.31080496005360553,
+        "cross_encoder_correlation": -0.458292895741724,
+        "cross_encoder_p_value": 0.43760700432914396
+    },
+    {
+        "example_id": 63,
+        "query_doc_relevance": [
+            0.6799798011779785,
+            -0.6773688793182373,
+            5.291849136352539,
+            1.076403021812439,
+            6.194204807281494
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.7670571339776999,
+        "example_p_value": 0.13014237048510485,
+        "rouge_correlation": -0.36106890737861297,
+        "rouge_p_value": 0.5504670157730135,
+        "cross_encoder_correlation": 0.6955674788583952,
+        "cross_encoder_p_value": 0.19216299423669322
+    },
+    {
+        "example_id": 64,
+        "query_doc_relevance": [
+            1.6849472522735596,
+            0.6942601799964905,
+            1.7179155349731445,
+            5.752464294433594,
+            -0.04007737711071968
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.5098930395987331,
+        "example_p_value": 0.3801298728833479,
+        "rouge_correlation": -0.4839125283682412,
+        "rouge_p_value": 0.4088349704471004,
+        "cross_encoder_correlation": -0.06081529686451679,
+        "cross_encoder_p_value": 0.922615316273504
+    },
+    {
+        "example_id": 65,
+        "query_doc_relevance": [
+            4.62156867980957,
+            3.5025157928466797,
+            5.530290126800537,
+            2.5197415351867676,
+            2.7918708324432373
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 66,
+        "query_doc_relevance": [
+            6.7227630615234375,
+            6.353318214416504,
+            3.476454257965088,
+            4.639093399047852,
+            6.194902420043945
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.5080714438122849,
+        "example_p_value": 0.382126296443178,
+        "rouge_correlation": -0.10443476495071113,
+        "rouge_p_value": 0.8672716341424347,
+        "cross_encoder_correlation": 0.8147011269589165,
+        "cross_encoder_p_value": 0.09304385679744749
+    },
+    {
+        "example_id": 67,
+        "query_doc_relevance": [
+            6.836447715759277,
+            5.985312461853027,
+            7.893052101135254,
+            3.816458225250244,
+            5.751496315002441
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.15035743985785283,
+        "example_p_value": 0.8092827572036254,
+        "rouge_correlation": 0.19909210728619,
+        "rouge_p_value": 0.7481927947209074,
+        "cross_encoder_correlation": 0.8303657166746066,
+        "cross_encoder_p_value": 0.08170203758365578
+    },
+    {
+        "example_id": 69,
+        "query_doc_relevance": [
+            5.223961353302002,
+            6.8259100914001465,
+            4.029797554016113,
+            1.8327338695526123,
+            0.16887794435024261
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.09986429641771091,
+        "example_p_value": 0.8730604898281101,
+        "rouge_correlation": 0.5931714812969255,
+        "rouge_p_value": 0.2917345841101592,
+        "cross_encoder_correlation": 0.23582683765758955,
+        "cross_encoder_p_value": 0.7025427985699475
+    },
+    {
+        "example_id": 70,
+        "query_doc_relevance": [
+            7.197704792022705,
+            4.1817522048950195,
+            1.5450440645217896,
+            1.7118780612945557,
+            3.1296887397766113
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.14740139356914084,
+        "example_p_value": 0.8130045651153218,
+        "rouge_correlation": 0.45856110596801936,
+        "rouge_p_value": 0.437303506003755,
+        "cross_encoder_correlation": 0.4812075481709714,
+        "cross_encoder_p_value": 0.41185151755330623
+    },
+    {
+        "example_id": 71,
+        "query_doc_relevance": [
+            4.319582939147949,
+            2.7727890014648438,
+            -9.456594467163086,
+            2.7727890014648438,
+            2.2693328857421875
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.49195875004644657,
+        "example_p_value": 0.3998925632402412,
+        "rouge_correlation": 0.4998629898190934,
+        "rouge_p_value": 0.39115330119795205,
+        "cross_encoder_correlation": 0.6277441315416341,
+        "cross_encoder_p_value": 0.256873592009339
+    },
+    {
+        "example_id": 72,
+        "query_doc_relevance": [
+            2.8764560222625732,
+            1.1500425338745117,
+            -8.623512268066406,
+            1.5921015739440918,
+            -0.2031577229499817
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.3407118819584623,
+        "example_p_value": 0.5747377971998385,
+        "rouge_correlation": -0.4396426905707591,
+        "rouge_p_value": 0.4588248710157682,
+        "cross_encoder_correlation": 0.4279414788012899,
+        "cross_encoder_p_value": 0.4722484479422737
+    },
+    {
+        "example_id": 73,
+        "query_doc_relevance": [
+            6.735987663269043,
+            2.8714396953582764,
+            1.5681736469268799,
+            6.366340160369873,
+            5.124889373779297
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.09731310435645324,
+        "example_p_value": 0.8762929428072832,
+        "rouge_correlation": 0.16865973843676288,
+        "rouge_p_value": 0.7862782466715441,
+        "cross_encoder_correlation": 0.23044807321702332,
+        "cross_encoder_p_value": 0.7092025277072991
+    },
+    {
+        "example_id": 74,
+        "query_doc_relevance": [
+            -4.176775932312012,
+            2.795710563659668,
+            9.048394203186035,
+            9.740652084350586,
+            3.236243486404419
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.5405560193490253,
+        "example_p_value": 0.34690961111093305,
+        "rouge_correlation": -0.40558662786024174,
+        "rouge_p_value": 0.4981210171866823,
+        "cross_encoder_correlation": 0.18011555922466893,
+        "cross_encoder_p_value": 0.7719158263700634
+    },
+    {
+        "example_id": 75,
+        "query_doc_relevance": [
+            -3.3734078407287598,
+            3.4160990715026855,
+            3.4160990715026855,
+            5.082067012786865,
+            3.4160990715026855
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": 0.9417978548322103,
+        "example_p_value": 0.016707599703293843,
+        "rouge_correlation": 0.31744737023499525,
+        "rouge_p_value": 0.6027084584199007,
+        "cross_encoder_correlation": 0.9758493995675287,
+        "cross_encoder_p_value": 0.004488964884325354
+    },
+    {
+        "example_id": 76,
+        "query_doc_relevance": [
+            8.662759780883789,
+            3.876253604888916,
+            -1.3057656288146973,
+            1.207322120666504,
+            8.207014083862305
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.9811362908545584,
+        "example_p_value": 0.0031012859303668314,
+        "rouge_correlation": -0.34138716300268507,
+        "rouge_p_value": 0.5739295513871143,
+        "cross_encoder_correlation": 0.9057099369499059,
+        "cross_encoder_p_value": 0.03426044536026741
+    },
+    {
+        "example_id": 77,
+        "query_doc_relevance": [
+            6.218083381652832,
+            5.601641654968262,
+            5.313945770263672,
+            4.990453720092773,
+            6.636648178100586
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 78,
+        "query_doc_relevance": [
+            4.364052772521973,
+            -4.54586935043335,
+            3.408196449279785,
+            2.1559572219848633,
+            -0.7132797241210938
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": -0.17207541938269952,
+        "example_p_value": 0.7819928483932085,
+        "rouge_correlation": 0.5208780361838675,
+        "rouge_p_value": 0.3681441081083671,
+        "cross_encoder_correlation": 0.25507016752782563,
+        "cross_encoder_p_value": 0.6787913508923217
+    },
+    {
+        "example_id": 79,
+        "query_doc_relevance": [
+            4.96217679977417,
+            1.3776158094406128,
+            2.7318172454833984,
+            4.46826171875,
+            6.285255432128906
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.61326650229737,
+        "example_p_value": 0.271328842359853,
+        "rouge_correlation": -0.5283100848751311,
+        "rouge_p_value": 0.3600879834885802,
+        "cross_encoder_correlation": 0.35783195530728074,
+        "cross_encoder_p_value": 0.5543129707650314
+    },
+    {
+        "example_id": 80,
+        "query_doc_relevance": [
+            3.3243532180786133,
+            5.290483474731445,
+            6.914570331573486,
+            2.392646312713623,
+            3.3243532180786133
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.6003024886292848,
+        "example_p_value": 0.2844489111767888,
+        "rouge_correlation": -0.5503124363290578,
+        "rouge_p_value": 0.3364979359333353,
+        "cross_encoder_correlation": -0.029054779859613772,
+        "cross_encoder_p_value": 0.9630115108694076
+    },
+    {
+        "example_id": 81,
+        "query_doc_relevance": [
+            -2.632451057434082,
+            1.9437839984893799,
+            -8.482185363769531,
+            -0.026964470744132996,
+            1.9437838792800903
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.27648445668971733,
+        "example_p_value": 0.6525070320213675,
+        "rouge_correlation": -0.28063918361824547,
+        "rouge_p_value": 0.6474264594029747,
+        "cross_encoder_correlation": 0.43560394837199246,
+        "cross_encoder_p_value": 0.463448596116256
+    },
+    {
+        "example_id": 82,
+        "query_doc_relevance": [
+            1.4534337520599365,
+            -0.21102988719940186,
+            1.77183198928833,
+            0.7064034938812256,
+            4.361394882202148
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 83,
+        "query_doc_relevance": [
+            -10.405234336853027,
+            0.8166168928146362,
+            0.8166168928146362,
+            0.8166168928146362,
+            0.8166168928146362
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.25,
+        "example_p_value": 0.6850376424742926,
+        "rouge_correlation": 0.24999999999999997,
+        "rouge_p_value": 0.6850376424742926,
+        "cross_encoder_correlation": 0.25,
+        "cross_encoder_p_value": 0.6850376424742926
+    },
+    {
+        "example_id": 84,
+        "query_doc_relevance": [
+            7.3938751220703125,
+            7.3938751220703125,
+            7.3938751220703125,
+            6.92547082901001,
+            2.2817611694335938
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.27856736494785195,
+        "example_p_value": 0.6499591684758255,
+        "rouge_correlation": 0.6071517720197941,
+        "rouge_p_value": 0.27749681838110735,
+        "cross_encoder_correlation": 0.35891781801513245,
+        "cross_encoder_p_value": 0.5530222404577705
+    },
+    {
+        "example_id": 85,
+        "query_doc_relevance": [
+            -5.874593734741211,
+            3.288052797317505,
+            3.5682034492492676,
+            -0.6807992458343506,
+            -7.8970794677734375
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.36119780437403004,
+        "example_p_value": 0.550313974574663,
+        "rouge_correlation": -0.46988841890491606,
+        "rouge_p_value": 0.4245294611400153,
+        "cross_encoder_correlation": -0.13710925502819518,
+        "cross_encoder_p_value": 0.8259755919060802
+    },
+    {
+        "example_id": 86,
+        "query_doc_relevance": [
+            4.222684860229492,
+            1.1959834098815918,
+            4.490900993347168,
+            -0.8126087784767151,
+            0.3745567798614502
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.3446414305532074,
+        "example_p_value": 0.5700374745491568,
+        "rouge_correlation": -0.5052636672555944,
+        "rouge_p_value": 0.3852084265039051,
+        "cross_encoder_correlation": 0.9523025721649991,
+        "cross_encoder_p_value": 0.012414935432928027
+    },
+    {
+        "example_id": 87,
+        "query_doc_relevance": [
+            -8.17680549621582,
+            -10.83810806274414,
+            -8.17680549621582,
+            -8.17680549621582,
+            5.348023891448975
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.4249895485297368,
+        "example_p_value": 0.47564803670075384,
+        "rouge_correlation": -0.5991894445666452,
+        "rouge_p_value": 0.28558291832390553,
+        "cross_encoder_correlation": 0.49584583982735786,
+        "cross_encoder_p_value": 0.3955891555337185
+    },
+    {
+        "example_id": 88,
+        "query_doc_relevance": [
+            8.972190856933594,
+            8.972190856933594,
+            9.220123291015625,
+            8.897321701049805,
+            9.46556282043457
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.07848583307599621,
+        "example_p_value": 0.9001714251680145,
+        "rouge_correlation": -0.3638229552866072,
+        "rouge_p_value": 0.5471988838704115,
+        "cross_encoder_correlation": -0.4397442617063296,
+        "cross_encoder_p_value": 0.458708718590003
+    },
+    {
+        "example_id": 90,
+        "query_doc_relevance": [
+            7.4387311935424805,
+            0.4491749405860901,
+            -4.47277307510376,
+            5.5761518478393555,
+            -3.8884592056274414
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.6757032009041593,
+        "example_p_value": 0.21057309399566856,
+        "rouge_correlation": -0.021351899354247306,
+        "rouge_p_value": 0.9728159832337708,
+        "cross_encoder_correlation": 0.8796075651497057,
+        "cross_encoder_p_value": 0.04923003775444287
+    },
+    {
+        "example_id": 91,
+        "query_doc_relevance": [
+            3.8671536445617676,
+            -5.2531304359436035,
+            -11.376545906066895,
+            8.294517517089844,
+            2.088006019592285
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.4516240759896295,
+        "example_p_value": 0.4451683294170478,
+        "rouge_correlation": 0.3031756403419187,
+        "rouge_p_value": 0.6199825807549466,
+        "cross_encoder_correlation": 0.6623933618613483,
+        "cross_encoder_p_value": 0.22316783338144677
+    },
+    {
+        "example_id": 92,
+        "query_doc_relevance": [
+            5.25731897354126,
+            5.61953067779541,
+            6.907050132751465,
+            6.520329475402832,
+            -6.727412700653076
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.4295256578710601,
+        "example_p_value": 0.47042619232172905,
+        "rouge_correlation": -0.9017951133470452,
+        "rouge_p_value": 0.03639405013197286,
+        "cross_encoder_correlation": 0.5424885492069472,
+        "cross_encoder_p_value": 0.34484104114210373
+    },
+    {
+        "example_id": 93,
+        "query_doc_relevance": [
+            4.453967094421387,
+            6.023676872253418,
+            -7.210240840911865,
+            3.2500033378601074,
+            4.798656940460205
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.4360246588703669,
+        "example_p_value": 0.4629664777938541,
+        "rouge_correlation": -0.35131076217486423,
+        "rouge_p_value": 0.5620765365156308,
+        "cross_encoder_correlation": 0.7190361027064129,
+        "cross_encoder_p_value": 0.17104157965676983
+    },
+    {
+        "example_id": 95,
+        "query_doc_relevance": [
+            0.8566007614135742,
+            3.282325506210327,
+            -2.871429443359375,
+            3.282325506210327,
+            3.754239559173584
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.6002192342237902,
+        "example_p_value": 0.28453369267173073,
+        "rouge_correlation": 0.5294293230445309,
+        "rouge_p_value": 0.3588785323128414,
+        "cross_encoder_correlation": -0.13437294163162986,
+        "cross_encoder_p_value": 0.8294273266672308
+    },
+    {
+        "example_id": 96,
+        "query_doc_relevance": [
+            9.987821578979492,
+            -3.7591981887817383,
+            -2.1206140518188477,
+            -3.2741754055023193,
+            -11.367324829101562
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.3820510035772023,
+        "example_p_value": 0.5256649649659053,
+        "rouge_correlation": 0.5601909564539601,
+        "rouge_p_value": 0.32603735488731683,
+        "cross_encoder_correlation": 0.6491363143900163,
+        "cross_encoder_p_value": 0.2359109037810423
+    },
+    {
+        "example_id": 97,
+        "query_doc_relevance": [
+            6.745336532592773,
+            7.5493268966674805,
+            6.745336532592773,
+            5.8959245681762695,
+            8.355411529541016
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.5528013815130286,
+        "example_p_value": 0.33385453680489807,
+        "rouge_correlation": -0.352977956149251,
+        "rouge_p_value": 0.5600897699736328,
+        "cross_encoder_correlation": -0.6975670863964423,
+        "cross_encoder_p_value": 0.19033627686898794
+    },
+    {
+        "example_id": 98,
+        "query_doc_relevance": [
+            3.9826202392578125,
+            3.9826202392578125,
+            3.517090320587158,
+            6.186385154724121,
+            7.36411714553833
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 99,
+        "query_doc_relevance": [
+            0.5489293932914734,
+            3.032613754272461,
+            3.032613754272461,
+            -3.1144025325775146,
+            3.0008163452148438
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.15544430870454357,
+        "example_p_value": 0.802882119149925,
+        "rouge_correlation": 0.8115713727092052,
+        "rouge_p_value": 0.09536336847288507,
+        "cross_encoder_correlation": -0.15609697386975738,
+        "cross_encoder_p_value": 0.8020612638645644
+    },
+    {
+        "example_id": 100,
+        "query_doc_relevance": [
+            2.3821120262145996,
+            -3.729424238204956,
+            -4.4444732666015625,
+            -2.9665465354919434,
+            -7.969853401184082
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.2459877225018828,
+        "example_p_value": 0.6899866449096604,
+        "rouge_correlation": 0.4655288578466045,
+        "rouge_p_value": 0.42943568041136915,
+        "cross_encoder_correlation": 0.0005745253783123461,
+        "cross_encoder_p_value": 0.9992684916091215
+    },
+    {
+        "example_id": 101,
+        "query_doc_relevance": [
+            -5.734103202819824,
+            -2.0726656913757324,
+            7.9801788330078125,
+            -3.2904200553894043,
+            9.285672187805176
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.9020540965574824,
+        "example_p_value": 0.03625163426583589,
+        "rouge_correlation": 0.7011112056920259,
+        "rouge_p_value": 0.18711078423761784,
+        "cross_encoder_correlation": 0.9792762405687252,
+        "cross_encoder_p_value": 0.003570113472147351
+    },
+    {
+        "example_id": 102,
+        "query_doc_relevance": [
+            3.2787065505981445,
+            2.641125440597534,
+            -0.7276180386543274,
+            -1.6827274560928345,
+            2.9587998390197754
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.5637400559370116,
+        "example_p_value": 0.32229954094420243,
+        "rouge_correlation": 0.5248719327762541,
+        "rouge_p_value": 0.3638094524015733,
+        "cross_encoder_correlation": 0.1327383720028833,
+        "cross_encoder_p_value": 0.8314898803140767
+    },
+    {
+        "example_id": 103,
+        "query_doc_relevance": [
+            -11.244553565979004,
+            -3.3911259174346924,
+            -5.993968963623047,
+            -9.781296730041504,
+            -9.33749771118164
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.20761741444420967,
+        "example_p_value": 0.7375648803795903,
+        "rouge_correlation": -0.7168989249846638,
+        "rouge_p_value": 0.17293569946765566,
+        "cross_encoder_correlation": 0.7984731569802732,
+        "cross_encoder_p_value": 0.10525643614666919
+    },
+    {
+        "example_id": 104,
+        "query_doc_relevance": [
+            0.30458372831344604,
+            0.580657958984375,
+            5.974117755889893,
+            -0.16462638974189758,
+            -1.7285655736923218
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.24252367160431967,
+        "example_p_value": 0.6942636168157572,
+        "rouge_correlation": -0.9789542023215384,
+        "rouge_p_value": 0.0036534752467263783,
+        "cross_encoder_correlation": 0.2213513228847126,
+        "cross_encoder_p_value": 0.7204854297746576
+    },
+    {
+        "example_id": 105,
+        "query_doc_relevance": [
+            1.0959508419036865,
+            0.8206607103347778,
+            2.3950517177581787,
+            1.1959421634674072,
+            3.76487135887146
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.40290927433574797,
+        "example_p_value": 0.5012389756502771,
+        "rouge_correlation": -0.38271417165777116,
+        "rouge_p_value": 0.5248847619665042,
+        "cross_encoder_correlation": -0.30009643140026493,
+        "cross_encoder_p_value": 0.6237205417282405
+    },
+    {
+        "example_id": 106,
+        "query_doc_relevance": [
+            4.226371765136719,
+            -4.710731029510498,
+            4.4669036865234375,
+            4.304637908935547,
+            4.871125221252441
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": 0.9603391635527466,
+        "example_p_value": 0.009424883643834812,
+        "rouge_correlation": 0.2629982187906021,
+        "rouge_p_value": 0.6690416092516627,
+        "cross_encoder_correlation": 0.9981680810070364,
+        "cross_encoder_p_value": 9.409658902600172e-05
+    },
+    {
+        "example_id": 107,
+        "query_doc_relevance": [
+            -6.231111526489258,
+            4.29226016998291,
+            -2.296823501586914,
+            -0.4956079125404358,
+            3.53167724609375
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.8959229390290877,
+        "example_p_value": 0.03967048896679394,
+        "rouge_correlation": -0.7471178921509717,
+        "rouge_p_value": 0.14672681278261812,
+        "cross_encoder_correlation": 0.8485912554682623,
+        "cross_encoder_p_value": 0.06909434849368498
+    },
+    {
+        "example_id": 108,
+        "query_doc_relevance": [
+            1.6684675216674805,
+            2.6139206886291504,
+            3.8150711059570312,
+            2.9390029907226562,
+            -3.8166568279266357
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.8523531163216247,
+        "example_p_value": 0.06657486350958104,
+        "rouge_correlation": -0.6604309068723125,
+        "rouge_p_value": 0.22504189552036563,
+        "cross_encoder_correlation": -0.43393270709975285,
+        "cross_encoder_p_value": 0.46536485124041316
+    },
+    {
+        "example_id": 109,
+        "query_doc_relevance": [
+            7.340807914733887,
+            -7.467687129974365,
+            -6.385735511779785,
+            -4.291318893432617,
+            0.016638636589050293
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.30192035814576645,
+        "example_p_value": 0.6215059510526978,
+        "rouge_correlation": -0.022408253270312914,
+        "rouge_p_value": 0.9714713137048364,
+        "cross_encoder_correlation": 0.20146155178899033,
+        "cross_encoder_p_value": 0.7452370487910682
+    },
+    {
+        "example_id": 110,
+        "query_doc_relevance": [
+            -3.78583025932312,
+            -3.249277114868164,
+            -4.128257751464844,
+            -9.794538497924805,
+            -4.234227657318115
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": -0.32284261651745194,
+        "example_p_value": 0.5962005758850839,
+        "rouge_correlation": -0.4409495316152089,
+        "rouge_p_value": 0.4573309147179215,
+        "cross_encoder_correlation": -0.6714675745821026,
+        "cross_encoder_p_value": 0.2145590766368272
+    },
+    {
+        "example_id": 111,
+        "query_doc_relevance": [
+            3.8091976642608643,
+            2.2157740592956543,
+            -4.411764144897461,
+            -3.564124822616577,
+            5.155403137207031
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": -0.006276972771832256,
+        "example_p_value": 0.9920079625278942,
+        "rouge_correlation": -0.43292201905664907,
+        "rouge_p_value": 0.46652454377589025,
+        "cross_encoder_correlation": 0.1971743943197255,
+        "cross_encoder_p_value": 0.7505860956767089
+    },
+    {
+        "example_id": 112,
+        "query_doc_relevance": [
+            -3.8695502281188965,
+            0.11142224818468094,
+            -3.4271063804626465,
+            -4.401060581207275,
+            7.263124465942383
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.4385057837056172,
+        "example_p_value": 0.460125427637115,
+        "rouge_correlation": -0.43488701163002214,
+        "rouge_p_value": 0.46427042971810784,
+        "cross_encoder_correlation": -0.4054101156901457,
+        "cross_encoder_p_value": 0.49832645314853585
+    },
+    {
+        "example_id": 113,
+        "query_doc_relevance": [
+            3.2984602451324463,
+            -11.276294708251953,
+            -2.87410044670105,
+            -2.0238444805145264,
+            -11.157917022705078
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.6788557528588749,
+        "example_p_value": 0.20761992863080672,
+        "rouge_correlation": 0.6044923169963499,
+        "rouge_p_value": 0.2801908167176678,
+        "cross_encoder_correlation": 0.7178277635037115,
+        "cross_encoder_p_value": 0.1721117594298445
+    },
+    {
+        "example_id": 114,
+        "query_doc_relevance": [
+            4.926677703857422,
+            5.797849655151367,
+            4.926677703857422,
+            4.926677703857422,
+            6.199395179748535
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.527702763742152,
+        "example_p_value": 0.3607446715685887,
+        "rouge_correlation": 0.5539357602509861,
+        "rouge_p_value": 0.3326514968661284,
+        "cross_encoder_correlation": 0.6479925363306107,
+        "cross_encoder_p_value": 0.23701938319546823
+    },
+    {
+        "example_id": 115,
+        "query_doc_relevance": [
+            -1.2448461055755615,
+            -3.924825668334961,
+            -1.041994333267212,
+            0.1626720428466797,
+            2.654550313949585
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.2473967812067877,
+        "example_p_value": 0.6882480235429921,
+        "rouge_correlation": -0.2985675415342771,
+        "rouge_p_value": 0.6255779290656478,
+        "cross_encoder_correlation": -0.13249279220741594,
+        "cross_encoder_p_value": 0.8317998004721824
+    },
+    {
+        "example_id": 116,
+        "query_doc_relevance": [
+            -4.742563247680664,
+            -4.468376159667969,
+            -4.659160137176514,
+            -1.2040977478027344,
+            -2.5307815074920654
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": -0.32693535635822124,
+        "example_p_value": 0.5912722295446121,
+        "rouge_correlation": 0.4355157775460994,
+        "rouge_p_value": 0.4635496503760375,
+        "cross_encoder_correlation": 0.33438632567538784,
+        "cross_encoder_p_value": 0.5823190265285434
+    },
+    {
+        "example_id": 117,
+        "query_doc_relevance": [
+            -1.625295639038086,
+            1.2161791324615479,
+            -6.118448257446289,
+            -3.9845948219299316,
+            -7.466824054718018
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.38866385965524997,
+        "example_p_value": 0.5178955139141487,
+        "rouge_correlation": -0.45750356781033713,
+        "rouge_p_value": 0.438500457075785,
+        "cross_encoder_correlation": 0.7722155118306013,
+        "cross_encoder_p_value": 0.12594894060500017
+    },
+    {
+        "example_id": 118,
+        "query_doc_relevance": [
+            -1.2188527584075928,
+            -0.643094003200531,
+            -2.989572525024414,
+            -0.6634297370910645,
+            -1.3798487186431885
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": -0.7466861402830127,
+        "example_p_value": 0.14709234271186836,
+        "rouge_correlation": -0.2950918550859428,
+        "rouge_p_value": 0.6298038579099601,
+        "cross_encoder_correlation": -0.42927121737354346,
+        "cross_encoder_p_value": 0.4707187688503356
+    },
+    {
+        "example_id": 119,
+        "query_doc_relevance": [
+            -10.684247970581055,
+            -3.0713608264923096,
+            3.290457248687744,
+            2.4017910957336426,
+            3.8794827461242676
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.604805857821711,
+        "example_p_value": 0.27987284710269317,
+        "rouge_correlation": -0.852097531253464,
+        "rouge_p_value": 0.0667451156174966,
+        "cross_encoder_correlation": 0.3802695772235438,
+        "cross_encoder_p_value": 0.5277619196310847
+    },
+    {
+        "example_id": 120,
+        "query_doc_relevance": [
+            -5.644209384918213,
+            3.323002338409424,
+            0.35409659147262573,
+            0.038219135254621506,
+            -5.499061584472656
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.6705725491562369,
+        "example_p_value": 0.21540400712799881,
+        "rouge_correlation": 0.31917193657525345,
+        "rouge_p_value": 0.6006268825467168,
+        "cross_encoder_correlation": 0.2515487100836484,
+        "cross_encoder_p_value": 0.6831287740394624
+    },
+    {
+        "example_id": 121,
+        "query_doc_relevance": [
+            4.1525373458862305,
+            5.76225471496582,
+            4.31910514831543,
+            0.07943820208311081,
+            6.081425666809082
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.08379637979334452,
+        "example_p_value": 0.8934321306385752,
+        "rouge_correlation": 0.6186278021808588,
+        "rouge_p_value": 0.26595124923444113,
+        "cross_encoder_correlation": -0.05610485357776241,
+        "cross_encoder_p_value": 0.9286025760868919
+    },
+    {
+        "example_id": 122,
+        "query_doc_relevance": [
+            -4.6615681648254395,
+            3.0183205604553223,
+            -8.731258392333984,
+            -8.545299530029297,
+            -0.7926152944564819
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.29062297880987914,
+        "example_p_value": 0.6352443330264018,
+        "rouge_correlation": -0.9870371067039004,
+        "rouge_p_value": 0.0017682371710798029,
+        "cross_encoder_correlation": 0.21863343317659528,
+        "cross_encoder_p_value": 0.7238611759327579
+    },
+    {
+        "example_id": 123,
+        "query_doc_relevance": [
+            5.4947357177734375,
+            6.158346652984619,
+            5.336509704589844,
+            6.320158958435059,
+            5.494735240936279
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.11477540828608422,
+        "example_p_value": 0.8541849009016114,
+        "rouge_correlation": 0.37456088308465446,
+        "rouge_p_value": 0.5344928915425683,
+        "cross_encoder_correlation": 0.33426707010654677,
+        "cross_encoder_p_value": 0.5824621300905853
+    },
+    {
+        "example_id": 124,
+        "query_doc_relevance": [
+            -8.586393356323242,
+            -8.726387023925781,
+            -3.3473634719848633,
+            -7.590598106384277,
+            -4.1613850593566895
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 125,
+        "query_doc_relevance": [
+            0.28481006622314453,
+            -2.5061020851135254,
+            -1.2567520141601562,
+            2.2612907886505127,
+            0.8438611030578613
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.4643513007047519,
+        "example_p_value": 0.43076308467883506,
+        "rouge_correlation": -0.2202557666724503,
+        "rouge_p_value": 0.7218459065594293,
+        "cross_encoder_correlation": 0.06495325267885949,
+        "cross_encoder_p_value": 0.9173571385745096
+    },
+    {
+        "example_id": 126,
+        "query_doc_relevance": [
+            1.7716485261917114,
+            -2.3182618618011475,
+            2.1680970191955566,
+            4.887266159057617,
+            1.658345341682434
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": 0.13876367439064297,
+        "example_p_value": 0.8238892555976414,
+        "rouge_correlation": -0.9683105378203954,
+        "rouge_p_value": 0.006739550766916167,
+        "cross_encoder_correlation": -0.03001647961562348,
+        "cross_encoder_p_value": 0.961787570960784
+    },
+    {
+        "example_id": 127,
+        "query_doc_relevance": [
+            6.73056173324585,
+            3.840667247772217,
+            6.87139368057251,
+            6.275617599487305,
+            4.356224060058594
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 128,
+        "query_doc_relevance": [
+            2.8062996864318848,
+            1.338141679763794,
+            2.2225310802459717,
+            3.4538164138793945,
+            4.402401924133301
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.4904908115210144,
+        "example_p_value": 0.4015205559301705,
+        "rouge_correlation": 0.43788997885364755,
+        "rouge_p_value": 0.46083020869501384,
+        "cross_encoder_correlation": -0.22309846832119878,
+        "cross_encoder_p_value": 0.7183165189441383
+    },
+    {
+        "example_id": 129,
+        "query_doc_relevance": [
+            2.9631364345550537,
+            2.9631364345550537,
+            2.9631364345550537,
+            2.7653708457946777,
+            3.891256809234619
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": NaN,
+        "example_p_value": NaN,
+        "rouge_correlation": NaN,
+        "rouge_p_value": NaN,
+        "cross_encoder_correlation": NaN,
+        "cross_encoder_p_value": NaN
+    },
+    {
+        "example_id": 130,
+        "query_doc_relevance": [
+            -3.146345615386963,
+            -4.416846752166748,
+            2.915900468826294,
+            -3.861311435699463,
+            -4.744284152984619
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": 0.8588685596612153,
+        "example_p_value": 0.06228094164669678,
+        "rouge_correlation": 0.20962584497366876,
+        "rouge_p_value": 0.735063935487085,
+        "cross_encoder_correlation": 0.3114550342346111,
+        "cross_encoder_p_value": 0.6099510983754772
+    },
+    {
+        "example_id": 131,
+        "query_doc_relevance": [
+            4.09495210647583,
+            6.864182949066162,
+            3.558281421661377,
+            -3.3717052936553955,
+            4.5703511238098145
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.6151537524187319,
+        "example_p_value": 0.26943259556527577,
+        "rouge_correlation": 0.006145763481210487,
+        "rouge_p_value": 0.9921750201625037,
+        "cross_encoder_correlation": 0.3309158584686886,
+        "cross_encoder_p_value": 0.5864861128299348
+    },
+    {
+        "example_id": 132,
+        "query_doc_relevance": [
+            -1.83237886428833,
+            3.0725536346435547,
+            -2.0844991207122803,
+            -0.7413631081581116,
+            -2.002307415008545
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": -0.5307481407901941,
+        "example_p_value": 0.3574546926780337,
+        "rouge_correlation": -0.19742880374016866,
+        "rouge_p_value": 0.7502685389723304,
+        "cross_encoder_correlation": -0.3284211173364173,
+        "cross_encoder_p_value": 0.5894849436847576
+    },
+    {
+        "example_id": 133,
+        "query_doc_relevance": [
+            -1.7061035633087158,
+            -4.185402870178223,
+            -1.9782147407531738,
+            1.7914118766784668,
+            -2.709118604660034
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": -0.4970649089744028,
+        "example_p_value": 0.39424177807024674,
+        "rouge_correlation": -0.4022071606904986,
+        "rouge_p_value": 0.5020573005460945,
+        "cross_encoder_correlation": -0.548294021557723,
+        "cross_encoder_p_value": 0.3386454242985883
+    },
+    {
+        "example_id": 134,
+        "query_doc_relevance": [
+            -5.590512275695801,
+            4.060842514038086,
+            1.6800501346588135,
+            -4.359476089477539,
+            -1.8035773038864136
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.10933841125561156,
+        "example_p_value": 0.8610638918547723,
+        "rouge_correlation": -0.7245813375933998,
+        "rouge_p_value": 0.1661551477861696,
+        "cross_encoder_correlation": -0.08297117453033845,
+        "cross_encoder_p_value": 0.8944791555843322
+    },
+    {
+        "example_id": 135,
+        "query_doc_relevance": [
+            8.871835708618164,
+            -11.380241394042969,
+            -4.071588516235352,
+            -2.558215618133545,
+            1.1023799180984497
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.755942647265303,
+        "example_p_value": 0.1393145482836546,
+        "rouge_correlation": 0.37932704819886787,
+        "rouge_p_value": 0.5288720630944647,
+        "cross_encoder_correlation": 0.6605619586979523,
+        "cross_encoder_p_value": 0.22491661188773163
+    },
+    {
+        "example_id": 136,
+        "query_doc_relevance": [
+            -9.749154090881348,
+            -10.052749633789062,
+            -9.48946475982666,
+            -8.317682266235352,
+            -10.923707962036133
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.5799474562871532,
+        "example_p_value": 0.30537102795035054,
+        "rouge_correlation": 0.3191980698982224,
+        "rouge_p_value": 0.6005953490476724,
+        "cross_encoder_correlation": -0.8207711800626201,
+        "cross_encoder_p_value": 0.08859537085223848
+    },
+    {
+        "example_id": 138,
+        "query_doc_relevance": [
+            1.0337269306182861,
+            1.751474142074585,
+            4.005434989929199,
+            -0.019932996481657028,
+            1.8396832942962646
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.006611702587635972,
+        "example_p_value": 0.9915817801414443,
+        "rouge_correlation": 0.7128084889857363,
+        "rouge_p_value": 0.17657758136139337,
+        "cross_encoder_correlation": 0.6589135398166602,
+        "cross_encoder_p_value": 0.22649387507045737
+    },
+    {
+        "example_id": 139,
+        "query_doc_relevance": [
+            0.17969873547554016,
+            -5.3473286628723145,
+            3.4240293502807617,
+            -4.565989971160889,
+            5.0241217613220215
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.5973146323709815,
+        "example_p_value": 0.2874957079543568,
+        "rouge_correlation": -0.7998782611261269,
+        "rouge_p_value": 0.10418105288897027,
+        "cross_encoder_correlation": 0.4050984698039044,
+        "cross_encoder_p_value": 0.49868920917241705
+    },
+    {
+        "example_id": 140,
+        "query_doc_relevance": [
+            5.940573692321777,
+            6.050088882446289,
+            3.214477300643921,
+            5.5206522941589355,
+            7.21795129776001
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.11250750978992285,
+        "example_p_value": 0.8570537720863906,
+        "rouge_correlation": -0.8837318584776088,
+        "rouge_p_value": 0.04675219858728101,
+        "cross_encoder_correlation": -0.23148985256109428,
+        "cross_encoder_p_value": 0.7079119584241447
+    },
+    {
+        "example_id": 141,
+        "query_doc_relevance": [
+            -11.108633041381836,
+            -6.91956090927124,
+            -5.539421081542969,
+            -6.9144606590271,
+            -1.8417792320251465
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.522385052018787,
+        "example_p_value": 0.36650705082940527,
+        "rouge_correlation": -0.6831602995044325,
+        "rouge_p_value": 0.2036065406812245,
+        "cross_encoder_correlation": 0.7618114796337923,
+        "cross_encoder_p_value": 0.13444828767953143
+    },
+    {
+        "example_id": 142,
+        "query_doc_relevance": [
+            2.866523027420044,
+            4.827517032623291,
+            1.188767910003662,
+            7.076648712158203,
+            5.153752326965332
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.5449979804295082,
+        "example_p_value": 0.3421595438155015,
+        "rouge_correlation": 0.23407138388483179,
+        "rouge_p_value": 0.7047153454001703,
+        "cross_encoder_correlation": 0.7505975933720701,
+        "cross_encoder_p_value": 0.14379059626745622
+    },
+    {
+        "example_id": 143,
+        "query_doc_relevance": [
+            3.0193419456481934,
+            3.7683024406433105,
+            0.5082979202270508,
+            3.0193419456481934,
+            -1.4289963245391846
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.5562443379911715,
+        "example_p_value": 0.33020655660722653,
+        "rouge_correlation": -0.34292489075520816,
+        "rouge_p_value": 0.572089828254109,
+        "cross_encoder_correlation": 0.6781737364811593,
+        "cross_encoder_p_value": 0.20825782187608424
+    },
+    {
+        "example_id": 145,
+        "query_doc_relevance": [
+            0.043934136629104614,
+            -5.347659587860107,
+            -2.9895782470703125,
+            -3.2906947135925293,
+            -0.3622298836708069
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.8760274679355196,
+        "example_p_value": 0.0514134296767954,
+        "rouge_correlation": -0.7283750342368261,
+        "rouge_p_value": 0.16283583573373991,
+        "cross_encoder_correlation": -0.22561973287801318,
+        "cross_encoder_p_value": 0.7151881845663206
+    },
+    {
+        "example_id": 146,
+        "query_doc_relevance": [
+            -0.3117605149745941,
+            -0.3117605149745941,
+            4.60009765625,
+            -0.3117605149745941,
+            1.0196306705474854
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": -0.6245974624789148,
+        "example_p_value": 0.2599973716878839,
+        "rouge_correlation": 0.1700152541249038,
+        "rouge_p_value": 0.7845772758135107,
+        "cross_encoder_correlation": 0.5357978013842617,
+        "cross_encoder_p_value": 0.35201577328667877
+    },
+    {
+        "example_id": 147,
+        "query_doc_relevance": [
+            -3.66314435005188,
+            -10.701107025146484,
+            -7.580295085906982,
+            -0.4028395414352417,
+            -4.037680625915527
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.3367304557828021,
+        "example_p_value": 0.5795074393379446,
+        "rouge_correlation": 0.15082471310114376,
+        "rouge_p_value": 0.8086945911730806,
+        "cross_encoder_correlation": 0.2280094878239073,
+        "cross_encoder_p_value": 0.7122247546418691
+    },
+    {
+        "example_id": 148,
+        "query_doc_relevance": [
+            1.4019405841827393,
+            -2.8496687412261963,
+            -4.499546527862549,
+            -0.15154792368412018,
+            -0.0278888288885355
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.1024371596226814,
+        "example_p_value": 0.8698014211451001,
+        "rouge_correlation": 0.9915749430726977,
+        "rouge_p_value": 0.00092713615844039,
+        "cross_encoder_correlation": 0.12354723542080656,
+        "cross_encoder_p_value": 0.8430958778852432
+    },
+    {
+        "example_id": 149,
+        "query_doc_relevance": [
+            0.4949241280555725,
+            0.3476891815662384,
+            -9.844381332397461,
+            -8.667078018188477,
+            -1.2081422805786133
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.7145424215373302,
+        "example_p_value": 0.17503113211913196,
+        "rouge_correlation": -0.5360914948414978,
+        "rouge_p_value": 0.35170007148342736,
+        "cross_encoder_correlation": 0.9878687464823617,
+        "cross_encoder_p_value": 0.0016010338548760432
+    },
+    {
+        "example_id": 150,
+        "query_doc_relevance": [
+            4.401456356048584,
+            3.723480701446533,
+            -7.945241928100586,
+            0.6200426816940308,
+            3.3496105670928955
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.32632049285116727,
+        "example_p_value": 0.5920121600736997,
+        "rouge_correlation": -0.5874605112887178,
+        "rouge_p_value": 0.2976038640617826,
+        "cross_encoder_correlation": -0.022945971009940114,
+        "cross_encoder_p_value": 0.9707868462851714
+    },
+    {
+        "example_id": 151,
+        "query_doc_relevance": [
+            -1.1150634288787842,
+            1.6177045106887817,
+            -0.7291542887687683,
+            -7.7389326095581055,
+            2.5610902309417725
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": -0.35799468371167065,
+        "example_p_value": 0.5541195040138978,
+        "rouge_correlation": -0.8407904135622843,
+        "rouge_p_value": 0.07441051427574671,
+        "cross_encoder_correlation": -0.30168003239896335,
+        "cross_encoder_p_value": 0.6217976752446694
+    },
+    {
+        "example_id": 152,
+        "query_doc_relevance": [
+            -5.87833309173584,
+            -3.331456422805786,
+            -2.3383171558380127,
+            -0.7050760984420776,
+            4.023841381072998
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.10945882485664027,
+        "example_p_value": 0.8609114967013903,
+        "rouge_correlation": -0.47154687824456526,
+        "rouge_p_value": 0.42266641666163857,
+        "cross_encoder_correlation": -0.7333777423086836,
+        "cross_encoder_p_value": 0.1584885106171163
+    },
+    {
+        "example_id": 153,
+        "query_doc_relevance": [
+            1.3865647315979004,
+            -8.740355491638184,
+            -5.00618839263916,
+            5.0768351554870605,
+            -7.552569389343262
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.05662973618322159,
+        "example_p_value": 0.9279353373371109,
+        "rouge_correlation": -0.2500061530358542,
+        "rouge_p_value": 0.6850300569632254,
+        "cross_encoder_correlation": 0.40822902560470065,
+        "cross_encoder_p_value": 0.4950477377760279
+    },
+    {
+        "example_id": 154,
+        "query_doc_relevance": [
+            -1.2085778713226318,
+            3.2371532917022705,
+            2.1615421772003174,
+            1.8763043880462646,
+            2.9714674949645996
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.6901336598969793,
+        "example_p_value": 0.1971518101235918,
+        "rouge_correlation": -0.3128144063559253,
+        "rouge_p_value": 0.60830676699609,
+        "cross_encoder_correlation": -0.11137547255312519,
+        "cross_encoder_p_value": 0.858486067381321
+    },
+    {
+        "example_id": 155,
+        "query_doc_relevance": [
+            3.0785415172576904,
+            -1.282822608947754,
+            -0.9954745173454285,
+            -0.49768099188804626,
+            0.7891436815261841
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.24360689132831925,
+        "example_p_value": 0.6929257809483076,
+        "rouge_correlation": -0.8310201587562935,
+        "rouge_p_value": 0.08123813526251789,
+        "cross_encoder_correlation": -0.6942046308997298,
+        "cross_encoder_p_value": 0.19341083360417116
+    },
+    {
+        "example_id": 156,
+        "query_doc_relevance": [
+            -8.582091331481934,
+            2.6710453033447266,
+            4.943862438201904,
+            8.27420711517334,
+            4.137007236480713
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.19721606378312206,
+        "example_p_value": 0.7505340822474901,
+        "rouge_correlation": -0.6794526950892836,
+        "rouge_p_value": 0.20706205497095997,
+        "cross_encoder_correlation": 0.3204088158282242,
+        "cross_encoder_p_value": 0.5991347367707923
+    },
+    {
+        "example_id": 159,
+        "query_doc_relevance": [
+            3.8025622367858887,
+            5.090660095214844,
+            0.5126389861106873,
+            -0.9329742193222046,
+            3.831577777862549
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.7649563143727914,
+        "example_p_value": 0.13186184711566923,
+        "rouge_correlation": 0.3890833172435985,
+        "rouge_p_value": 0.5174034799797128,
+        "cross_encoder_correlation": 0.9580794042920167,
+        "cross_encoder_p_value": 0.010238236325299807
+    },
+    {
+        "example_id": 160,
+        "query_doc_relevance": [
+            5.26857852935791,
+            3.591691493988037,
+            4.571542263031006,
+            -2.1058788299560547,
+            3.613187313079834
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": -0.6326906346839978,
+        "example_p_value": 0.25198365578280907,
+        "rouge_correlation": 0.04972928377699222,
+        "rouge_p_value": 0.936708816347329,
+        "cross_encoder_correlation": -0.34042566532285856,
+        "cross_encoder_p_value": 0.5750804342267218
+    },
+    {
+        "example_id": 162,
+        "query_doc_relevance": [
+            4.828393936157227,
+            4.404465675354004,
+            5.49449348449707,
+            6.701549530029297,
+            3.3682477474212646
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": -0.06747903041667669,
+        "example_p_value": 0.9141482773083456,
+        "rouge_correlation": -0.7299575754338898,
+        "rouge_p_value": 0.16145692971855508,
+        "cross_encoder_correlation": -0.6325042769836283,
+        "cross_encoder_p_value": 0.2521674230245914
+    },
+    {
+        "example_id": 163,
+        "query_doc_relevance": [
+            1.2027208805084229,
+            2.598134756088257,
+            3.538912773132324,
+            -0.30630064010620117,
+            4.912496566772461
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.9866594134984634,
+        "example_p_value": 0.0018459726835219814,
+        "rouge_correlation": -0.942298551473996,
+        "rouge_p_value": 0.01649373067573044,
+        "cross_encoder_correlation": 0.5604099420937929,
+        "cross_encoder_p_value": 0.32580641025056156
+    },
+    {
+        "example_id": 165,
+        "query_doc_relevance": [
+            -2.5457534790039062,
+            0.2670747935771942,
+            1.8517873287200928,
+            -4.295019149780273,
+            0.5855101346969604
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.8653743747673182,
+        "example_p_value": 0.058083810448610114,
+        "rouge_correlation": -0.49724357033434463,
+        "rouge_p_value": 0.3940444033980629,
+        "cross_encoder_correlation": 0.7700482763870348,
+        "cross_encoder_p_value": 0.1277057869749471
+    },
+    {
+        "example_id": 166,
+        "query_doc_relevance": [
+            -1.4736547470092773,
+            -5.795466899871826,
+            -0.6614153981208801,
+            -1.8715075254440308,
+            2.691336154937744
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.6077205420168366,
+        "example_p_value": 0.27692155226050447,
+        "rouge_correlation": 0.3918692299322121,
+        "rouge_p_value": 0.5141379436204012,
+        "cross_encoder_correlation": 0.7578155947422639,
+        "cross_encoder_p_value": 0.1377560101288041
+    },
+    {
+        "example_id": 167,
+        "query_doc_relevance": [
+            2.0195798873901367,
+            -1.501708984375,
+            -0.36308157444000244,
+            -0.11507654190063477,
+            6.776182174682617
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": -0.8187319619771957,
+        "example_p_value": 0.0900823842755906,
+        "rouge_correlation": -0.9635851212906932,
+        "rouge_p_value": 0.008295940502579171,
+        "cross_encoder_correlation": -0.8439084077668566,
+        "cross_encoder_p_value": 0.07227099040640325
+    },
+    {
+        "example_id": 168,
+        "query_doc_relevance": [
+            3.022101402282715,
+            2.360874652862549,
+            -4.17563009262085,
+            -3.2296504974365234,
+            1.9016356468200684
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": -0.728806139251665,
+        "example_p_value": 0.16245986702302734,
+        "rouge_correlation": -0.7243004794226723,
+        "rouge_p_value": 0.16640165447368244,
+        "cross_encoder_correlation": -0.2372803405634089,
+        "cross_encoder_p_value": 0.7007446659066733
+    },
+    {
+        "example_id": 169,
+        "query_doc_relevance": [
+            6.34440803527832,
+            5.620276927947998,
+            2.84323787689209,
+            8.65866470336914,
+            -0.9714238047599792
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.36178672278331475,
+        "example_p_value": 0.5496148478374513,
+        "rouge_correlation": -0.4926795716076918,
+        "rouge_p_value": 0.39909371530877935,
+        "cross_encoder_correlation": 0.16189285222969674,
+        "cross_encoder_p_value": 0.7947756052547233
+    },
+    {
+        "example_id": 170,
+        "query_doc_relevance": [
+            -3.5466079711914062,
+            3.162436008453369,
+            3.5408685207366943,
+            -3.0805282592773438,
+            3.2973392009735107
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.5890798481529831,
+        "example_p_value": 0.2959365571032002,
+        "rouge_correlation": -0.5266216659380425,
+        "rouge_p_value": 0.3619143695368998,
+        "cross_encoder_correlation": 0.1586305999024239,
+        "cross_encoder_p_value": 0.7988755445129384
+    },
+    {
+        "example_id": 171,
+        "query_doc_relevance": [
+            -9.875017166137695,
+            -7.725357532501221,
+            -5.772007942199707,
+            -11.379618644714355,
+            0.280296266078949
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.28907174671158065,
+        "example_p_value": 0.6371346379324607,
+        "rouge_correlation": -0.866833526266548,
+        "rouge_p_value": 0.05715513987350438,
+        "cross_encoder_correlation": 0.7506852079619697,
+        "cross_encoder_p_value": 0.14371689120429362
+    },
+    {
+        "example_id": 172,
+        "query_doc_relevance": [
+            1.5094029903411865,
+            -3.916111707687378,
+            3.8325328826904297,
+            5.654989242553711,
+            2.1777420043945312
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": -0.7973269180733671,
+        "example_p_value": 0.10613616932522209,
+        "rouge_correlation": -0.7228053828927581,
+        "rouge_p_value": 0.16771566087633658,
+        "cross_encoder_correlation": -0.7743915687240894,
+        "cross_encoder_p_value": 0.12419225620830102
+    },
+    {
+        "example_id": 173,
+        "query_doc_relevance": [
+            3.506012439727783,
+            4.493206977844238,
+            2.3454833030700684,
+            5.541754245758057,
+            2.4603233337402344
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.4725218505306743,
+        "example_p_value": 0.42157204670153026,
+        "rouge_correlation": -0.17086364793177428,
+        "rouge_p_value": 0.7835128727509764,
+        "cross_encoder_correlation": 0.5725283882349826,
+        "cross_encoder_p_value": 0.3130912389734823
+    },
+    {
+        "example_id": 174,
+        "query_doc_relevance": [
+            6.5280656814575195,
+            -10.8043851852417,
+            -10.8043851852417,
+            -2.799011707305908,
+            5.425591468811035
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.9328982472194102,
+        "example_p_value": 0.02065448689927143,
+        "rouge_correlation": 0.612393859407797,
+        "rouge_p_value": 0.2722068366798434,
+        "cross_encoder_correlation": 0.9200674049047448,
+        "cross_encoder_p_value": 0.02680050045484483
+    },
+    {
+        "example_id": 175,
+        "query_doc_relevance": [
+            2.7539494037628174,
+            0.9295369982719421,
+            1.7293392419815063,
+            3.1823506355285645,
+            -11.279193878173828
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.31914343474606555,
+        "example_p_value": 0.6006612743127271,
+        "rouge_correlation": -0.4226780735033495,
+        "rouge_p_value": 0.47831368418441866,
+        "cross_encoder_correlation": 0.5271727441461085,
+        "cross_encoder_p_value": 0.36131801297459804
+    },
+    {
+        "example_id": 176,
+        "query_doc_relevance": [
+            -0.484075665473938,
+            -2.400538444519043,
+            2.927502393722534,
+            2.1648149490356445,
+            -0.5816973447799683
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            1,
+            0
+        ],
+        "example_correlation": 0.7150199548499333,
+        "example_p_value": 0.17460591845400128,
+        "rouge_correlation": -0.4372855392768452,
+        "rouge_p_value": 0.46152221104087887,
+        "cross_encoder_correlation": 0.9287133904177842,
+        "cross_encoder_p_value": 0.022601985027571513
+    },
+    {
+        "example_id": 177,
+        "query_doc_relevance": [
+            -0.8360270857810974,
+            -0.33205318450927734,
+            0.5808042287826538,
+            4.5380120277404785,
+            3.915696144104004
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.17462005997964825,
+        "example_p_value": 0.7788019627131438,
+        "rouge_correlation": -0.5337938036835526,
+        "rouge_p_value": 0.3541718008499989,
+        "cross_encoder_correlation": 0.5269861141996639,
+        "cross_encoder_p_value": 0.36151995019074323
+    },
+    {
+        "example_id": 178,
+        "query_doc_relevance": [
+            -5.595773220062256,
+            -0.16380542516708374,
+            -7.834206581115723,
+            1.0386207103729248,
+            -11.447549819946289
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.6408833690352582,
+        "example_p_value": 0.24394076206284293,
+        "rouge_correlation": 0.4478118895215336,
+        "rouge_p_value": 0.4495036205172675,
+        "cross_encoder_correlation": 0.49514880882688284,
+        "cross_encoder_p_value": 0.3963600354907307
+    },
+    {
+        "example_id": 179,
+        "query_doc_relevance": [
+            0.856513500213623,
+            2.9208106994628906,
+            -1.9935799837112427,
+            6.132004261016846,
+            1.8087875843048096
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": 0.11777681776472743,
+        "example_p_value": 0.8503893107279197,
+        "rouge_correlation": 0.373516481270505,
+        "rouge_p_value": 0.5357261410117167,
+        "cross_encoder_correlation": 0.20510487854927362,
+        "cross_encoder_p_value": 0.7406950826359491
+    },
+    {
+        "example_id": 180,
+        "query_doc_relevance": [
+            -5.258767127990723,
+            -4.345782279968262,
+            -1.7439665794372559,
+            1.7602498531341553,
+            -2.50030517578125
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.1436691036454231,
+        "example_p_value": 0.8177060661099881,
+        "rouge_correlation": -0.9787575210794198,
+        "rouge_p_value": 0.0037046993939919026,
+        "cross_encoder_correlation": -0.22392157526427148,
+        "cross_encoder_p_value": 0.7172950196683743
+    },
+    {
+        "example_id": 181,
+        "query_doc_relevance": [
+            -2.409374713897705,
+            -1.9564365148544312,
+            1.322335124015808,
+            -0.2191382348537445,
+            0.41172167658805847
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": -0.22211801962074154,
+        "example_p_value": 0.7195335414231131,
+        "rouge_correlation": 0.9684886158818693,
+        "rouge_p_value": 0.006683001956905684,
+        "cross_encoder_correlation": 0.669999027941343,
+        "cross_encoder_p_value": 0.21594591294471338
+    },
+    {
+        "example_id": 182,
+        "query_doc_relevance": [
+            3.0485427379608154,
+            -10.962911605834961,
+            -8.906288146972656,
+            3.239558219909668,
+            2.478917360305786
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.9878119115980438,
+        "example_p_value": 0.0016122844801322149,
+        "rouge_correlation": 0.7139510289929396,
+        "rouge_p_value": 0.175558141334834,
+        "cross_encoder_correlation": 0.9939353949752996,
+        "cross_encoder_p_value": 0.0005664246848254807
+    },
+    {
+        "example_id": 183,
+        "query_doc_relevance": [
+            2.7626986503601074,
+            4.635783672332764,
+            4.338726997375488,
+            4.037914276123047,
+            4.635784149169922
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": -0.43691993212983793,
+        "example_p_value": 0.46194089205637173,
+        "rouge_correlation": -0.4832126471757172,
+        "rouge_p_value": 0.4096149733360799,
+        "cross_encoder_correlation": -0.29877723075483553,
+        "cross_encoder_p_value": 0.6253231307835132
+    },
+    {
+        "example_id": 184,
+        "query_doc_relevance": [
+            2.6294240951538086,
+            5.174494743347168,
+            4.810362339019775,
+            0.571082353591919,
+            2.6294240951538086
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "example_correlation": 0.6021985343335076,
+        "example_p_value": 0.2825198834450978,
+        "rouge_correlation": 0.2901937309018394,
+        "rouge_p_value": 0.6357673142920727,
+        "cross_encoder_correlation": 0.14134909612580362,
+        "cross_encoder_p_value": 0.8206298414819522
+    },
+    {
+        "example_id": 185,
+        "query_doc_relevance": [
+            4.798691272735596,
+            -3.4756019115448,
+            -3.5512290000915527,
+            -6.332260608673096,
+            2.5463571548461914
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.8096448333649952,
+        "example_p_value": 0.09679978487960963,
+        "rouge_correlation": 0.08682530380875242,
+        "rouge_p_value": 0.8895896457764301,
+        "cross_encoder_correlation": 0.45210640099963406,
+        "cross_encoder_p_value": 0.44462048565616896
+    },
+    {
+        "example_id": 186,
+        "query_doc_relevance": [
+            -0.6818404793739319,
+            3.2774405479431152,
+            2.919923782348633,
+            -1.1516058444976807,
+            7.0419440269470215
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.4564167042457495,
+        "example_p_value": 0.43973136283857667,
+        "rouge_correlation": 0.0936014033333529,
+        "rouge_p_value": 0.8809972439680279,
+        "cross_encoder_correlation": 0.381796380889585,
+        "cross_encoder_p_value": 0.5259645846173707
+    },
+    {
+        "example_id": 187,
+        "query_doc_relevance": [
+            4.483907699584961,
+            4.07167911529541,
+            3.8494834899902344,
+            4.743699550628662,
+            1.6917420625686646
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.02812963035374938,
+        "example_p_value": 0.9641889661744782,
+        "rouge_correlation": 0.5912896556835167,
+        "rouge_p_value": 0.293665216791706,
+        "cross_encoder_correlation": -0.14499312277324392,
+        "cross_encoder_p_value": 0.8160379239130622
+    },
+    {
+        "example_id": 188,
+        "query_doc_relevance": [
+            4.028020858764648,
+            4.274948596954346,
+            5.426709175109863,
+            6.750977516174316,
+            0.0722217857837677
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": -0.38187359665046944,
+        "example_p_value": 0.5258737196706426,
+        "rouge_correlation": -0.5708235339363311,
+        "rouge_p_value": 0.31487224341040143,
+        "cross_encoder_correlation": -0.7216966554863682,
+        "cross_encoder_p_value": 0.16869201927521119
+    },
+    {
+        "example_id": 190,
+        "query_doc_relevance": [
+            -4.357019424438477,
+            2.2099485397338867,
+            1.578845739364624,
+            1.8949323892593384,
+            2.266106367111206
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.2779094084425022,
+        "example_p_value": 0.6507638242141504,
+        "rouge_correlation": -0.6281046312876686,
+        "rouge_p_value": 0.2565163621147982,
+        "cross_encoder_correlation": 0.4865838084165331,
+        "cross_encoder_p_value": 0.40586106072138467
+    },
+    {
+        "example_id": 191,
+        "query_doc_relevance": [
+            -10.204018592834473,
+            -11.058873176574707,
+            -10.127943992614746,
+            -6.720768451690674,
+            -9.397461891174316
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": 0.8622810251422841,
+        "example_p_value": 0.060068002505574224,
+        "rouge_correlation": -0.8001020797774089,
+        "rouge_p_value": 0.10401006430229327,
+        "cross_encoder_correlation": 0.7922130351465224,
+        "cross_encoder_p_value": 0.11008785376822505
+    },
+    {
+        "example_id": 192,
+        "query_doc_relevance": [
+            0.08208581060171127,
+            2.094479560852051,
+            2.603754997253418,
+            3.246365547180176,
+            -5.292769908905029
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": -0.08590191181147627,
+        "example_p_value": 0.8907609521561786,
+        "rouge_correlation": -0.6018706979220559,
+        "rouge_p_value": 0.28285317621897826,
+        "cross_encoder_correlation": -0.6252312003352121,
+        "cross_encoder_p_value": 0.25936743018900565
+    },
+    {
+        "example_id": 193,
+        "query_doc_relevance": [
+            -3.672910690307617,
+            -9.249341011047363,
+            -2.701047897338867,
+            -3.0838136672973633,
+            2.377865791320801
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "example_correlation": 0.11777798940029185,
+        "example_p_value": 0.8503878293378935,
+        "rouge_correlation": -0.16625015338287713,
+        "rouge_p_value": 0.7893029041810325,
+        "cross_encoder_correlation": 0.5789775775657637,
+        "cross_encoder_p_value": 0.30637746016326556
+    },
+    {
+        "example_id": 194,
+        "query_doc_relevance": [
+            4.988539695739746,
+            5.097039699554443,
+            1.8368844985961914,
+            2.661489486694336,
+            4.698883056640625
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "example_correlation": 0.6244770851165397,
+        "example_p_value": 0.2601170741810081,
+        "rouge_correlation": -0.46253409904007675,
+        "rouge_p_value": 0.4328133452651777,
+        "cross_encoder_correlation": 0.4613504702006831,
+        "cross_encoder_p_value": 0.4341499566667221
+    },
+    {
+        "example_id": 195,
+        "query_doc_relevance": [
+            3.476057767868042,
+            2.705587148666382,
+            3.404942750930786,
+            5.350554943084717,
+            -0.4471176862716675
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": -0.15354164401984496,
+        "example_p_value": 0.8052755813033108,
+        "rouge_correlation": -0.501191462082615,
+        "rouge_p_value": 0.3896889663318177,
+        "cross_encoder_correlation": 0.613532859215755,
+        "cross_encoder_p_value": 0.27106100189841953
+    },
+    {
+        "example_id": 196,
+        "query_doc_relevance": [
+            -6.185260772705078,
+            6.637852191925049,
+            -7.496912002563477,
+            3.5178027153015137,
+            -3.9436488151550293
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "example_correlation": -0.19998620782427382,
+        "example_p_value": 0.7470772840738539,
+        "rouge_correlation": -0.6718327848578426,
+        "rouge_p_value": 0.21421457269909935,
+        "cross_encoder_correlation": -0.15596110625569343,
+        "cross_encoder_p_value": 0.8022321371582659
+    },
+    {
+        "example_id": 197,
+        "query_doc_relevance": [
+            1.4526304006576538,
+            0.7611615657806396,
+            6.7138991355896,
+            4.328131198883057,
+            2.056950330734253
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "example_correlation": 0.05175329247018598,
+        "example_p_value": 0.9341350885546915,
+        "rouge_correlation": -0.43142499836073844,
+        "rouge_p_value": 0.46824341564844346,
+        "cross_encoder_correlation": -0.06438908861681941,
+        "cross_encoder_p_value": 0.9180739508563759
+    },
+    {
+        "example_id": 198,
+        "query_doc_relevance": [
+            -2.5256731510162354,
+            -1.612162709236145,
+            -3.875885486602783,
+            -4.195259094238281,
+            -9.764890670776367
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "example_correlation": 0.5495179759403519,
+        "example_p_value": 0.3373427934715863,
+        "rouge_correlation": -0.5598515235185549,
+        "rouge_p_value": 0.3263954061466212,
+        "cross_encoder_correlation": 0.4742614548778381,
+        "cross_encoder_p_value": 0.4196210187835889
+    },
+    {
+        "example_id": 199,
+        "query_doc_relevance": [
+            -1.3717057704925537,
+            4.1215925216674805,
+            5.178150653839111,
+            1.996321201324463,
+            -2.0467307567596436
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "example_correlation": 0.6310138018364237,
+        "example_p_value": 0.25363847767446107,
+        "rouge_correlation": -0.4483633723507982,
+        "rouge_p_value": 0.44887588805142214,
+        "cross_encoder_correlation": 0.5118366072473085,
+        "cross_encoder_p_value": 0.3780025328733361
+    }
+]

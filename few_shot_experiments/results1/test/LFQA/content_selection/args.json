@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "setting": "LFQA",
+  "subtask": "content_selection",
+  "model_name": "gpt-4.1-mini",
+  "n_demos": 4,
+  "num_retries": 5,
+  "temperature": 0.3,
+  "always_with_question": true,
+  "config_file": "configs/test/lfqa/content_selection.json",
+  "indir_alignments": null,
+  "indir_prompt": null,
+  "outdir": null,
+  "debugging": false,
+  "merge_cross_sents_highlights": false,
+  "CoT": false,
+  "cut_surplus": false,
+  "prct_surplus": null
+}

@@ -1,0 +1,7 @@
+{
+    "diversity": {
+        "count_valid": 10,
+        "mean_score": 1.0,
+        "num_items": 10
+    }
+}

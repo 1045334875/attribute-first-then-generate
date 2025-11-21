@@ -1,0 +1,3479 @@
+[
+    {
+        "example_id": 0,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 1,
+        "cluster_labels": [
+            0,
+            0,
+            3,
+            1,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 2,
+        "cluster_labels": [
+            0,
+            0,
+            2,
+            3,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 3,
+        "cluster_labels": [
+            3,
+            2,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 4,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 5,
+        "cluster_labels": [
+            2,
+            3,
+            1,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 8,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 9,
+        "cluster_labels": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 0.75
+    },
+    {
+        "example_id": 10,
+        "cluster_labels": [
+            0,
+            1,
+            0,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 3.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 11,
+        "cluster_labels": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 3.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 12,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 13,
+        "cluster_labels": [
+            2,
+            0,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 14,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 15,
+        "cluster_labels": [
+            0,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 16,
+        "cluster_labels": [
+            0,
+            2,
+            3,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 18,
+        "cluster_labels": [
+            3,
+            0,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 19,
+        "cluster_labels": [
+            0,
+            0,
+            3,
+            2,
+            1
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 20,
+        "cluster_labels": [
+            0,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 21,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 22,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 23,
+        "cluster_labels": [
+            2,
+            1,
+            0,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.888888888888889
+    },
+    {
+        "example_id": 24,
+        "cluster_labels": [
+            2,
+            0,
+            3,
+            0,
+            1
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 25,
+        "cluster_labels": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 4.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 26,
+        "cluster_labels": [
+            0,
+            3,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 27,
+        "cluster_labels": [
+            1,
+            0,
+            2,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 28,
+        "cluster_labels": [
+            0,
+            0,
+            3,
+            1,
+            2
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 29,
+        "cluster_labels": [
+            1,
+            2,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.3333333333333333,
+        "ccp_score": 0.8333333333333334
+    },
+    {
+        "example_id": 30,
+        "cluster_labels": [
+            2,
+            0,
+            3,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 31,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 32,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 33,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 34,
+        "cluster_labels": [
+            0,
+            0,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.888888888888889
+    },
+    {
+        "example_id": 35,
+        "cluster_labels": [
+            0,
+            1,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.6666666666666666
+    },
+    {
+        "example_id": 36,
+        "cluster_labels": [
+            0,
+            3,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 37,
+        "cluster_labels": [
+            2,
+            3,
+            1,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 38,
+        "cluster_labels": [
+            3,
+            0,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 39,
+        "cluster_labels": [
+            2,
+            3,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 40,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 41,
+        "cluster_labels": [
+            1,
+            0,
+            2,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.888888888888889
+    },
+    {
+        "example_id": 42,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 43,
+        "cluster_labels": [
+            2,
+            2,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.6666666666666666
+    },
+    {
+        "example_id": 44,
+        "cluster_labels": [
+            2,
+            4,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 45,
+        "cluster_labels": [
+            3,
+            0,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 46,
+        "cluster_labels": [
+            2,
+            3,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 47,
+        "cluster_labels": [
+            0,
+            2,
+            1,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 48,
+        "cluster_labels": [
+            0,
+            0,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.888888888888889
+    },
+    {
+        "example_id": 50,
+        "cluster_labels": [
+            0,
+            3,
+            2,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 51,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 52,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 54,
+        "cluster_labels": [
+            0,
+            1,
+            2,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 56,
+        "cluster_labels": [
+            0,
+            3,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 58,
+        "cluster_labels": [
+            3,
+            1,
+            2,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 59,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 60,
+        "cluster_labels": [
+            0,
+            0,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 61,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 62,
+        "cluster_labels": [
+            2,
+            3,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 63,
+        "cluster_labels": [
+            0,
+            1,
+            0,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 64,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 65,
+        "cluster_labels": [
+            2,
+            4,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 66,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 67,
+        "cluster_labels": [
+            0,
+            3,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.3333333333333333,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 69,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 70,
+        "cluster_labels": [
+            0,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 71,
+        "cluster_labels": [
+            0,
+            0,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 72,
+        "cluster_labels": [
+            0,
+            3,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 73,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 74,
+        "cluster_labels": [
+            2,
+            3,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 75,
+        "cluster_labels": [
+            1,
+            0,
+            0,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 76,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 77,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 78,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 79,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 80,
+        "cluster_labels": [
+            0,
+            2,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 81,
+        "cluster_labels": [
+            2,
+            0,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 82,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 83,
+        "cluster_labels": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 84,
+        "cluster_labels": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 85,
+        "cluster_labels": [
+            0,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 86,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 87,
+        "cluster_labels": [
+            0,
+            1,
+            0,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 88,
+        "cluster_labels": [
+            0,
+            0,
+            2,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 90,
+        "cluster_labels": [
+            3,
+            0,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 91,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 92,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 93,
+        "cluster_labels": [
+            0,
+            0,
+            3,
+            1,
+            2
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 95,
+        "cluster_labels": [
+            3,
+            0,
+            2,
+            0,
+            1
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 96,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 97,
+        "cluster_labels": [
+            0,
+            2,
+            0,
+            3,
+            1
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 98,
+        "cluster_labels": [
+            0,
+            0,
+            2,
+            3,
+            1
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 99,
+        "cluster_labels": [
+            3,
+            0,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 100,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 101,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 102,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 103,
+        "cluster_labels": [
+            0,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 104,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 105,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 106,
+        "cluster_labels": [
+            2,
+            3,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 107,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 108,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 109,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 110,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 111,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 112,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 113,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 114,
+        "cluster_labels": [
+            0,
+            2,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.888888888888889
+    },
+    {
+        "example_id": 115,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 116,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 117,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 118,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 119,
+        "cluster_labels": [
+            3,
+            1,
+            2,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 120,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 121,
+        "cluster_labels": [
+            3,
+            0,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.3333333333333333,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 122,
+        "cluster_labels": [
+            2,
+            3,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 123,
+        "cluster_labels": [
+            0,
+            0,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.3333333333333333,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 124,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 125,
+        "cluster_labels": [
+            3,
+            2,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 126,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 127,
+        "cluster_labels": [
+            2,
+            1,
+            0,
+            0,
+            2
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 128,
+        "cluster_labels": [
+            2,
+            4,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 129,
+        "cluster_labels": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": NaN,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 130,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 131,
+        "cluster_labels": [
+            2,
+            2,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8333333333333334
+    },
+    {
+        "example_id": 132,
+        "cluster_labels": [
+            2,
+            4,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 133,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 134,
+        "cluster_labels": [
+            0,
+            3,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 135,
+        "cluster_labels": [
+            3,
+            1,
+            0,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 136,
+        "cluster_labels": [
+            0,
+            0,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 138,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 139,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 140,
+        "cluster_labels": [
+            0,
+            0,
+            2,
+            3,
+            1
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 141,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 142,
+        "cluster_labels": [
+            3,
+            1,
+            2,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.3333333333333333,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 143,
+        "cluster_labels": [
+            0,
+            2,
+            3,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 145,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 146,
+        "cluster_labels": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.75
+    },
+    {
+        "example_id": 147,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 148,
+        "cluster_labels": [
+            3,
+            2,
+            1,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 149,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 150,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 151,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 152,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 153,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 154,
+        "cluster_labels": [
+            2,
+            3,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 155,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 156,
+        "cluster_labels": [
+            3,
+            1,
+            0,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 2.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 159,
+        "cluster_labels": [
+            3,
+            0,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 160,
+        "cluster_labels": [
+            0,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 162,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 163,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 165,
+        "cluster_labels": [
+            2,
+            3,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 166,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 167,
+        "cluster_labels": [
+            0,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 168,
+        "cluster_labels": [
+            2,
+            3,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 169,
+        "cluster_labels": [
+            3,
+            2,
+            0,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 170,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 171,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 172,
+        "cluster_labels": [
+            2,
+            1,
+            0,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 173,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 174,
+        "cluster_labels": [
+            3,
+            0,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 175,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 176,
+        "cluster_labels": [
+            3,
+            2,
+            1,
+            0,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 0.875
+    },
+    {
+        "example_id": 177,
+        "cluster_labels": [
+            3,
+            0,
+            1,
+            0,
+            2
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 178,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 179,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 180,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 181,
+        "cluster_labels": [
+            3,
+            4,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 182,
+        "cluster_labels": [
+            3,
+            2,
+            1,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 183,
+        "cluster_labels": [
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.75
+    },
+    {
+        "example_id": 184,
+        "cluster_labels": [
+            0,
+            0,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.8888888888888888
+    },
+    {
+        "example_id": 185,
+        "cluster_labels": [
+            4,
+            3,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 186,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 187,
+        "cluster_labels": [
+            3,
+            0,
+            0,
+            2,
+            1
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 188,
+        "cluster_labels": [
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 0.75
+    },
+    {
+        "example_id": 190,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 191,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 192,
+        "cluster_labels": [
+            0,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.5,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 193,
+        "cluster_labels": [
+            3,
+            2,
+            4,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 194,
+        "cluster_labels": [
+            3,
+            2,
+            0,
+            0,
+            1
+        ],
+        "citation_flags": [
+            0,
+            1,
+            0,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 195,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            1,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 196,
+        "cluster_labels": [
+            4,
+            3,
+            2,
+            1,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 197,
+        "cluster_labels": [
+            3,
+            4,
+            1,
+            2,
+            0
+        ],
+        "citation_flags": [
+            1,
+            0,
+            0,
+            1,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 198,
+        "cluster_labels": [
+            4,
+            2,
+            3,
+            1,
+            0
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            0,
+            0
+        ],
+        "icr_score": 1.0,
+        "ccp_score": 1.0
+    },
+    {
+        "example_id": 199,
+        "cluster_labels": [
+            3,
+            0,
+            0,
+            1,
+            2
+        ],
+        "citation_flags": [
+            0,
+            1,
+            1,
+            1,
+            1
+        ],
+        "icr_score": 1.3333333333333333,
+        "ccp_score": 1.0
+    }
+]

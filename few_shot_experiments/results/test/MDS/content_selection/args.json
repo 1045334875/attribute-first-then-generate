@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "setting": "MDS",
+  "subtask": "content_selection",
+  "model_name": "gpt-4.1-mini",
+  "n_demos": 0,
+  "num_retries": 5,
+  "temperature": 0.1,
+  "config_file": "configs/test/mds/content_selection.json",
+  "indir_alignments": null,
+  "indir_prompt": null,
+  "outdir": null,
+  "debugging": false,
+  "merge_cross_sents_highlights": false,
+  "CoT": false,
+  "cut_surplus": false,
+  "prct_surplus": null,
+  "always_with_question": false
+}

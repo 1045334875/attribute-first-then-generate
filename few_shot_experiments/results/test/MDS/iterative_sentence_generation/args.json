@@ -1,0 +1,22 @@
+{
+  "split": "test",
+  "setting": "MDS",
+  "model_name": "gpt-4.1-mini",
+  "n_demos": 3,
+  "num_retries": 10,
+  "temperature": 0.3,
+  "cut_surplus": true,
+  "config_file": "configs/test/mds/iterative_sentence_generation.json",
+  "indir_alignments": "./results/test/MDS/clustering/pipeline_format_results.json",
+  "indir_prompt": null,
+  "outdir": null,
+  "num_demo_changes": 4,
+  "rerun": false,
+  "rerun_path": null,
+  "rerun_n_demos": null,
+  "rerun_temperature": null,
+  "debugging": false,
+  "merge_cross_sents_highlights": false,
+  "always_with_question": false,
+  "no_prefix": false
+}

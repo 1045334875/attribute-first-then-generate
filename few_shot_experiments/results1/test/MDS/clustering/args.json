@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "setting": "MDS",
+  "subtask": "clustering",
+  "model_name": "gpt-4.1-mini",
+  "n_demos": 3,
+  "num_retries": 10,
+  "temperature": 0.5,
+  "cut_surplus": true,
+  "config_file": "configs/test/mds/clustering.json",
+  "indir_alignments": null,
+  "indir_prompt": null,
+  "outdir": null,
+  "debugging": false,
+  "merge_cross_sents_highlights": false,
+  "CoT": false,
+  "prct_surplus": null,
+  "always_with_question": false
+}

@@ -1,0 +1,30 @@
+以下topic的文档数量不匹配:
+Topic: test34, JSON文档数: 3, 源文件文档数: 4
+Topic: test38, JSON文档数: 1, 源文件文档数: 2
+Topic: test40, JSON文档数: 1, 源文件文档数: 4
+Topic: test48, JSON文档数: 1, 源文件文档数: 2
+Topic: test50, JSON文档数: 2, 源文件文档数: 3
+Topic: test54, JSON文档数: 4, 源文件文档数: 5
+Topic: test56, JSON文档数: 3, 源文件文档数: 6
+Topic: test57, JSON文档数: 1, 源文件文档数: 3
+Topic: test68, JSON文档数: 2, 源文件文档数: 3
+Topic: test73, JSON文档数: 1, 源文件文档数: 2
+Topic: test75, JSON文档数: 3, 源文件文档数: 4
+Topic: test80, JSON文档数: 3, 源文件文档数: 4
+Topic: test81, JSON文档数: 1, 源文件文档数: 2
+Topic: test82, JSON文档数: 3, 源文件文档数: 4
+Topic: test83, JSON文档数: 2, 源文件文档数: 3
+Topic: test85, JSON文档数: 2, 源文件文档数: 3
+Topic: test86, JSON文档数: 1, 源文件文档数: 2
+Topic: test87, JSON文档数: 2, 源文件文档数: 3
+Topic: test94, JSON文档数: 4, 源文件文档数: 6
+Topic: test95, JSON文档数: 3, 源文件文档数: 6
+Topic: test97, JSON文档数: 3, 源文件文档数: 4
+Topic: test98, JSON文档数: 2, 源文件文档数: 5
+dev
+以下topic的文档数量不匹配:
+Topic: test12, JSON文档数: 2, 源文件文档数: 3
+Topic: test24, JSON文档数: 2, 源文件文档数: 3
+Topic: test3, JSON文档数: 3, 源文件文档数: 4
+Topic: test30, JSON文档数: 3, 源文件文档数: 4
+Topic: test33, JSON文档数: 2, 源文件文档数: 4

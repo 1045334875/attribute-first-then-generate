@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "setting": "LFQA",
+  "subtask": "clustering",
+  "model_name": "gpt-4.1-mini",
+  "n_demos": 1,
+  "num_retries": 5,
+  "temperature": 0.1,
+  "always_with_question": true,
+  "cut_surplus": true,
+  "config_file": "configs/test/lfqa/clustering.json",
+  "indir_alignments": null,
+  "indir_prompt": null,
+  "outdir": null,
+  "debugging": false,
+  "merge_cross_sents_highlights": false,
+  "CoT": false,
+  "prct_surplus": null
+}
